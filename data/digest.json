@@ -2272,6 +2272,29 @@
       "sourceType": "changelog"
     },
     {
+      "id": "2026-11-13-anthropic-compliance-activity-feed",
+      "date": "2026-11-13",
+      "category": "anthropic",
+      "title": {
+        "zh": "Activity Feed",
+        "ja": "Activity Feed",
+        "en": "Activity Feed"
+      },
+      "summary": {
+        "zh": "The Compliance API Activity Feed no longer records activities that belong to a member’s account for every member. It records them only when the member’s email address is on a domain that your parent organization has verified. These activities include sign-outs, account deletions, and sign-ins by email link or social login. Activities recorded before this change stay in the feed, and SSO sign-ins are recorded as before.",
+        "ja": "The Compliance API Activity Feed no longer records activities that belong to a member’s account for every member. It records them only when the member’s email address is on a domain that your parent organization has verified. These activities include sign-outs, account deletions, and sign-ins by email link or social login. Activities recorded before this change stay in the feed, and SSO sign-ins are recorded as before.",
+        "en": "The Compliance API Activity Feed no longer records activities that belong to a member’s account for every member. It records them only when the member’s email address is on a domain that your parent organization has verified. These activities include sign-outs, account deletions, and sign-ins by email link or social login. Activities recorded before this change stay in the feed, and SSO sign-ins are recorded as before."
+      },
+      "url": "https://platform.claude.com/docs/en/manage-claude/compliance-activity-feed",
+      "tags": [
+        "activity-feed",
+        "anthropic",
+        "release-notes"
+      ],
+      "source": "Anthropic Release Notes",
+      "sourceType": "release-notes"
+    },
+    {
       "id": "2026-11-12-openai-holidays-extras-codex",
       "date": "2026-11-12",
       "category": "openai",
