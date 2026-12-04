@@ -1,7 +1,629 @@
 {
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-04",
   "windowMonths": 3,
   "items": [
+    {
+      "id": "2026-09-03-openai-safety-overview-gpt-6-astra",
+      "date": "2026-09-03",
+      "category": "openai",
+      "title": {
+        "zh": "安全概述：GPT-6 Astra",
+        "ja": "安全性の概要: GPT-6 アストラ",
+        "en": "Safety overview: GPT-6 Astra"
+      },
+      "summary": {
+        "zh": "GPT-6 Astra 是我们最有能力广泛部署的模型，也是我们第一个在我们的准备框架下达到网络安全能力关键级别的模型。",
+        "ja": "GPT-6 Astra は、当社の最も高性能で広範囲に導入されたモデルであり、当社の準備フレームワークの下でサイバーセキュリティ機能のクリティカル レベルに到達した最初のモデルです。",
+        "en": "GPT-6 Astra is our most capable broadly deployed model and our first to reach the Critical level of cybersecurity capability under our Preparedness Framework."
+      },
+      "url": "https://openai.com/index/safety-overview-gpt-6-astra",
+      "tags": [
+        "safety",
+        "openai"
+      ],
+      "source": "OpenAI News",
+      "sourceType": "news"
+    },
+    {
+      "id": "2026-09-03-openai-gpt-6-astra",
+      "date": "2026-09-03",
+      "category": "openai",
+      "title": {
+        "zh": "GPT-6 Astra：新一代智能",
+        "ja": "GPT-6 アストラ: 新世代のインテリジェンス",
+        "en": "GPT-6 Astra: A new generation of intelligence"
+      },
+      "summary": {
+        "zh": "隆重推出 GPT-6 Astra，这是我们迄今为止最智能、最一致的模型，在计算机使用、编码、网络安全和科学方面具有最先进的功能。",
+        "ja": "GPT-6 Astra は、コンピューターの使用、コーディング、サイバーセキュリティ、科学にわたる最先端の機能を備えた、これまでで最もインテリジェントで調整されたモデルです。",
+        "en": "Introducing GPT-6 Astra, our most intelligent and aligned model yet, with state-of-the-art capabilities across computer use, coding, cybersecurity, and science."
+      },
+      "url": "https://openai.com/index/gpt-6-astra",
+      "tags": [
+        "research",
+        "openai"
+      ],
+      "source": "OpenAI News",
+      "sourceType": "news"
+    },
+    {
+      "id": "2026-09-03-openai-daybreak-for-frontline-defenders",
+      "date": "2026-09-03",
+      "category": "openai",
+      "title": {
+        "zh": "前线捍卫者的黎明：10 亿美元保护基本服务",
+        "ja": "最前線の防御者のための夜明け: 重要なサービスの保護に 10 億ドル",
+        "en": "Daybreak for Frontline Defenders: $1B to protect essential services"
+      },
+      "summary": {
+        "zh": "OpenAI 为前线防御者引入了黎明。 10 亿美元的承诺将扩大对前沿网络人工智能、培训和基本服务的支持。",
+        "ja": "OpenAI は、最前線のディフェンダー向けの Daybreak を導入します。 10 億ドルのコミットメントにより、最先端のサイバー AI、トレーニング、必須サービスへのアクセスが拡大されます。",
+        "en": "OpenAI introduces Daybreak for Frontline Defenders. A $1 billion commitment expands access to frontier cyber AI, training, and support for essential services."
+      },
+      "url": "https://openai.com/index/daybreak-for-frontline-defenders",
+      "tags": [
+        "security",
+        "openai"
+      ],
+      "source": "OpenAI News",
+      "sourceType": "news"
+    },
+    {
+      "id": "2026-09-03-openai-changelog",
+      "date": "2026-09-03",
+      "category": "openai",
+      "title": {
+        "zh": "在响应 API 中添加了用于长时间运行 GPT-6 Astra 的新控件：",
+        "ja": "Responses API で GPT-6 Astra を使用した長時間実行作業用の新しいコントロールを追加しました。",
+        "en": "Added new controls for long-running work with GPT-6 Astra in the Responses API:"
+      },
+      "summary": {
+        "zh": "在响应 API 中添加了用于长时间运行 GPT-6 Astra 的新控件： 异步工具调用：让模型在应用程序运行函数或自定义工具时继续工作，然后在结果可用时返回结果。中途转向：在通过 WebSocket 进行响应时发送附加指令，以便模型可以包含更正或更改的要求。",
+        "ja": "Responses API で GPT-6 Astra を使用した長時間実行作業用の新しいコントロールを追加しました。 非同期ツール呼び出し: アプリケーションが関数またはカスタム ツールを実行している間もモデルが動作し続け、結果が利用可能になったときに結果を返します。ミッドターンステアリング: 応答の進行中に WebSocket 経由で追加の指示を送信することで、モデルに修正や要件の変更を組み込むことができます。",
+        "en": "Added new controls for long-running work with GPT-6 Astra in the Responses API: Async tool calling: Let the model continue working while your application runs function or custom tools, then return results as they become available. Mid-turn steering: Send additional instructions while a response is in progress over WebSockets, so the model can incorporate corrections or changing requirements."
+      },
+      "url": "https://developers.openai.com/api/docs/changelog#2026-09-03-feature-added-new-controls-for-long-running-work-with-gpt-6-astra-in-the-responses-api",
+      "tags": [
+        "v1-responses",
+        "feature",
+        "openai",
+        "changelog"
+      ],
+      "source": "OpenAI API Changelog",
+      "sourceType": "changelog"
+    },
+    {
+      "id": "2026-09-03-github-2026-09-03-upcoming-deprecation-of-selected-github-copilot-models",
+      "date": "2026-09-03",
+      "category": "github",
+      "title": {
+        "zh": "即将弃用选定的 GitHub Copilot 型号",
+        "ja": "選択された GitHub Copilot モデルの今後の廃止予定",
+        "en": "Upcoming deprecation of selected GitHub Copilot models"
+      },
+      "summary": {
+        "zh": "我们将于 2026 年 10 月 2 日在所有 GitHub Copilot 体验（包括 Copilot 聊天、内联编辑、询问和代理模式以及代码完成）中弃用以下模型： 模型弃用日期 建议替代方案 Gemini 3.5 Flash 2026-10-02 Gemini 3.8 Flash Gemini 3.6 Flash 2026-10-02 Gemini 3.8 Flash Kimi K2.7 代码 2026-10-02 Kimi K3 Claude Opus 4.7 2026-10-02 Claude Opus 5 请更新您的工作流程和集成以使用在此日期之前支持的型号。",
+        "ja": "2026 年 10 月 2 日に、すべての GitHub Copilot エクスペリエンス (Copilot チャット、インライン編集、質問およびエージェント モード、コード補完を含む) で次のモデルを非推奨とします。 モデルの非推奨日 推奨される代替案 Gemini 3.5 Flash 2026-10-02 Gemini 3.8 Flash Gemini 3.6 Flash 2026-10-02 Gemini 3.8 Flash キミ K2.7 コード 2026-10-02 キミ K3 Claude Opus 4.7 2026-10-02 Claude Opus 5 使用するワークフローと統合を更新してください。この日付より前にサポートされていたモデル。",
+        "en": "We will deprecate the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions) on October 2nd, 2026: Model Deprecation date Suggested alternative Gemini 3.5 Flash 2026-10-02 Gemini 3.8 Flash Gemini 3.6 Flash 2026-10-02 Gemini 3.8 Flash Kimi K2.7 Code 2026-10-02 Kimi K3 Claude Opus 4.7 2026-10-02 Claude Opus 5 Please update your workflows and integrations to use the supported models before this date."
+      },
+      "url": "https://github.blog/changelog/2026-09-03-upcoming-deprecation-of-selected-github-copilot-models",
+      "tags": [
+        "retired",
+        "copilot",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
+      "id": "2026-09-03-github-2026-09-03-reopening-copilot-business-and-enterprise-signups",
+      "date": "2026-09-03",
+      "category": "github",
+      "title": {
+        "zh": "Reopening Copilot Business and Enterprise signups",
+        "ja": "Reopening Copilot Business and Enterprise signups",
+        "en": "Reopening Copilot Business and Enterprise signups"
+      },
+      "summary": {
+        "zh": "We’re gradually reopening sign-ups for Copilot Business and Copilot Enterprise customers paying by credit card or PayPal over the next couple of weeks. If you’ve been waiting to get started with Copilot, select the plan that fits your needs.",
+        "ja": "We’re gradually reopening sign-ups for Copilot Business and Copilot Enterprise customers paying by credit card or PayPal over the next couple of weeks. If you’ve been waiting to get started with Copilot, select the plan that fits your needs.",
+        "en": "We’re gradually reopening sign-ups for Copilot Business and Copilot Enterprise customers paying by credit card or PayPal over the next couple of weeks. If you’ve been waiting to get started with Copilot, select the plan that fits your needs."
+      },
+      "url": "https://github.blog/changelog/2026-09-03-reopening-copilot-business-and-enterprise-signups",
+      "tags": [
+        "release",
+        "account-management",
+        "copilot",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
+      "id": "2026-09-03-github-2026-09-03-gemini-3-8-flash-is-now-available-in-github-copilot",
+      "date": "2026-09-03",
+      "category": "github",
+      "title": {
+        "zh": "Gemini 3.8 Flash is now available in GitHub Copilot",
+        "ja": "Gemini 3.8 Flash is now available in GitHub Copilot",
+        "en": "Gemini 3.8 Flash is now available in GitHub Copilot"
+      },
+      "summary": {
+        "zh": "Gemini 3.8 Flash, Google’s latest Flash model, is now available in GitHub Copilot. In our early testing, Gemini 3.8 Flash performed strongly on complex terminal-based coding tasks and demonstrated rigorous validation and persistent recovery from actionable failures.",
+        "ja": "Gemini 3.8 Flash, Google’s latest Flash model, is now available in GitHub Copilot. In our early testing, Gemini 3.8 Flash performed strongly on complex terminal-based coding tasks and demonstrated rigorous validation and persistent recovery from actionable failures.",
+        "en": "Gemini 3.8 Flash, Google’s latest Flash model, is now available in GitHub Copilot. In our early testing, Gemini 3.8 Flash performed strongly on complex terminal-based coding tasks and demonstrated rigorous validation and persistent recovery from actionable failures."
+      },
+      "url": "https://github.blog/changelog/2026-09-03-gemini-3-8-flash-is-now-available-in-github-copilot",
+      "tags": [
+        "release",
+        "copilot",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
+      "id": "2026-09-03-anthropic-effort",
+      "date": "2026-09-03",
+      "category": "anthropic",
+      "title": {
+        "zh": "中间对话-输出-配置-2026-07-01",
+        "ja": "会話中-出力-構成-2026-07-01",
+        "en": "mid-conversation-output-config-2026-07-01"
+      },
+      "summary": {
+        "zh": "在测试版中，每条消息的工作量更改也可在 Google Cloud 上用于 Claude Fable 5.1、Claude Mythos 5.1 和 Claude Opus 5，具有相同的 mid-conversation-output-config-2026-07-01 beta 标头。",
+        "ja": "ベータ版のメッセージごとの作業量の変更は、同じ Mid-conversation-output-config-2026-07-01 ベータ ヘッダーを使用して、Claude Fable 5.1、Claude Mythos 5.1、および Claude Opus 5 の Google Cloud でも利用できます。",
+        "en": "Per-message effort changes, in beta, are also available on Google Cloud for Claude Fable 5.1, Claude Mythos 5.1, and Claude Opus 5, with the same mid-conversation-output-config-2026-07-01 beta header."
+      },
+      "url": "https://platform.claude.com/docs/en/build-with-claude/effort#change-effort-mid-conversation-beta",
+      "tags": [
+        "mid-conversation-output-config-2026-07-01",
+        "anthropic",
+        "release-notes"
+      ],
+      "source": "Anthropic Release Notes",
+      "sourceType": "release-notes"
+    },
+    {
+      "id": "2026-09-03-anthropic-apply",
+      "date": "2026-09-03",
+      "category": "anthropic",
+      "title": {
+        "zh": "蚂蚁",
+        "ja": "アリ",
+        "en": "ant"
+      },
+      "summary": {
+        "zh": "ant CLI 版本 1.30.0 添加了 ant apply，它可以从存储库中的文件创建和更新代理、环境、技能、内存存储和部署。描述文件中的每个资源，运行 ant apply，并批准它打印的计划。提交它写入的 claude-lock.json 锁定文件，以便稍后在您的计算机上或 CI 中运行，更新相同的资源而不是创建新资源。请参阅使用 ant apply 将资源作为代码管理。",
+        "ja": "ant CLI のバージョン 1.30.0 には、リポジトリ内のファイルからエージェント、環境、スキル、メモリ ストア、およびデプロイメントを作成および更新する ant apply が追加されています。ファイル内の各リソースを説明し、ant apply を実行して、出力される計画を承認します。作成した claude-lock.json ロックファイルをコミットすると、後でマシン上または CI で実行され、新しいリソースを作成するのではなく、同じリソースが更新されます。 「ant apply を使用してコードとしてリソースを管理する」を参照してください。",
+        "en": "Version 1.30.0 of the ant CLI adds ant apply, which creates and updates agents, environments, skills, memory stores, and deployments from files in your repository. Describe each resource in a file, run ant apply, and approve the plan it prints. Commit the claude-lock.json lockfile it writes so that later runs, on your machine or in CI, update the same resources instead of creating new ones. See Manage resources as code with ant apply."
+      },
+      "url": "https://platform.claude.com/docs/en/cli-sdks-libraries/cli/apply",
+      "tags": [
+        "ant",
+        "anthropic",
+        "release-notes"
+      ],
+      "source": "Anthropic Release Notes",
+      "sourceType": "release-notes"
+    },
+    {
+      "id": "2026-09-02-openai-changelog",
+      "date": "2026-09-02",
+      "category": "openai",
+      "title": {
+        "zh": "更新了 API 错误，以便应用程序可以区分增长过快的流量和临时模型过载。",
+        "ja": "API エラーを更新して、アプリケーションが急速に増加するトラフィックと一時的なモデルの過負荷を区別できるようにしました。",
+        "en": "Updated API errors so applications can distinguish traffic that increases too quickly from temporary model overload."
+      },
+      "summary": {
+        "zh": "更新了 API 错误，以便应用程序可以区分增长过快的流量和临时模型过载。流量增长过快可能会返回带有 Slow_down 代码的 429 错误。",
+        "ja": "API エラーを更新して、アプリケーションが急速に増加するトラフィックと一時的なモデルの過負荷を区別できるようにしました。トラフィックが急激に増加すると、slow_down コードで 429 エラーが返される可能性があります。",
+        "en": "Updated API errors so applications can distinguish traffic that increases too quickly from temporary model overload. Traffic that increases too quickly can return a 429 error with the slow_down code."
+      },
+      "url": "https://developers.openai.com/api/docs/changelog#2026-09-02-update-updated-api-errors-so-applications-can-distinguish-traffic-that-increases-too-quickly-from-temporary-model-overload",
+      "tags": [
+        "update",
+        "openai",
+        "changelog"
+      ],
+      "source": "OpenAI API Changelog",
+      "sourceType": "changelog"
+    },
+    {
+      "id": "2026-09-02-openai-atv-big-air-tour",
+      "date": "2026-09-02",
+      "category": "openai",
+      "title": {
+        "zh": "ATV Big Air Tour 通过 ChatGPT 将 3 天的工作变成 3 小时",
+        "ja": "ATV ビッグ エア ツアーは、ChatGPT を使用して 3 日間の作業を 3 時間に短縮しました",
+        "en": "ATV Big Air Tour turned 3 days of work into 3 hours with ChatGPT"
+      },
+      "summary": {
+        "zh": "ATV Big Air Tour 使用 ChatGPT Work 来加速营销、推销等。它甚至在 15 分钟内将商品照片变成了库存网站。",
+        "ja": "ATV ビッグ エア ツアーでは、ChatGPT Work を使用して、マーケティングやマーチャンダイジングなどをスピードアップします。商品の写真を 15 分で在庫 Web サイトに変えることもできました。",
+        "en": "ATV Big Air Tour uses ChatGPT Work to speed up marketing, merchandising, and more. It even turned merchandise photos into an inventory website in 15 minutes."
+      },
+      "url": "https://openai.com/index/atv-big-air-tour",
+      "tags": [
+        "openai"
+      ],
+      "source": "OpenAI News",
+      "sourceType": "news"
+    },
+    {
+      "id": "2026-09-02-google-introducing-gemini-3-8-flash-and-38-flash-cyber",
+      "date": "2026-09-02",
+      "category": "google",
+      "title": {
+        "zh": "介绍 Gemini 3.8 Flash 和 3.8 Flash Cyber",
+        "ja": "Gemini 3.8 Flash および 3.8 Flash Cyber​​ の紹介",
+        "en": "Introducing Gemini 3.8 Flash and 3.8 Flash Cyber"
+      },
+      "summary": {
+        "zh": "介绍 Gemini 3.8 Flash 和 3.8 Flash Cyber",
+        "ja": "Gemini 3.8 Flash および 3.8 Flash Cyber​​ の紹介",
+        "en": "Introducing Gemini 3.8 Flash and 3.8 Flash Cyber"
+      },
+      "url": "https://deepmind.google/blog/introducing-gemini-3-8-flash-and-38-flash-cyber",
+      "tags": [
+        "google-deepmind",
+        "google"
+      ],
+      "source": "Google DeepMind News",
+      "sourceType": "news"
+    },
+    {
+      "id": "2026-09-02-github-2026-09-02-enterprise-managed-settings-support-any-default-model",
+      "date": "2026-09-02",
+      "category": "github",
+      "title": {
+        "zh": "Enterprise-managed settings support any default model",
+        "ja": "Enterprise-managed settings support any default model",
+        "en": "Enterprise-managed settings support any default model"
+      },
+      "summary": {
+        "zh": "You can now set your preferred GitHub Copilot model as the default for new conversations through enterprise-managed settings. This lets you choose the default model that best fits your workflows.",
+        "ja": "You can now set your preferred GitHub Copilot model as the default for new conversations through enterprise-managed settings. This lets you choose the default model that best fits your workflows.",
+        "en": "You can now set your preferred GitHub Copilot model as the default for new conversations through enterprise-managed settings. This lets you choose the default model that best fits your workflows."
+      },
+      "url": "https://github.blog/changelog/2026-09-02-enterprise-managed-settings-support-any-default-model",
+      "tags": [
+        "improvement",
+        "client-apps",
+        "copilot",
+        "enterprise-management-tools",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
+      "id": "2026-09-02-github-2026-09-02-content-exclusions-generally-available-in-copilot-app-and-cli",
+      "date": "2026-09-02",
+      "category": "github",
+      "title": {
+        "zh": "Content exclusions generally available in Copilot app and CLI",
+        "ja": "Content exclusions generally available in Copilot app and CLI",
+        "en": "Content exclusions generally available in Copilot app and CLI"
+      },
+      "summary": {
+        "zh": "The GitHub Copilot app and Copilot CLI now respect content exclusion policies configured by enterprise, organization, and repository administrators. Copilot won’t use excluded files as context, helping you protect sensitive code across agentic workflows.",
+        "ja": "The GitHub Copilot app and Copilot CLI now respect content exclusion policies configured by enterprise, organization, and repository administrators. Copilot won’t use excluded files as context, helping you protect sensitive code across agentic workflows.",
+        "en": "The GitHub Copilot app and Copilot CLI now respect content exclusion policies configured by enterprise, organization, and repository administrators. Copilot won’t use excluded files as context, helping you protect sensitive code across agentic workflows."
+      },
+      "url": "https://github.blog/changelog/2026-09-02-content-exclusions-generally-available-in-copilot-app-and-cli",
+      "tags": [
+        "release",
+        "copilot",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
+      "id": "2026-09-01-openai-path-to-astra",
+      "date": "2026-09-01",
+      "category": "openai",
+      "title": {
+        "zh": "通往阿斯特拉之路：关键能力和边境保障",
+        "ja": "アストラへの道: 重要な能力とフロンティアの安全対策",
+        "en": "Path to Astra: critical capabilities and frontier safeguards"
+      },
+      "summary": {
+        "zh": "Astra 是第一个满足准备框架下关键网络安全能力阈值的 OpenAI 模型，具有更强的发布保障。",
+        "ja": "Astra は、準備フレームワークに基づく重要なサイバーセキュリティ機能のしきい値を満たした最初の OpenAI モデルであり、リリースのためのより強力な保護手段が備えられています。",
+        "en": "Astra is the first OpenAI model to meet the Critical cybersecurity capability threshold under the Preparedness Framework, with stronger safeguards for release."
+      },
+      "url": "https://openai.com/index/path-to-astra",
+      "tags": [
+        "safety",
+        "openai"
+      ],
+      "source": "OpenAI News",
+      "sourceType": "news"
+    },
+    {
+      "id": "2026-09-01-openai-gilbert-tobin",
+      "date": "2026-09-01",
+      "category": "openai",
+      "title": {
+        "zh": "Gilbert + Tobin 律师事务所如何通过 OpenAI 管理和扩展人工智能",
+        "ja": "法律事務所ギルバート + トービンが OpenAI を使用して AI を管理および拡張する方法",
+        "en": "How law firm Gilbert + Tobin governs and scales AI with OpenAI"
+      },
+      "summary": {
+        "zh": "了解 Gilbert + Tobin 如何将首席执行官主导的承诺、严格的治理和人员责任相结合，在整个公司范围内扩展 ChatGPT Enterprise 和 Codex。",
+        "ja": "Gilbert + Tobin が CEO 主導のコミットメント、厳格なガバナンス、人間の説明責任をどのように組み合わせて、ChatGPT Enterprise と Codex を会社全体に拡大するかをご覧ください。",
+        "en": "See how Gilbert + Tobin combines CEO-led commitment, rigorous governance, and human accountability to scale ChatGPT Enterprise and Codex across the firm."
+      },
+      "url": "https://openai.com/index/gilbert-tobin",
+      "tags": [
+        "openai"
+      ],
+      "source": "OpenAI News",
+      "sourceType": "news"
+    },
+    {
+      "id": "2026-09-01-openai-chatgpt-connects-health-records-and-healthcare-sources",
+      "date": "2026-09-01",
+      "category": "openai",
+      "title": {
+        "zh": "医疗保健组织现在可以将 EHR 和其他行业数据连接到 ChatGPT",
+        "ja": "医療機関は EHR と追加の業界データを ChatGPT に接続できるようになりました",
+        "en": "Healthcare organizations can now connect EHR and additional industry data to ChatGPT"
+      },
+      "summary": {
+        "zh": "ChatGPT 现在可以连接到可信的医疗数据，帮助临床医生安全地访问患者背景、医学研究等。",
+        "ja": "ChatGPT は信頼できる医療データに接続できるようになり、臨床医が患者のコンテキストや医学研究などに安全にアクセスできるようになります。",
+        "en": "ChatGPT can now connect to trusted healthcare data, helping clinicians securely access patient context, medical research, and more."
+      },
+      "url": "https://openai.com/index/chatgpt-connects-health-records-and-healthcare-sources",
+      "tags": [
+        "product",
+        "openai"
+      ],
+      "source": "OpenAI News",
+      "sourceType": "news"
+    },
+    {
+      "id": "2026-09-01-google-introducing-agentic-video-in-gemini",
+      "date": "2026-09-01",
+      "category": "google",
+      "title": {
+        "zh": "使用 Gemini 引入代理视频理解",
+        "ja": "Gemini によるエージェントによるビデオ理解の導入",
+        "en": "Introducing agentic video understanding with Gemini"
+      },
+      "summary": {
+        "zh": "使用 Gemini 引入代理视频理解",
+        "ja": "Gemini によるエージェントによるビデオ理解の導入",
+        "en": "Introducing agentic video understanding with Gemini"
+      },
+      "url": "https://deepmind.google/blog/introducing-agentic-video-in-gemini",
+      "tags": [
+        "google-deepmind",
+        "google"
+      ],
+      "source": "Google DeepMind News",
+      "sourceType": "news"
+    },
+    {
+      "id": "2026-09-01-github-2026-09-01-set-an-expiration-date-for-individual-user-budgets",
+      "date": "2026-09-01",
+      "category": "github",
+      "title": {
+        "zh": "Set an expiration date for individual user budgets",
+        "ja": "Set an expiration date for individual user budgets",
+        "en": "Set an expiration date for individual user budgets"
+      },
+      "summary": {
+        "zh": "You can now set an optional expiration date on an individual user budget, and GitHub removes the budget on that date. This capability is generally available.",
+        "ja": "You can now set an optional expiration date on an individual user budget, and GitHub removes the budget on that date. This capability is generally available.",
+        "en": "You can now set an optional expiration date on an individual user budget, and GitHub removes the budget on that date. This capability is generally available."
+      },
+      "url": "https://github.blog/changelog/2026-09-01-set-an-expiration-date-for-individual-user-budgets",
+      "tags": [
+        "improvement",
+        "copilot",
+        "enterprise-management-tools",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
+      "id": "2026-09-01-github-2026-09-01-github-cli-media-in-issues-pull-requests-and-comments",
+      "date": "2026-09-01",
+      "category": "github",
+      "title": {
+        "zh": "GitHub CLI: Media in issues, pull requests, and comments",
+        "ja": "GitHub CLI: Media in issues, pull requests, and comments",
+        "en": "GitHub CLI: Media in issues, pull requests, and comments"
+      },
+      "summary": {
+        "zh": "GitHub CLI now has a repeatable --attach flag that uploads a local image or video and references it inline in an issue, pull request, or comment body. This is now generally available to all users on GitHub across all plans.",
+        "ja": "GitHub CLI now has a repeatable --attach flag that uploads a local image or video and references it inline in an issue, pull request, or comment body. This is now generally available to all users on GitHub across all plans.",
+        "en": "GitHub CLI now has a repeatable --attach flag that uploads a local image or video and references it inline in an issue, pull request, or comment body. This is now generally available to all users on GitHub across all plans."
+      },
+      "url": "https://github.blog/changelog/2026-09-01-github-cli-media-in-issues-pull-requests-and-comments",
+      "tags": [
+        "release",
+        "client-apps",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
+      "id": "2026-09-01-github-2026-09-01-copilot-code-review-can-now-approve-pull-requests",
+      "date": "2026-09-01",
+      "category": "github",
+      "title": {
+        "zh": "Copilot code review can now approve pull requests",
+        "ja": "Copilot code review can now approve pull requests",
+        "en": "Copilot code review can now approve pull requests"
+      },
+      "summary": {
+        "zh": "Copilot now tells you when a pull request is ready to approve, and admins can authorize it to sign off on approval. The ability for Copilot to approve is off by default and configurable at the enterprise, organization, and repository level.",
+        "ja": "Copilot now tells you when a pull request is ready to approve, and admins can authorize it to sign off on approval. The ability for Copilot to approve is off by default and configurable at the enterprise, organization, and repository level.",
+        "en": "Copilot now tells you when a pull request is ready to approve, and admins can authorize it to sign off on approval. The ability for Copilot to approve is off by default and configurable at the enterprise, organization, and repository level."
+      },
+      "url": "https://github.blog/changelog/2026-09-01-copilot-code-review-can-now-approve-pull-requests",
+      "tags": [
+        "release",
+        "copilot",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
+      "id": "2026-09-01-github-2026-09-01-claude-fable-5-1-generally-available-in-github-copilot",
+      "date": "2026-09-01",
+      "category": "github",
+      "title": {
+        "zh": "Claude Fable 5.1 is generally available in GitHub Copilot",
+        "ja": "Claude Fable 5.1 is generally available in GitHub Copilot",
+        "en": "Claude Fable 5.1 is generally available in GitHub Copilot"
+      },
+      "summary": {
+        "zh": "Claude Fable 5.1 from Anthropic is now available in GitHub Copilot. The latest model in Anthropic’s Mythos class, Claude Fable 5.1 is designed for long-horizon, autonomous coding and knowledge-work tasks.",
+        "ja": "Claude Fable 5.1 from Anthropic is now available in GitHub Copilot. The latest model in Anthropic’s Mythos class, Claude Fable 5.1 is designed for long-horizon, autonomous coding and knowledge-work tasks.",
+        "en": "Claude Fable 5.1 from Anthropic is now available in GitHub Copilot. The latest model in Anthropic’s Mythos class, Claude Fable 5.1 is designed for long-horizon, autonomous coding and knowledge-work tasks."
+      },
+      "url": "https://github.blog/changelog/2026-09-01-claude-fable-5-1-generally-available-in-github-copilot",
+      "tags": [
+        "release",
+        "copilot",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
+      "id": "2026-09-01-anthropic-thinking-2",
+      "date": "2026-09-01",
+      "category": "anthropic",
+      "title": {
+        "zh": "系统",
+        "ja": "システム",
+        "en": "system"
+      },
+      "summary": {
+        "zh": "Thinking blocks produced by Claude Fable 5.1 and Claude Mythos 5.1 are preserved only for the model that produced them or a newer one: earlier models can’t read them, and the API drops one replayed to an earlier model. Claude Fable 5.1 accepts thinking blocks from Claude Opus 5, Claude Fable 5, Claude Mythos 5, and earlier Claude models.",
+        "ja": "Thinking blocks produced by Claude Fable 5.1 and Claude Mythos 5.1 are preserved only for the model that produced them or a newer one: earlier models can’t read them, and the API drops one replayed to an earlier model. Claude Fable 5.1 accepts thinking blocks from Claude Opus 5, Claude Fable 5, Claude Mythos 5, and earlier Claude models.",
+        "en": "Thinking blocks produced by Claude Fable 5.1 and Claude Mythos 5.1 are preserved only for the model that produced them or a newer one: earlier models can’t read them, and the API drops one replayed to an earlier model. Claude Fable 5.1 accepts thinking blocks from Claude Opus 5, Claude Fable 5, Claude Mythos 5, and earlier Claude models."
+      },
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking#preserved-in-conversation",
+      "tags": [
+        "system",
+        "anthropic",
+        "release-notes"
+      ],
+      "source": "Anthropic Release Notes",
+      "sourceType": "release-notes"
+    },
+    {
+      "id": "2026-09-01-anthropic-thinking",
+      "date": "2026-09-01",
+      "category": "anthropic",
+      "title": {
+        "zh": "思考.展示",
+        "ja": "思考・表示",
+        "en": "thinking.display"
+      },
+      "summary": {
+        "zh": "think.display 接受第三个值“updates”，处于测试版（thinking-display-updates-2026-08-18 标头）。推理返回时会出现一个空思维域，如“省略”所示，并且 Claude Fable 5.1、Claude Mythos 5.1 和 Claude Fable 5 在工具调用之间写入的短暂进度更新会以文本形式返回，最多在工具调用之前出现一个思维块。请参阅工具调用之间的进度更新。",
+        "ja": "Thinking.display はベータ版で 3 番目の値「updates」を受け入れます ( Thinking-display-updates-2026-08-18 ヘッダー)。 「省略」の下にあるように、推論は空の思考フィールドとともに返され、Claude Fable 5.1、Claude Mythos 5.1、および Claude Fable 5 がツール呼び出しの間に書き込む短い進行状況の更新が、ツール呼び出しの前に最大 1 つの思考ブロックとしてテキストとして返されます。 「ツール呼び出し間の進行状況の更新」を参照してください。",
+        "en": "thinking.display accepts a third value, \"updates\", in beta ( thinking-display-updates-2026-08-18 header). Reasoning comes back with an empty thinking field, as under \"omitted\", and the short progress updates that Claude Fable 5.1, Claude Mythos 5.1, and Claude Fable 5 write between tool calls come back as text, at most one thinking block before a tool call. See Progress updates between tool calls."
+      },
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking#progress-updates",
+      "tags": [
+        "thinking-display",
+        "anthropic",
+        "release-notes"
+      ],
+      "source": "Anthropic Release Notes",
+      "sourceType": "release-notes"
+    },
+    {
+      "id": "2026-09-01-anthropic-strict-tool-use",
+      "date": "2026-09-01",
+      "category": "anthropic",
+      "title": {
+        "zh": "工具选择",
+        "ja": "ツールの選択",
+        "en": "tool_choice"
+      },
+      "summary": {
+        "zh": "On Claude Fable 5.1 and Claude Mythos 5.1, tool_choice types any and tool aren’t supported and return a 400 error. auto and none are unchanged. To guarantee schema-conformant tool inputs, use strict tool use or structured outputs.",
+        "ja": "On Claude Fable 5.1 and Claude Mythos 5.1, tool_choice types any and tool aren’t supported and return a 400 error. auto and none are unchanged. To guarantee schema-conformant tool inputs, use strict tool use or structured outputs.",
+        "en": "On Claude Fable 5.1 and Claude Mythos 5.1, tool_choice types any and tool aren’t supported and return a 400 error. auto and none are unchanged. To guarantee schema-conformant tool inputs, use strict tool use or structured outputs."
+      },
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use",
+      "tags": [
+        "tool-choice",
+        "anthropic",
+        "release-notes"
+      ],
+      "source": "Anthropic Release Notes",
+      "sourceType": "release-notes"
+    },
+    {
+      "id": "2026-09-01-anthropic-mid-conversation-system-messages",
+      "date": "2026-09-01",
+      "category": "anthropic",
+      "title": {
+        "zh": "中期对话系统清除 at-2026-08-21",
+        "ja": "会話中-システムクリア-at-2026-08-21",
+        "en": "mid-conversation-system-clear-at-2026-08-21"
+      },
+      "summary": {
+        "zh": "Turn-scoped system messages are in beta ( mid-conversation-system-clear-at-2026-08-21 header). Set clear_at: \"next_user_message\" on a mid-conversation role: \"system\" message and it renders for the current turn only, then stays in the history at no token cost. Per-turn reminders don’t accumulate and don’t invalidate the prompt cache or later thinking blocks.",
+        "ja": "Turn-scoped system messages are in beta ( mid-conversation-system-clear-at-2026-08-21 header). Set clear_at: \"next_user_message\" on a mid-conversation role: \"system\" message and it renders for the current turn only, then stays in the history at no token cost. Per-turn reminders don’t accumulate and don’t invalidate the prompt cache or later thinking blocks.",
+        "en": "Turn-scoped system messages are in beta ( mid-conversation-system-clear-at-2026-08-21 header). Set clear_at: \"next_user_message\" on a mid-conversation role: \"system\" message and it renders for the current turn only, then stays in the history at no token cost. Per-turn reminders don’t accumulate and don’t invalidate the prompt cache or later thinking blocks."
+      },
+      "url": "https://platform.claude.com/docs/en/build-with-claude/mid-conversation-system-messages#turn-scoped-system-messages",
+      "tags": [
+        "mid-conversation-system-clear-at-2026-08-21",
+        "anthropic",
+        "release-notes"
+      ],
+      "source": "Anthropic Release Notes",
+      "sourceType": "release-notes"
+    },
+    {
+      "id": "2026-09-01-anthropic-enterprise-frontier-safeguards",
+      "date": "2026-09-01",
+      "category": "anthropic",
+      "title": {
+        "zh": "与客户一起制定企业前沿保障措施",
+        "ja": "お客様と協力してエンタープライズ フロンティア セーフガードを開発する",
+        "en": "Developing Enterprise Frontier Safeguards with our customers"
+      },
+      "summary": {
+        "zh": "Anthropic 是一家人工智能安全和研究公司，致力于构建可靠、可解释和可操纵的人工智能系统。",
+        "ja": "Anthropic は、信頼性が高く、解釈可能で、操作可能な AI システムの構築に取り組んでいる AI の安全性と研究を行う会社です。",
+        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+      },
+      "url": "https://www.anthropic.com/news/enterprise-frontier-safeguards",
+      "tags": [
+        "anthropic"
+      ],
+      "source": "Anthropic News",
+      "sourceType": "news"
+    },
     {
       "id": "2026-08-31-openai-supporting-california-bill-advance-ai-youth-safety",
       "date": "2026-08-31",
