@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-05",
   "windowMonths": 3,
   "items": [
     {
@@ -42,6 +42,32 @@
       "tags": [
         "release",
         "copilot",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
+      "id": "2026-12-04-github-2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
+      "date": "2026-12-04",
+      "category": "github",
+      "title": {
+        "zh": "Copilot usage metrics API adds user pull request activity",
+        "ja": "Copilot usage metrics API adds user pull request activity",
+        "en": "Copilot usage metrics API adds user pull request activity"
+      },
+      "summary": {
+        "zh": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how many pull requests that user created, reviewed, and merged, and how much of that work involved Copilot cloud agent and Copilot code review.",
+        "ja": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how many pull requests that user created, reviewed, and merged, and how much of that work involved Copilot cloud agent and Copilot code review.",
+        "en": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how many pull requests that user created, reviewed, and merged, and how much of that work involved Copilot cloud agent and Copilot code review."
+      },
+      "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
+      "tags": [
+        "improvement",
+        "copilot",
+        "enterprise-management-tools",
+        "account-management",
         "github",
         "changelog"
       ],
@@ -12351,54 +12377,6 @@
       ],
       "source": "OpenAI News",
       "sourceType": "news"
-    },
-    {
-      "id": "2026-09-04-github-2026-09-04-gpt-6-astra-is-generally-available-in-github-copilot",
-      "date": "2026-09-04",
-      "category": "github",
-      "title": {
-        "zh": "GPT-6 Astra is generally available in GitHub Copilot",
-        "ja": "GPT-6 Astra is generally available in GitHub Copilot",
-        "en": "GPT-6 Astra is generally available in GitHub Copilot"
-      },
-      "summary": {
-        "zh": "GPT-6 Astra from OpenAI is now available in GitHub Copilot. OpenAI’s latest general-purpose model, GPT-6 Astra, is designed for long-horizon, autonomous coding and agentic tasks.",
-        "ja": "GPT-6 Astra from OpenAI is now available in GitHub Copilot. OpenAI’s latest general-purpose model, GPT-6 Astra, is designed for long-horizon, autonomous coding and agentic tasks.",
-        "en": "GPT-6 Astra from OpenAI is now available in GitHub Copilot. OpenAI’s latest general-purpose model, GPT-6 Astra, is designed for long-horizon, autonomous coding and agentic tasks."
-      },
-      "url": "https://blog.github.com/changelog/2026-09-04-gpt-6-astra-is-generally-available-in-github-copilot",
-      "tags": [
-        "release",
-        "copilot",
-        "github",
-        "changelog"
-      ],
-      "source": "GitHub Changelog",
-      "sourceType": "changelog"
-    },
-    {
-      "id": "2026-09-04-github-2026-09-04-github-copilot-weekly-releases-august-31",
-      "date": "2026-09-04",
-      "category": "github",
-      "title": {
-        "zh": "GitHub Copilot weekly releases — August 31",
-        "ja": "GitHub Copilot weekly releases — August 31",
-        "en": "GitHub Copilot weekly releases — August 31"
-      },
-      "summary": {
-        "zh": "This week, GitHub Copilot expands model choice and content protections, while VS Code adds new ways to manage agent sessions and get pull requests merge-ready. GitHub Copilot, general Claude Fable 5.1 is available to Copilot Pro+, Max, Business, and Enterprise users.",
-        "ja": "This week, GitHub Copilot expands model choice and content protections, while VS Code adds new ways to manage agent sessions and get pull requests merge-ready. GitHub Copilot, general Claude Fable 5.1 is available to Copilot Pro+, Max, Business, and Enterprise users.",
-        "en": "This week, GitHub Copilot expands model choice and content protections, while VS Code adds new ways to manage agent sessions and get pull requests merge-ready. GitHub Copilot, general Claude Fable 5.1 is available to Copilot Pro+, Max, Business, and Enterprise users."
-      },
-      "url": "https://blog.github.com/changelog/2026-09-04-github-copilot-weekly-releases-august-31",
-      "tags": [
-        "release",
-        "copilot",
-        "github",
-        "changelog"
-      ],
-      "source": "GitHub Changelog",
-      "sourceType": "changelog"
     }
   ]
 }
