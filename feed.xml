@@ -7,6 +7,69 @@
     <lastBuildDate>2026-12-09</lastBuildDate>
     <atom:link href="https://lijunliu-gh.github.io/ai-news-digest/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Creative coding from algoraves to quantum computing</title>
+      <link>https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing</link>
+      <description>We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself.</description>
+      <pubDate>2026-12-09</pubDate>
+      <category>github</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">GitHub Product News</source>
+      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing</guid>
+    </item>
+    <item>
+      <title>12 years of the GitHub Security Bug Bounty program</title>
+      <link>https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program</link>
+      <description>2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together.</description>
+      <pubDate>2026-12-09</pubDate>
+      <category>github</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">GitHub Product News</source>
+      <guid isPermaLink="true">https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program</guid>
+    </item>
+    <item>
+      <title>workload authorization grants</title>
+      <link>https://platform.claude.com/docs/en/managed-agents/self-hosted/workload-authorization-grants</link>
+      <description>We’ve added workload authorization grants in beta to self-hosted Claude Managed Agents, as part of agent identity. Your server can get an OAuth access token for each agent, in place of a token that you supply. Agents can then call MCP servers that an authorization server protects.</description>
+      <pubDate>2026-12-09</pubDate>
+      <category>anthropic</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic Release Notes</source>
+      <guid isPermaLink="true">https://platform.claude.com/docs/en/managed-agents/self-hosted/workload-authorization-grants</guid>
+    </item>
+    <item>
+      <title>pause an agent</title>
+      <link>https://platform.claude.com/docs/en/managed-agents/self-hosted/pause-an-agent</link>
+      <description>You can now pause an agent in self-hosted Claude Managed Agents. One request interrupts the agent’s running sessions and refuses new work until you unpause the agent. Some work can continue during a pause.</description>
+      <pubDate>2026-12-09</pubDate>
+      <category>anthropic</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic Release Notes</source>
+      <guid isPermaLink="true">https://platform.claude.com/docs/en/managed-agents/self-hosted/pause-an-agent</guid>
+    </item>
+    <item>
+      <title>Security posture in the Compliance API</title>
+      <link>https://platform.claude.com/docs/en/manage-claude/compliance-security-posture/overview</link>
+      <description>Security posture is out of beta for Claude Enterprise organizations. See Security posture in the Compliance API.</description>
+      <pubDate>2026-12-09</pubDate>
+      <category>anthropic</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic Release Notes</source>
+      <guid isPermaLink="true">https://platform.claude.com/docs/en/manage-claude/compliance-security-posture/overview</guid>
+    </item>
+    <item>
+      <title>Manage the IP allowlist with the Admin API</title>
+      <link>https://platform.claude.com/docs/en/manage-claude/ip-allowlist-api</link>
+      <description>You can now read and replace the IP allowlist of your Claude Console or Claude Enterprise (claude.ai) organization with the Admin API. This capability is in beta. See Manage the IP allowlist with the Admin API for the credentials, the beta header, and the limits.</description>
+      <pubDate>2026-12-09</pubDate>
+      <category>anthropic</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic Release Notes</source>
+      <guid isPermaLink="true">https://platform.claude.com/docs/en/manage-claude/ip-allowlist-api</guid>
+    </item>
+    <item>
+      <title>read:compliance_org_data</title>
+      <link>https://platform.claude.com/docs/en/manage-claude/compliance-activity-feed</link>
+      <description>A Compliance Access Key with the read:compliance_org_data scope can now read your organization’s connectors and connector requests through the Admin API’s Connectors API. The Connectors API is in beta for Claude Enterprise organizations. The Activity Feed records the approvals, denials, and blocks that Enterprise Admin API keys make. See Read connectors and connector requests.</description>
+      <pubDate>2026-12-09</pubDate>
+      <category>anthropic</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic Release Notes</source>
+      <guid isPermaLink="true">https://platform.claude.com/docs/en/manage-claude/compliance-activity-feed</guid>
+    </item>
+    <item>
       <title>Scaling a coordinated response to critical vulnerabilities</title>
       <link>https://openai.com/index/vulnerability-response-with-ai</link>
       <description>Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.</description>
@@ -70,15 +133,6 @@
       <guid isPermaLink="true">https://platform.claude.com/docs/en/managed-agents/workload-authorization-grants</guid>
     </item>
     <item>
-      <title>limit</title>
-      <link>https://platform.claude.com/docs/en/manage-claude/compliance-activity-feed</link>
-      <description>Compliance API keys restricted to one organization can read more of the Activity Feed. They return sign-ins, sign-outs, and changes to the parent organization’s security settings. The change reaches parent organizations gradually. Keys for the parent organization return the same activities as before. A page can hold fewer than limit activities, so keep paging until has_more is false. See Activities copied to each organization.</description>
-      <pubDate>2026-12-08</pubDate>
-      <category>anthropic</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic Release Notes</source>
-      <guid isPermaLink="true">https://platform.claude.com/docs/en/manage-claude/compliance-activity-feed</guid>
-    </item>
-    <item>
       <title>Centralized Management</title>
       <link>https://support.claude.com/en/articles/18232924-get-started-with-centralized-management</link>
       <description>Centralized Management is out of beta. Once your parent organization is enrolled and includes a Claude Enterprise organization, you can create Admin API keys at admin.claude.com that work across all its organizations. New Admin API keys from claude.ai and the Claude Console cover one organization. Existing keys keep their access. See Keys under Centralized Management.</description>
@@ -113,6 +167,15 @@
       <category>github</category>
       <source url="https://lijunliu-gh.github.io/ai-news-digest">GitHub Product News</source>
       <guid isPermaLink="true">https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost</guid>
+    </item>
+    <item>
+      <title>GitHub Copilot in Visual Studio — November update</title>
+      <link>https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2</link>
+      <description>You can now customize GitHub Copilot in Visual Studio with more control over context, permissions, and tools in the November 2026 update. Highlights Here's what's new with GitHub Copilot in Visual Studio 2026.</description>
+      <pubDate>2026-12-07</pubDate>
+      <category>github</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">GitHub Changelog</source>
+      <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2</guid>
     </item>
     <item>
       <title>OpenAI Java SDK 5.0</title>
@@ -392,69 +455,6 @@
       <category>anthropic</category>
       <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic News</source>
       <guid isPermaLink="true">https://www.anthropic.com/news/security</guid>
-    </item>
-    <item>
-      <title>Joint statement on transition to post-quantum cryptography</title>
-      <link>https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</link>
-      <description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
-      <pubDate>2026-12-02</pubDate>
-      <category>anthropic</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic News</source>
-      <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</guid>
-    </item>
-    <item>
-      <title>OpenAI and AWS expand partnership at re:Invent</title>
-      <link>https://openai.com/index/openai-aws-reinvent-2026</link>
-      <description>OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.</description>
-      <pubDate>2026-12-01</pubDate>
-      <category>openai</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">OpenAI News</source>
-      <guid isPermaLink="true">https://openai.com/index/openai-aws-reinvent-2026</guid>
-    </item>
-    <item>
-      <title>CellGemma: Predicting cell responses to help accelerate cancer research</title>
-      <link>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research</link>
-      <description>CellGemma: Predicting cell responses to help accelerate cancer research</description>
-      <pubDate>2026-12-01</pubDate>
-      <category>google</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">Google DeepMind News</source>
-      <guid isPermaLink="true">https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research</guid>
-    </item>
-    <item>
-      <title>Targeted organization model rules are closing down</title>
-      <link>https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview</link>
-      <description>We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12, 2027.</description>
-      <pubDate>2026-12-01</pubDate>
-      <category>github</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">GitHub Changelog</source>
-      <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview</guid>
-    </item>
-    <item>
-      <title>Claude Managed Agents</title>
-      <link>https://platform.claude.com/docs/en/managed-agents/overview</link>
-      <description>We’ve launched Claude Managed Agents in beta on Amazon Bedrock. AWS operates it and bills your usage, and AWS IAM controls access. See Claude Managed Agents for Amazon Bedrock.</description>
-      <pubDate>2026-12-01</pubDate>
-      <category>anthropic</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic Release Notes</source>
-      <guid isPermaLink="true">https://platform.claude.com/docs/en/managed-agents/overview</guid>
-    </item>
-    <item>
-      <title>Smart Biz iT builds a cyber coach for small businesses with dots</title>
-      <link>https://openai.com/business/customer-stories/smart-biz-it-dots</link>
-      <description>Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.</description>
-      <pubDate>2026-11-30</pubDate>
-      <category>openai</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">OpenAI News</source>
-      <guid isPermaLink="true">https://openai.com/business/customer-stories/smart-biz-it-dots</guid>
-    </item>
-    <item>
-      <title>People must remain in control of the future</title>
-      <link>https://openai.com/index/people-must-remain-in-control-of-the-future</link>
-      <description>OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.</description>
-      <pubDate>2026-11-30</pubDate>
-      <category>openai</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">OpenAI News</source>
-      <guid isPermaLink="true">https://openai.com/index/people-must-remain-in-control-of-the-future</guid>
     </item>
   </channel>
 </rss>

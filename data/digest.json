@@ -3,6 +3,173 @@
   "windowMonths": 3,
   "items": [
     {
+      "id": "2026-12-09-github-podcast-from-algoraves-to-quantum-computing",
+      "date": "2026-12-09",
+      "category": "github",
+      "title": {
+        "zh": "Creative coding from algoraves to quantum computing",
+        "ja": "Creative coding from algoraves to quantum computing",
+        "en": "Creative coding from algoraves to quantum computing"
+      },
+      "summary": {
+        "zh": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself.",
+        "ja": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself.",
+        "en": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself."
+      },
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+      "tags": [
+        "ai-ml",
+        "generative-ai",
+        "github-podcast",
+        "github"
+      ],
+      "source": "GitHub Product News",
+      "sourceType": "news"
+    },
+    {
+      "id": "2026-12-09-github-2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+      "date": "2026-12-09",
+      "category": "github",
+      "title": {
+        "zh": "12 years of the GitHub Security Bug Bounty program",
+        "ja": "12 years of the GitHub Security Bug Bounty program",
+        "en": "12 years of the GitHub Security Bug Bounty program"
+      },
+      "summary": {
+        "zh": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together.",
+        "ja": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together.",
+        "en": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together."
+      },
+      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+      "tags": [
+        "security",
+        "application-security",
+        "supply-chain-security",
+        "vulnerability-research",
+        "web-application-security",
+        "bug-bounty",
+        "github",
+        "security-research"
+      ],
+      "source": "GitHub Product News",
+      "sourceType": "news"
+    },
+    {
+      "id": "2026-12-09-anthropic-workload-authorization-grants",
+      "date": "2026-12-09",
+      "category": "anthropic",
+      "title": {
+        "zh": "workload authorization grants",
+        "ja": "workload authorization grants",
+        "en": "workload authorization grants"
+      },
+      "summary": {
+        "zh": "We’ve added workload authorization grants in beta to self-hosted Claude Managed Agents, as part of agent identity. Your server can get an OAuth access token for each agent, in place of a token that you supply. Agents can then call MCP servers that an authorization server protects.",
+        "ja": "We’ve added workload authorization grants in beta to self-hosted Claude Managed Agents, as part of agent identity. Your server can get an OAuth access token for each agent, in place of a token that you supply. Agents can then call MCP servers that an authorization server protects.",
+        "en": "We’ve added workload authorization grants in beta to self-hosted Claude Managed Agents, as part of agent identity. Your server can get an OAuth access token for each agent, in place of a token that you supply. Agents can then call MCP servers that an authorization server protects."
+      },
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/workload-authorization-grants",
+      "tags": [
+        "workload-authorization-grants",
+        "anthropic",
+        "release-notes"
+      ],
+      "source": "Anthropic Release Notes",
+      "sourceType": "release-notes"
+    },
+    {
+      "id": "2026-12-09-anthropic-pause-an-agent",
+      "date": "2026-12-09",
+      "category": "anthropic",
+      "title": {
+        "zh": "pause an agent",
+        "ja": "pause an agent",
+        "en": "pause an agent"
+      },
+      "summary": {
+        "zh": "You can now pause an agent in self-hosted Claude Managed Agents. One request interrupts the agent’s running sessions and refuses new work until you unpause the agent. Some work can continue during a pause.",
+        "ja": "You can now pause an agent in self-hosted Claude Managed Agents. One request interrupts the agent’s running sessions and refuses new work until you unpause the agent. Some work can continue during a pause.",
+        "en": "You can now pause an agent in self-hosted Claude Managed Agents. One request interrupts the agent’s running sessions and refuses new work until you unpause the agent. Some work can continue during a pause."
+      },
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/pause-an-agent",
+      "tags": [
+        "pause-an-agent",
+        "anthropic",
+        "release-notes"
+      ],
+      "source": "Anthropic Release Notes",
+      "sourceType": "release-notes"
+    },
+    {
+      "id": "2026-12-09-anthropic-overview",
+      "date": "2026-12-09",
+      "category": "anthropic",
+      "title": {
+        "zh": "Security posture in the Compliance API",
+        "ja": "Security posture in the Compliance API",
+        "en": "Security posture in the Compliance API"
+      },
+      "summary": {
+        "zh": "Security posture is out of beta for Claude Enterprise organizations. See Security posture in the Compliance API.",
+        "ja": "Security posture is out of beta for Claude Enterprise organizations. See Security posture in the Compliance API.",
+        "en": "Security posture is out of beta for Claude Enterprise organizations. See Security posture in the Compliance API."
+      },
+      "url": "https://platform.claude.com/docs/en/manage-claude/compliance-security-posture/overview",
+      "tags": [
+        "security-posture-in-the-compliance-api",
+        "anthropic",
+        "release-notes"
+      ],
+      "source": "Anthropic Release Notes",
+      "sourceType": "release-notes"
+    },
+    {
+      "id": "2026-12-09-anthropic-ip-allowlist-api",
+      "date": "2026-12-09",
+      "category": "anthropic",
+      "title": {
+        "zh": "Manage the IP allowlist with the Admin API",
+        "ja": "Manage the IP allowlist with the Admin API",
+        "en": "Manage the IP allowlist with the Admin API"
+      },
+      "summary": {
+        "zh": "You can now read and replace the IP allowlist of your Claude Console or Claude Enterprise (claude.ai) organization with the Admin API. This capability is in beta. See Manage the IP allowlist with the Admin API for the credentials, the beta header, and the limits.",
+        "ja": "You can now read and replace the IP allowlist of your Claude Console or Claude Enterprise (claude.ai) organization with the Admin API. This capability is in beta. See Manage the IP allowlist with the Admin API for the credentials, the beta header, and the limits.",
+        "en": "You can now read and replace the IP allowlist of your Claude Console or Claude Enterprise (claude.ai) organization with the Admin API. This capability is in beta. See Manage the IP allowlist with the Admin API for the credentials, the beta header, and the limits."
+      },
+      "url": "https://platform.claude.com/docs/en/manage-claude/ip-allowlist-api",
+      "tags": [
+        "manage-the-ip-allowlist-with-the-admin-api",
+        "anthropic",
+        "release-notes"
+      ],
+      "source": "Anthropic Release Notes",
+      "sourceType": "release-notes"
+    },
+    {
+      "id": "2026-12-09-anthropic-compliance-activity-feed",
+      "date": "2026-12-09",
+      "category": "anthropic",
+      "title": {
+        "zh": "read:compliance_org_data",
+        "ja": "read:compliance_org_data",
+        "en": "read:compliance_org_data"
+      },
+      "summary": {
+        "zh": "A Compliance Access Key with the read:compliance_org_data scope can now read your organization’s connectors and connector requests through the Admin API’s Connectors API. The Connectors API is in beta for Claude Enterprise organizations. The Activity Feed records the approvals, denials, and blocks that Enterprise Admin API keys make. See Read connectors and connector requests.",
+        "ja": "A Compliance Access Key with the read:compliance_org_data scope can now read your organization’s connectors and connector requests through the Admin API’s Connectors API. The Connectors API is in beta for Claude Enterprise organizations. The Activity Feed records the approvals, denials, and blocks that Enterprise Admin API keys make. See Read connectors and connector requests.",
+        "en": "A Compliance Access Key with the read:compliance_org_data scope can now read your organization’s connectors and connector requests through the Admin API’s Connectors API. The Connectors API is in beta for Claude Enterprise organizations. The Activity Feed records the approvals, denials, and blocks that Enterprise Admin API keys make. See Read connectors and connector requests."
+      },
+      "url": "https://platform.claude.com/docs/en/manage-claude/compliance-activity-feed",
+      "tags": [
+        "read-compliance-org-data",
+        "anthropic",
+        "release-notes"
+      ],
+      "source": "Anthropic Release Notes",
+      "sourceType": "release-notes"
+    },
+    {
       "id": "2026-12-08-openai-vulnerability-response-with-ai",
       "date": "2026-12-08",
       "category": "openai",
@@ -163,29 +330,6 @@
       "sourceType": "release-notes"
     },
     {
-      "id": "2026-12-08-anthropic-compliance-activity-feed",
-      "date": "2026-12-08",
-      "category": "anthropic",
-      "title": {
-        "zh": "limit",
-        "ja": "limit",
-        "en": "limit"
-      },
-      "summary": {
-        "zh": "Compliance API keys restricted to one organization can read more of the Activity Feed. They return sign-ins, sign-outs, and changes to the parent organization’s security settings. The change reaches parent organizations gradually. Keys for the parent organization return the same activities as before. A page can hold fewer than limit activities, so keep paging until has_more is false. See Activities copied to each organization.",
-        "ja": "Compliance API keys restricted to one organization can read more of the Activity Feed. They return sign-ins, sign-outs, and changes to the parent organization’s security settings. The change reaches parent organizations gradually. Keys for the parent organization return the same activities as before. A page can hold fewer than limit activities, so keep paging until has_more is false. See Activities copied to each organization.",
-        "en": "Compliance API keys restricted to one organization can read more of the Activity Feed. They return sign-ins, sign-outs, and changes to the parent organization’s security settings. The change reaches parent organizations gradually. Keys for the parent organization return the same activities as before. A page can hold fewer than limit activities, so keep paging until has_more is false. See Activities copied to each organization."
-      },
-      "url": "https://platform.claude.com/docs/en/manage-claude/compliance-activity-feed",
-      "tags": [
-        "limit",
-        "anthropic",
-        "release-notes"
-      ],
-      "source": "Anthropic Release Notes",
-      "sourceType": "release-notes"
-    },
-    {
       "id": "2026-12-08-anthropic-18232924-get-started-with-centralized-management",
       "date": "2026-12-08",
       "category": "anthropic",
@@ -278,6 +422,30 @@
       ],
       "source": "GitHub Product News",
       "sourceType": "news"
+    },
+    {
+      "id": "2026-12-07-github-2026-12-07-github-copilot-in-visual-studio-november-update-2",
+      "date": "2026-12-07",
+      "category": "github",
+      "title": {
+        "zh": "GitHub Copilot in Visual Studio — November update",
+        "ja": "GitHub Copilot in Visual Studio — November update",
+        "en": "GitHub Copilot in Visual Studio — November update"
+      },
+      "summary": {
+        "zh": "You can now customize GitHub Copilot in Visual Studio with more control over context, permissions, and tools in the November 2026 update. Highlights Here's what's new with GitHub Copilot in Visual Studio 2026.",
+        "ja": "You can now customize GitHub Copilot in Visual Studio with more control over context, permissions, and tools in the November 2026 update. Highlights Here's what's new with GitHub Copilot in Visual Studio 2026.",
+        "en": "You can now customize GitHub Copilot in Visual Studio with more control over context, permissions, and tools in the November 2026 update. Highlights Here's what's new with GitHub Copilot in Visual Studio 2026."
+      },
+      "url": "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2",
+      "tags": [
+        "release",
+        "copilot",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
     },
     {
       "id": "2026-12-06-openai-changelog",
@@ -2246,33 +2414,6 @@
       "sourceType": "news"
     },
     {
-      "id": "2026-11-19-github-the-best-things-in-open-source-are-built-together",
-      "date": "2026-11-19",
-      "category": "github",
-      "title": {
-        "zh": "The best things in open source are built together",
-        "ja": "The best things in open source are built together",
-        "en": "The best things in open source are built together"
-      },
-      "summary": {
-        "zh": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion.",
-        "ja": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion.",
-        "en": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion."
-      },
-      "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together",
-      "tags": [
-        "open-source",
-        "maintainers",
-        "accessibility",
-        "collaboration",
-        "community",
-        "open-source-community",
-        "github"
-      ],
-      "source": "GitHub Product News",
-      "sourceType": "news"
-    },
-    {
       "id": "2026-11-19-github-2026-11-18-wait-for-pull-request-events-with-github-cli",
       "date": "2026-11-19",
       "category": "github",
@@ -2774,32 +2915,6 @@
       ],
       "source": "Google Cloud Release Notes",
       "sourceType": "release-notes"
-    },
-    {
-      "id": "2026-11-17-github-maintainers-dont-need-more-ai-bug-reports-they-need-fixes",
-      "date": "2026-11-17",
-      "category": "github",
-      "title": {
-        "zh": "Maintainers don’t need more AI bug reports. They need fixes.",
-        "ja": "Maintainers don’t need more AI bug reports. They need fixes.",
-        "en": "Maintainers don’t need more AI bug reports. They need fixes."
-      },
-      "summary": {
-        "zh": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half.",
-        "ja": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half.",
-        "en": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half."
-      },
-      "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes",
-      "tags": [
-        "open-source",
-        "maintainers",
-        "ai-security",
-        "github-security-lab",
-        "security",
-        "github"
-      ],
-      "source": "GitHub Product News",
-      "sourceType": "news"
     },
     {
       "id": "2026-11-17-github-2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december",
@@ -4181,31 +4296,6 @@
         "google"
       ],
       "source": "Google DeepMind News",
-      "sourceType": "news"
-    },
-    {
-      "id": "2026-11-10-google-gemini-intelligence-november-features-devices",
-      "date": "2026-11-10",
-      "category": "google",
-      "title": {
-        "zh": "Gemini Intelligence: New features, on more devices",
-        "ja": "Gemini Intelligence: New features, on more devices",
-        "en": "Gemini Intelligence: New features, on more devices"
-      },
-      "summary": {
-        "zh": "Gemini Intelligence is rolling out to more devices. See how expanded capabilities across these devices help you do more.",
-        "ja": "Gemini Intelligence is rolling out to more devices. See how expanded capabilities across these devices help you do more.",
-        "en": "Gemini Intelligence is rolling out to more devices. See how expanded capabilities across these devices help you do more."
-      },
-      "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices",
-      "tags": [
-        "android",
-        "ai",
-        "gemini-app",
-        "gemini-notebook",
-        "google"
-      ],
-      "source": "Google Blog",
       "sourceType": "news"
     },
     {
