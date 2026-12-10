@@ -4,8 +4,35 @@
     <title>AI News Digest</title>
     <link>https://lijunliu-gh.github.io/ai-news-digest</link>
     <description>Official AI product updates from Anthropic, OpenAI, Google, and GitHub</description>
-    <lastBuildDate>2026-12-09</lastBuildDate>
+    <lastBuildDate>2026-12-10</lastBuildDate>
     <atom:link href="https://lijunliu-gh.github.io/ai-news-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How much water and electricity does AI use?</title>
+      <link>https://openai.com/index/how-much-water-and-electricity-does-ai-use</link>
+      <description>New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.</description>
+      <pubDate>2026-12-09</pubDate>
+      <category>openai</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">OpenAI News</source>
+      <guid isPermaLink="true">https://openai.com/index/how-much-water-and-electricity-does-ai-use</guid>
+    </item>
+    <item>
+      <title>Feature Verify AI is generally available ( GA ) in the Gemini platform by allowlist on the global endpoint.</title>
+      <link>https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_09_2026-feature-verify-ai-is-generally-available-ga-in-the-gemini-platform-by-allowlist-on-the-global-endpoint</link>
+      <description>Feature Verify AI is generally available ( GA ) in the Gemini platform by allowlist on the global endpoint. Verify AI evaluates JPEG, PNG, and WebP images using the:detectContent REST API and the Python SDK, returning categorical AI-generated likelihood levels and Coalition for Content Provenance and Authenticity (C2PA) Content Credentials verification in a single response. For more information, see Detect AI-generated content with Verify AI.</description>
+      <pubDate>2026-12-09</pubDate>
+      <category>google</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">Google Cloud Release Notes</source>
+      <guid isPermaLink="true">https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_09_2026-feature-verify-ai-is-generally-available-ga-in-the-gemini-platform-by-allowlist-on-the-global-endpoint</guid>
+    </item>
+    <item>
+      <title>Try your Google AI Ultra plan in eligible coding agents</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents</link>
+      <description>Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.</description>
+      <pubDate>2026-12-09</pubDate>
+      <category>google</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">Google Blog</source>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents</guid>
+    </item>
     <item>
       <title>Creative coding from algoraves to quantum computing</title>
       <link>https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing</link>
@@ -25,6 +52,15 @@
       <guid isPermaLink="true">https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program</guid>
     </item>
     <item>
+      <title>Severity filters for GitHub Copilot code review</title>
+      <link>https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga</link>
+      <description>You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting. If minor suggestions make it hard for your team to spot higher-priority feedback, you can now leave those suggestions out without turning off Copilot code review.</description>
+      <pubDate>2026-12-09</pubDate>
+      <category>github</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">GitHub Changelog</source>
+      <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga</guid>
+    </item>
+    <item>
       <title>workload authorization grants</title>
       <link>https://platform.claude.com/docs/en/managed-agents/self-hosted/workload-authorization-grants</link>
       <description>We’ve added workload authorization grants in beta to self-hosted Claude Managed Agents, as part of agent identity. Your server can get an OAuth access token for each agent, in place of a token that you supply. Agents can then call MCP servers that an authorization server protects.</description>
@@ -32,6 +68,15 @@
       <category>anthropic</category>
       <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic Release Notes</source>
       <guid isPermaLink="true">https://platform.claude.com/docs/en/managed-agents/self-hosted/workload-authorization-grants</guid>
+    </item>
+    <item>
+      <title>auto</title>
+      <link>https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart#installation</link>
+      <description>We’ve added permission policies to custom tools in Claude Managed Agents. Use auto to have the server check each call or always_ask to approve each one yourself. In your application, run only the calls that are allowed. API responses now show always_allow on custom tools with no policy, so update ant before your next ant apply. See Custom tools.</description>
+      <pubDate>2026-12-09</pubDate>
+      <category>anthropic</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic Release Notes</source>
+      <guid isPermaLink="true">https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart#installation</guid>
     </item>
     <item>
       <title>pause an agent</title>
@@ -68,6 +113,33 @@
       <category>anthropic</category>
       <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic Release Notes</source>
       <guid isPermaLink="true">https://platform.claude.com/docs/en/manage-claude/compliance-activity-feed</guid>
+    </item>
+    <item>
+      <title>tool_result</title>
+      <link>https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools</link>
+      <description>We’ve launched async tools on the Messages API. Your application can now answer a slow tool call right away with a tool_result block whose status is "running". Claude keeps working, and you send the tool’s result when it’s ready. Declare the new wait tool in tools, and Claude calls it when it has nothing else to do or say until a result arrives. See API support for async tools for the platforms and models that support them.</description>
+      <pubDate>2026-12-09</pubDate>
+      <category>anthropic</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic Release Notes</source>
+      <guid isPermaLink="true">https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools</guid>
+    </item>
+    <item>
+      <title>async_tools</title>
+      <link>https://platform.claude.com/docs/en/managed-agents/async-tools</link>
+      <description>We’ve launched async tools in beta for Claude Managed Agents. With async tools, the agent can keep working and respond to your messages while its tool calls run. To turn them on, set async_tools to {"type": "enabled"} when you create a session. Async tools change how your client answers tool calls, so read Async tools in Claude Managed Agents first.</description>
+      <pubDate>2026-12-09</pubDate>
+      <category>anthropic</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic Release Notes</source>
+      <guid isPermaLink="true">https://platform.claude.com/docs/en/managed-agents/async-tools</guid>
+    </item>
+    <item>
+      <title>ant</title>
+      <link>https://platform.claude.com/docs/en/manage-claude/opentelemetry/api#admin-api-and-cli</link>
+      <description>API keys from the Claude Console, including Admin API keys, can now only view and test telemetry destinations. To add, change, disable, or delete one, use the Console, sign in to the ant CLI as an admin, or use a service account’s org:admin token. With a sign-in or a token, leave ANTHROPIC_API_KEY unset. See Admin API and CLI.</description>
+      <pubDate>2026-12-09</pubDate>
+      <category>anthropic</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic Release Notes</source>
+      <guid isPermaLink="true">https://platform.claude.com/docs/en/manage-claude/opentelemetry/api#admin-api-and-cli</guid>
     </item>
     <item>
       <title>Scaling a coordinated response to critical vulnerabilities</title>
@@ -349,6 +421,15 @@
       <guid isPermaLink="true">https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform</guid>
     </item>
     <item>
+      <title>order_by=updated_at</title>
+      <link>https://platform.claude.com/docs/en/manage-claude/compliance-sessions#retrieve-remote-sessions</link>
+      <description>The Compliance API’s remote session list can now return only the sessions with activity since a given time: use order_by=updated_at with updated_at.gte or updated_at.gt. See Poll for sessions with new activity.</description>
+      <pubDate>2026-12-03</pubDate>
+      <category>anthropic</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic Release Notes</source>
+      <guid isPermaLink="true">https://platform.claude.com/docs/en/manage-claude/compliance-sessions#retrieve-remote-sessions</guid>
+    </item>
+    <item>
       <title>The demand for frontier intelligence</title>
       <link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
       <description>OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.</description>
@@ -374,87 +455,6 @@
       <category>openai</category>
       <source url="https://lijunliu-gh.github.io/ai-news-digest">OpenAI News</source>
       <guid isPermaLink="true">https://openai.com/index/joint-statement-post-quantum-cryptography</guid>
-    </item>
-    <item>
-      <title>How GoDaddy brings OpenAI Daybreak into everyday security work</title>
-      <link>https://openai.com/business/customer-stories/godaddy</link>
-      <description>GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.</description>
-      <pubDate>2026-12-02</pubDate>
-      <category>openai</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">OpenAI News</source>
-      <guid isPermaLink="true">https://openai.com/business/customer-stories/godaddy</guid>
-    </item>
-    <item>
-      <title>OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots</title>
-      <link>https://openai.com/index/expanding-our-salesforce-partnership</link>
-      <description>OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.</description>
-      <pubDate>2026-12-02</pubDate>
-      <category>openai</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">OpenAI News</source>
-      <guid isPermaLink="true">https://openai.com/index/expanding-our-salesforce-partnership</guid>
-    </item>
-    <item>
-      <title>OpenAI Go SDK 4.0</title>
-      <link>https://developers.openai.com/api/docs/changelog#2026-12-02-update-openai-go-sdk-4-0</link>
-      <description>Released OpenAI Go SDK 4.0 with support for base64-encoded embeddings, improved request serialization, stronger authentication and webhook verification, and removal of retired APIs.</description>
-      <pubDate>2026-12-02</pubDate>
-      <category>openai</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">OpenAI API Changelog</source>
-      <guid isPermaLink="true">https://developers.openai.com/api/docs/changelog#2026-12-02-update-openai-go-sdk-4-0</guid>
-    </item>
-    <item>
-      <title>Bringing dots to more people in ChatGPT</title>
-      <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
-      <description>Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.</description>
-      <pubDate>2026-12-02</pubDate>
-      <category>openai</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">OpenAI News</source>
-      <guid isPermaLink="true">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
-    </item>
-    <item>
-      <title>How do you build securely when AI is writing more of the code?</title>
-      <link>https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code</link>
-      <description>AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.</description>
-      <pubDate>2026-12-02</pubDate>
-      <category>github</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">GitHub Product News</source>
-      <guid isPermaLink="true">https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code</guid>
-    </item>
-    <item>
-      <title>Usage reports now include a user ID column</title>
-      <link>https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column</link>
-      <description>Usage reports that include a username column now include a user_id column next to it. The column contains the ID of the account that generated the usage, including bot accounts, and it's empty for usage that isn't tied to an account.</description>
-      <pubDate>2026-12-02</pubDate>
-      <category>github</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">GitHub Changelog</source>
-      <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column</guid>
-    </item>
-    <item>
-      <title>Per-model token breakdown in the AI usage REST API</title>
-      <link>https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api</link>
-      <description>You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts: Enterprise: GET /enterprises/{enterprise}/settings/billing/ai_credit/usage Organization: GET /organizations/{org}/settings/billing/ai_credit/usage User: GET /users/{username}/settings/billing/ai_credit/usage Each usage item includes six raw token counts, without pricing or discount adjustments: tokenInput: Input tokens sent to the...</description>
-      <pubDate>2026-12-02</pubDate>
-      <category>github</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">GitHub Changelog</source>
-      <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api</guid>
-    </item>
-    <item>
-      <title>Billing usage report API limited to the past 24 months</title>
-      <link>https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months</link>
-      <description>Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the AI credit and premium request usage reports.</description>
-      <pubDate>2026-12-02</pubDate>
-      <category>github</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">GitHub Changelog</source>
-      <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months</guid>
-    </item>
-    <item>
-      <title>Security</title>
-      <link>https://www.anthropic.com/news/security</link>
-      <description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
-      <pubDate>2026-12-02</pubDate>
-      <category>anthropic</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic News</source>
-      <guid isPermaLink="true">https://www.anthropic.com/news/security</guid>
     </item>
   </channel>
 </rss>
