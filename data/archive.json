@@ -1,7 +1,100 @@
 {
-  "lastUpdated": "2026-12-11",
+  "lastUpdated": "2026-12-12",
   "windowMonths": 3,
   "items": [
+    {
+      "id": "2026-09-11-openai-scaling-storage-one-billion-users-part-one",
+      "date": "2026-09-11",
+      "category": "openai",
+      "title": {
+        "zh": "快速扩展在线存储以服务超过 10 亿 ChatGPT 用户",
+        "ja": "オンライン ストレージを迅速に拡張して 10 億人を超える ChatGPT ユーザーにサービスを提供",
+        "en": "Rapidly scaling online storage to serve over 1 billion ChatGPT users"
+      },
+      "summary": {
+        "zh": "了解 OpenAI 如何将 Habitat 从 Python 库发展成为一个全球分布式存储平台，为 10 亿 ChatGPT 用户和每秒 2200 万个请求提供服务。",
+        "ja": "OpenAI が Habitat を Python ライブラリから、10 億の ChatGPT ユーザーと 1 秒あたり 2,200 万のリクエストに対応するグローバル分散ストレージ プラットフォームにどのように進化させたかを学びましょう。",
+        "en": "Learn how OpenAI evolved Habitat from a Python library into a globally distributed storage platform serving 1 billion ChatGPT users and 22M requests per second."
+      },
+      "url": "https://openai.com/index/scaling-storage-one-billion-users-part-one",
+      "tags": [
+        "engineering",
+        "openai"
+      ],
+      "source": "OpenAI News",
+      "sourceType": "news"
+    },
+    {
+      "id": "2026-09-11-openai-cognition-devin-testing-with-astra",
+      "date": "2026-09-11",
+      "category": "openai",
+      "title": {
+        "zh": "Cognition 帮助 Devin 使用 GPT-6 Astra 测试自己的工作",
+        "ja": "Cognition helps Devin test its own work with GPT‑6 Astra",
+        "en": "Cognition helps Devin test its own work with GPT‑6 Astra"
+      },
+      "summary": {
+        "zh": "GPT‑6 Astra improves Devin’s ability to test software and show that it works, with the goal of helping engineers review less code and ship more.",
+        "ja": "GPT‑6 Astra は、エンジニアがレビューするコードを減らし、より多くのコードを出荷できるようにすることを目的として、ソフトウェアをテストしてそれが機能することを示す Devin の能力を向上させます。",
+        "en": "GPT‑6 Astra improves Devin’s ability to test software and show that it works, with the goal of helping engineers review less code and ship more."
+      },
+      "url": "https://openai.com/index/cognition-devin-testing-with-astra",
+      "tags": [
+        "openai"
+      ],
+      "source": "OpenAI News",
+      "sourceType": "news"
+    },
+    {
+      "id": "2026-09-11-github-2026-09-11-auto-resolution-and-analysis-updates-in-copilot-code-review",
+      "date": "2026-09-11",
+      "category": "github",
+      "title": {
+        "zh": "Auto-resolution and analysis updates in Copilot code review",
+        "ja": "Auto-resolution and analysis updates in Copilot code review",
+        "en": "Auto-resolution and analysis updates in Copilot code review"
+      },
+      "summary": {
+        "zh": "Copilot code review now resolves its own comments once you address them and writes smart commit messages for you when you apply its code suggestions. Behind the scenes, Copilot now uses a broader set of shell tools to validate the code it reviews, and an ensemble of agents produce a more thorough review within the Lite effort level.",
+        "ja": "Copilot code review now resolves its own comments once you address them and writes smart commit messages for you when you apply its code suggestions. Behind the scenes, Copilot now uses a broader set of shell tools to validate the code it reviews, and an ensemble of agents produce a more thorough review within the Lite effort level.",
+        "en": "Copilot code review now resolves its own comments once you address them and writes smart commit messages for you when you apply its code suggestions. Behind the scenes, Copilot now uses a broader set of shell tools to validate the code it reviews, and an ensemble of agents produce a more thorough review within the Lite effort level."
+      },
+      "url": "https://blog.github.com/changelog/2026-09-11-auto-resolution-and-analysis-updates-in-copilot-code-review",
+      "tags": [
+        "improvement",
+        "copilot",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
+      "id": "2026-09-11-github-2026-09-11-add-vs-code-agents-to-copilot-usage-metrics",
+      "date": "2026-09-11",
+      "category": "github",
+      "title": {
+        "zh": "Add VS Code Agents to Copilot usage metrics",
+        "ja": "Add VS Code Agents to Copilot usage metrics",
+        "en": "Add VS Code Agents to Copilot usage metrics"
+      },
+      "summary": {
+        "zh": "GitHub Copilot usage metrics reports now include generally available metrics for activity in the dedicated VS Code Agents window, helping you measure adoption and engagement across enterprises and organizations. What’s new Aggregate enterprise and organization reports for both 1-day and 28-day periods now include: daily_active_vscode_agent_users: An optional count of unique users active in the VS Code Agents window each day.",
+        "ja": "GitHub Copilot usage metrics reports now include generally available metrics for activity in the dedicated VS Code Agents window, helping you measure adoption and engagement across enterprises and organizations. What’s new Aggregate enterprise and organization reports for both 1-day and 28-day periods now include: daily_active_vscode_agent_users: An optional count of unique users active in the VS Code Agents window each day.",
+        "en": "GitHub Copilot usage metrics reports now include generally available metrics for activity in the dedicated VS Code Agents window, helping you measure adoption and engagement across enterprises and organizations. What’s new Aggregate enterprise and organization reports for both 1-day and 28-day periods now include: daily_active_vscode_agent_users: An optional count of unique users active in the VS Code Agents window each day."
+      },
+      "url": "https://blog.github.com/changelog/2026-09-11-add-vs-code-agents-to-copilot-usage-metrics",
+      "tags": [
+        "improvement",
+        "account-management",
+        "copilot",
+        "enterprise-management-tools",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
     {
       "id": "2026-09-10-openai-put-data-to-work",
       "date": "2026-09-10",

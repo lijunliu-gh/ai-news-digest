@@ -1,7 +1,57 @@
 {
-  "lastUpdated": "2026-12-11",
+  "lastUpdated": "2026-12-12",
   "windowMonths": 3,
   "items": [
+    {
+      "id": "2026-12-12-github-2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+      "date": "2026-12-12",
+      "category": "github",
+      "title": {
+        "zh": "Improvements to GitHub Copilot usage reporting",
+        "ja": "Improvements to GitHub Copilot usage reporting",
+        "en": "Improvements to GitHub Copilot usage reporting"
+      },
+      "summary": {
+        "zh": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once.",
+        "ja": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once.",
+        "en": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once."
+      },
+      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+      "tags": [
+        "improvement",
+        "copilot",
+        "enterprise-management-tools",
+        "account-management",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
+      "id": "2026-12-12-github-2026-12-11-gpt-6-3-astra-in-github-copilot",
+      "date": "2026-12-12",
+      "category": "github",
+      "title": {
+        "zh": "GPT-6.3 Astra in GitHub Copilot",
+        "ja": "GPT-6.3 Astra in GitHub Copilot",
+        "en": "GPT-6.3 Astra in GitHub Copilot"
+      },
+      "summary": {
+        "zh": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work.",
+        "ja": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work.",
+        "en": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work."
+      },
+      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+      "tags": [
+        "release",
+        "copilot",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
     {
       "id": "2026-12-11-openai-mozilla-firefox-security",
       "date": "2026-12-11",
@@ -121,6 +171,52 @@
       ],
       "source": "OpenAI API Changelog",
       "sourceType": "changelog"
+    },
+    {
+      "id": "2026-12-11-google-release-notes",
+      "date": "2026-12-11",
+      "category": "google",
+      "title": {
+        "zh": "General Availability",
+        "ja": "General Availability",
+        "en": "General Availability"
+      },
+      "summary": {
+        "zh": "Feature General Availability: Provisioned Throughput supports context caching for supported models. Cached tokens count toward the same Provisioned Throughput quota as uncached tokens. For more information, see context caching for Provisioned Throughput.",
+        "ja": "Feature General Availability: Provisioned Throughput supports context caching for supported models. Cached tokens count toward the same Provisioned Throughput quota as uncached tokens. For more information, see context caching for Provisioned Throughput.",
+        "en": "Feature General Availability: Provisioned Throughput supports context caching for supported models. Cached tokens count toward the same Provisioned Throughput quota as uncached tokens. For more information, see context caching for Provisioned Throughput."
+      },
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_11_2026-general-availability",
+      "tags": [
+        "feature",
+        "google",
+        "release-notes"
+      ],
+      "source": "Google Cloud Release Notes",
+      "sourceType": "release-notes"
+    },
+    {
+      "id": "2026-12-11-anthropic-compliance-api",
+      "date": "2026-12-11",
+      "category": "anthropic",
+      "title": {
+        "zh": "Compliance API",
+        "ja": "Compliance API",
+        "en": "Compliance API"
+      },
+      "summary": {
+        "zh": "The Compliance API can delete projects in the new projects experience and their files. Deleting such a project also deletes its remote sessions, which can affect chats that continue in them. Export what you must keep first. See Delete a project or file in the new projects experience.",
+        "ja": "The Compliance API can delete projects in the new projects experience and their files. Deleting such a project also deletes its remote sessions, which can affect chats that continue in them. Export what you must keep first. See Delete a project or file in the new projects experience.",
+        "en": "The Compliance API can delete projects in the new projects experience and their files. Deleting such a project also deletes its remote sessions, which can affect chats that continue in them. Export what you must keep first. See Delete a project or file in the new projects experience."
+      },
+      "url": "https://platform.claude.com/docs/en/manage-claude/compliance-api",
+      "tags": [
+        "compliance-api",
+        "anthropic",
+        "release-notes"
+      ],
+      "source": "Anthropic Release Notes",
+      "sourceType": "release-notes"
     },
     {
       "id": "2026-12-10-openai-reconstructing-molecular-structures-with-ai",
@@ -2202,29 +2298,6 @@
       "url": "https://platform.claude.com/docs/en/build-with-claude/fast-mode",
       "tags": [
         "claude-opus-4-8",
-        "anthropic",
-        "release-notes"
-      ],
-      "source": "Anthropic Release Notes",
-      "sourceType": "release-notes"
-    },
-    {
-      "id": "2026-11-30-anthropic-compliance-api",
-      "date": "2026-11-30",
-      "category": "anthropic",
-      "title": {
-        "zh": "is_coordinated",
-        "ja": "is_coordinated",
-        "en": "is_coordinated"
-      },
-      "summary": {
-        "zh": "The Compliance API now covers the new projects experience, in beta for Claude Enterprise organizations. The project endpoints return these projects with is_coordinated set to true and IDs that start with chan_, and the remote session endpoints return their sessions. A new project_ids[] filter on the remote session list returns the sessions of the projects that you name, and takes only these projects’ IDs. See The new projects experience.",
-        "ja": "The Compliance API now covers the new projects experience, in beta for Claude Enterprise organizations. The project endpoints return these projects with is_coordinated set to true and IDs that start with chan_, and the remote session endpoints return their sessions. A new project_ids[] filter on the remote session list returns the sessions of the projects that you name, and takes only these projects’ IDs. See The new projects experience.",
-        "en": "The Compliance API now covers the new projects experience, in beta for Claude Enterprise organizations. The project endpoints return these projects with is_coordinated set to true and IDs that start with chan_, and the remote session endpoints return their sessions. A new project_ids[] filter on the remote session list returns the sessions of the projects that you name, and takes only these projects’ IDs. See The new projects experience."
-      },
-      "url": "https://platform.claude.com/docs/en/manage-claude/compliance-api",
-      "tags": [
-        "is-coordinated",
         "anthropic",
         "release-notes"
       ],
@@ -9968,30 +10041,6 @@
       "sourceType": "changelog"
     },
     {
-      "id": "2026-10-07-github-2026-10-07-claude-haiku-5-5-in-github-copilot",
-      "date": "2026-10-07",
-      "category": "github",
-      "title": {
-        "zh": "Claude Haiku 5.5 in GitHub Copilot",
-        "ja": "Claude Haiku 5.5 in GitHub Copilot",
-        "en": "Claude Haiku 5.5 in GitHub Copilot"
-      },
-      "summary": {
-        "zh": "Claude Haiku 5.5, Anthropic’s newest lightweight model, is now generally available in GitHub Copilot. It is designed for fast, high-volume work like subagents, quick edits, and terminal tasks.",
-        "ja": "Claude Haiku 5.5, Anthropic’s newest lightweight model, is now generally available in GitHub Copilot. It is designed for fast, high-volume work like subagents, quick edits, and terminal tasks.",
-        "en": "Claude Haiku 5.5, Anthropic’s newest lightweight model, is now generally available in GitHub Copilot. It is designed for fast, high-volume work like subagents, quick edits, and terminal tasks."
-      },
-      "url": "https://blog.github.com/changelog/2026-10-07-claude-haiku-5-5-in-github-copilot",
-      "tags": [
-        "release",
-        "copilot",
-        "github",
-        "changelog"
-      ],
-      "source": "GitHub Changelog",
-      "sourceType": "changelog"
-    },
-    {
       "id": "2026-10-07-anthropic-tools-web-restrictions",
       "date": "2026-10-07",
       "category": "anthropic",
@@ -12232,32 +12281,6 @@
       "sourceType": "changelog"
     },
     {
-      "id": "2026-09-17-github-2026-09-17-agentic-cli-customizations-now-in-the-usage-metrics-api",
-      "date": "2026-09-17",
-      "category": "github",
-      "title": {
-        "zh": "Agentic CLI customizations now in the usage metrics API",
-        "ja": "Agentic CLI customizations now in the usage metrics API",
-        "en": "Agentic CLI customizations now in the usage metrics API"
-      },
-      "summary": {
-        "zh": "GitHub Copilot expands existing CLI report coverage with agentic activity metrics for skills, custom agents, Model Context Protocol (MCP) servers, slash commands, and plugins. What’s new The fields appear in enterprise and organization per-user and aggregate 1-day reports, per-user 28-day reports, and the day_totals entries in aggregate 28-day reports.",
-        "ja": "GitHub Copilot expands existing CLI report coverage with agentic activity metrics for skills, custom agents, Model Context Protocol (MCP) servers, slash commands, and plugins. What’s new The fields appear in enterprise and organization per-user and aggregate 1-day reports, per-user 28-day reports, and the day_totals entries in aggregate 28-day reports.",
-        "en": "GitHub Copilot expands existing CLI report coverage with agentic activity metrics for skills, custom agents, Model Context Protocol (MCP) servers, slash commands, and plugins. What’s new The fields appear in enterprise and organization per-user and aggregate 1-day reports, per-user 28-day reports, and the day_totals entries in aggregate 28-day reports."
-      },
-      "url": "https://blog.github.com/changelog/2026-09-17-agentic-cli-customizations-now-in-the-usage-metrics-api",
-      "tags": [
-        "improvement",
-        "account-management",
-        "copilot",
-        "enterprise-management-tools",
-        "github",
-        "changelog"
-      ],
-      "source": "GitHub Changelog",
-      "sourceType": "changelog"
-    },
-    {
       "id": "2026-09-17-anthropic-life-sciences-verification-program",
       "date": "2026-09-17",
       "category": "anthropic",
@@ -12573,99 +12596,6 @@
       ],
       "source": "Anthropic Release Notes",
       "sourceType": "release-notes"
-    },
-    {
-      "id": "2026-09-11-openai-scaling-storage-one-billion-users-part-one",
-      "date": "2026-09-11",
-      "category": "openai",
-      "title": {
-        "zh": "快速扩展在线存储以服务超过 10 亿 ChatGPT 用户",
-        "ja": "オンライン ストレージを迅速に拡張して 10 億人を超える ChatGPT ユーザーにサービスを提供",
-        "en": "Rapidly scaling online storage to serve over 1 billion ChatGPT users"
-      },
-      "summary": {
-        "zh": "了解 OpenAI 如何将 Habitat 从 Python 库发展成为一个全球分布式存储平台，为 10 亿 ChatGPT 用户和每秒 2200 万个请求提供服务。",
-        "ja": "OpenAI が Habitat を Python ライブラリから、10 億の ChatGPT ユーザーと 1 秒あたり 2,200 万のリクエストに対応するグローバル分散ストレージ プラットフォームにどのように進化させたかを学びましょう。",
-        "en": "Learn how OpenAI evolved Habitat from a Python library into a globally distributed storage platform serving 1 billion ChatGPT users and 22M requests per second."
-      },
-      "url": "https://openai.com/index/scaling-storage-one-billion-users-part-one",
-      "tags": [
-        "engineering",
-        "openai"
-      ],
-      "source": "OpenAI News",
-      "sourceType": "news"
-    },
-    {
-      "id": "2026-09-11-openai-cognition-devin-testing-with-astra",
-      "date": "2026-09-11",
-      "category": "openai",
-      "title": {
-        "zh": "Cognition 帮助 Devin 使用 GPT-6 Astra 测试自己的工作",
-        "ja": "Cognition helps Devin test its own work with GPT‑6 Astra",
-        "en": "Cognition helps Devin test its own work with GPT‑6 Astra"
-      },
-      "summary": {
-        "zh": "GPT‑6 Astra improves Devin’s ability to test software and show that it works, with the goal of helping engineers review less code and ship more.",
-        "ja": "GPT‑6 Astra は、エンジニアがレビューするコードを減らし、より多くのコードを出荷できるようにすることを目的として、ソフトウェアをテストしてそれが機能することを示す Devin の能力を向上させます。",
-        "en": "GPT‑6 Astra improves Devin’s ability to test software and show that it works, with the goal of helping engineers review less code and ship more."
-      },
-      "url": "https://openai.com/index/cognition-devin-testing-with-astra",
-      "tags": [
-        "openai"
-      ],
-      "source": "OpenAI News",
-      "sourceType": "news"
-    },
-    {
-      "id": "2026-09-11-github-2026-09-11-auto-resolution-and-analysis-updates-in-copilot-code-review",
-      "date": "2026-09-11",
-      "category": "github",
-      "title": {
-        "zh": "Auto-resolution and analysis updates in Copilot code review",
-        "ja": "Auto-resolution and analysis updates in Copilot code review",
-        "en": "Auto-resolution and analysis updates in Copilot code review"
-      },
-      "summary": {
-        "zh": "Copilot code review now resolves its own comments once you address them and writes smart commit messages for you when you apply its code suggestions. Behind the scenes, Copilot now uses a broader set of shell tools to validate the code it reviews, and an ensemble of agents produce a more thorough review within the Lite effort level.",
-        "ja": "Copilot code review now resolves its own comments once you address them and writes smart commit messages for you when you apply its code suggestions. Behind the scenes, Copilot now uses a broader set of shell tools to validate the code it reviews, and an ensemble of agents produce a more thorough review within the Lite effort level.",
-        "en": "Copilot code review now resolves its own comments once you address them and writes smart commit messages for you when you apply its code suggestions. Behind the scenes, Copilot now uses a broader set of shell tools to validate the code it reviews, and an ensemble of agents produce a more thorough review within the Lite effort level."
-      },
-      "url": "https://blog.github.com/changelog/2026-09-11-auto-resolution-and-analysis-updates-in-copilot-code-review",
-      "tags": [
-        "improvement",
-        "copilot",
-        "github",
-        "changelog"
-      ],
-      "source": "GitHub Changelog",
-      "sourceType": "changelog"
-    },
-    {
-      "id": "2026-09-11-github-2026-09-11-add-vs-code-agents-to-copilot-usage-metrics",
-      "date": "2026-09-11",
-      "category": "github",
-      "title": {
-        "zh": "Add VS Code Agents to Copilot usage metrics",
-        "ja": "Add VS Code Agents to Copilot usage metrics",
-        "en": "Add VS Code Agents to Copilot usage metrics"
-      },
-      "summary": {
-        "zh": "GitHub Copilot usage metrics reports now include generally available metrics for activity in the dedicated VS Code Agents window, helping you measure adoption and engagement across enterprises and organizations. What’s new Aggregate enterprise and organization reports for both 1-day and 28-day periods now include: daily_active_vscode_agent_users: An optional count of unique users active in the VS Code Agents window each day.",
-        "ja": "GitHub Copilot usage metrics reports now include generally available metrics for activity in the dedicated VS Code Agents window, helping you measure adoption and engagement across enterprises and organizations. What’s new Aggregate enterprise and organization reports for both 1-day and 28-day periods now include: daily_active_vscode_agent_users: An optional count of unique users active in the VS Code Agents window each day.",
-        "en": "GitHub Copilot usage metrics reports now include generally available metrics for activity in the dedicated VS Code Agents window, helping you measure adoption and engagement across enterprises and organizations. What’s new Aggregate enterprise and organization reports for both 1-day and 28-day periods now include: daily_active_vscode_agent_users: An optional count of unique users active in the VS Code Agents window each day."
-      },
-      "url": "https://blog.github.com/changelog/2026-09-11-add-vs-code-agents-to-copilot-usage-metrics",
-      "tags": [
-        "improvement",
-        "account-management",
-        "copilot",
-        "enterprise-management-tools",
-        "github",
-        "changelog"
-      ],
-      "source": "GitHub Changelog",
-      "sourceType": "changelog"
     }
   ]
 }
