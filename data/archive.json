@@ -1,7 +1,98 @@
 {
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-15",
   "windowMonths": 3,
   "items": [
+    {
+      "id": "2026-09-14-openai-perplexity-improving-accuracy-with-astra",
+      "date": "2026-09-14",
+      "category": "openai",
+      "title": {
+        "zh": "Perplexity 信任 GPT-6 Astra 的端到端系统",
+        "ja": "Perplexity trusts GPT-6 Astra with end-to-end systems",
+        "en": "Perplexity trusts GPT-6 Astra with end-to-end systems"
+      },
+      "summary": {
+        "zh": "Perplexity 使用 Astra 来编写通信、更改软件和监控生产系统，并且与早期模型相比，检查频率要低得多。",
+        "ja": "Perplexity は Astra を使用して通信を作成し、ソフトウェアを変更し、実稼働システムを監視し、以前のモデルよりもチェックインの頻度を大幅に減らします。",
+        "en": "Perplexity uses Astra to write communications, change software, and monitor production systems, and checks in much less frequently than with earlier models."
+      },
+      "url": "https://openai.com/index/perplexity-improving-accuracy-with-astra",
+      "tags": [
+        "openai"
+      ],
+      "source": "OpenAI News",
+      "sourceType": "news"
+    },
+    {
+      "id": "2026-09-14-github-2026-09-14-configure-cost-and-quality-in-copilot-auto-model-selection",
+      "date": "2026-09-14",
+      "category": "github",
+      "title": {
+        "zh": "Configure cost and quality in Copilot auto model selection",
+        "ja": "Configure cost and quality in Copilot auto model selection",
+        "en": "Configure cost and quality in Copilot auto model selection"
+      },
+      "summary": {
+        "zh": "GitHub Copilot auto model selection now offers three tiers: efficiency, balance, and intelligence. Choose the tier that reflects how you want auto to weigh cost, quality, and response time for each prompt.",
+        "ja": "GitHub Copilot auto model selection now offers three tiers: efficiency, balance, and intelligence. Choose the tier that reflects how you want auto to weigh cost, quality, and response time for each prompt.",
+        "en": "GitHub Copilot auto model selection now offers three tiers: efficiency, balance, and intelligence. Choose the tier that reflects how you want auto to weigh cost, quality, and response time for each prompt."
+      },
+      "url": "https://blog.github.com/changelog/2026-09-14-configure-cost-and-quality-in-copilot-auto-model-selection",
+      "tags": [
+        "release",
+        "copilot",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
+      "id": "2026-09-14-anthropic-prefix-checks",
+      "date": "2026-09-14",
+      "category": "anthropic",
+      "title": {
+        "zh": "thinking-binding-controls-2026-08-01",
+        "ja": "thinking-binding-controls-2026-08-01",
+        "en": "thinking-binding-controls-2026-08-01"
+      },
+      "summary": {
+        "zh": "With the thinking-binding-controls-2026-08-01 beta header, input_transformations gains a second entry type, thinking_mismatch_allowed. It names a thinking block that failed the prefix check but reached the model unchanged, because the API didn’t enforce the check on that request. Log these entries to find edits to system, tools, or earlier messages before you enforce the check with prefix_mismatch_behavior. See Watch production traffic.",
+        "ja": "With the thinking-binding-controls-2026-08-01 beta header, input_transformations gains a second entry type, thinking_mismatch_allowed. It names a thinking block that failed the prefix check but reached the model unchanged, because the API didn’t enforce the check on that request. Log these entries to find edits to system, tools, or earlier messages before you enforce the check with prefix_mismatch_behavior. See Watch production traffic.",
+        "en": "With the thinking-binding-controls-2026-08-01 beta header, input_transformations gains a second entry type, thinking_mismatch_allowed. It names a thinking block that failed the prefix check but reached the model unchanged, because the API didn’t enforce the check on that request. Log these entries to find edits to system, tools, or earlier messages before you enforce the check with prefix_mismatch_behavior. See Watch production traffic."
+      },
+      "url": "https://platform.claude.com/docs/en/build-with-claude/preserved-thinking/prefix-checks#prefix-check",
+      "tags": [
+        "thinking-binding-controls-2026-08-01",
+        "anthropic",
+        "release-notes"
+      ],
+      "source": "Anthropic Release Notes",
+      "sourceType": "release-notes"
+    },
+    {
+      "id": "2026-09-14-anthropic-compaction-on-demand",
+      "date": "2026-09-14",
+      "category": "anthropic",
+      "title": {
+        "zh": "compact-2026-09-04",
+        "ja": "compact-2026-09-04",
+        "en": "compact-2026-09-04"
+      },
+      "summary": {
+        "zh": "The Messages API can now compact a conversation on demand on the Claude API, in beta with the compact-2026-09-04 beta header. Send the top-level compaction parameter, and the API returns a signed compaction block that summarizes the messages you sent. On later requests, send that block first, in place of those messages. You choose when to compact, the request can run in the background, and you can keep recent turns word for word after the summary.",
+        "ja": "The Messages API can now compact a conversation on demand on the Claude API, in beta with the compact-2026-09-04 beta header. Send the top-level compaction parameter, and the API returns a signed compaction block that summarizes the messages you sent. On later requests, send that block first, in place of those messages. You choose when to compact, the request can run in the background, and you can keep recent turns word for word after the summary.",
+        "en": "The Messages API can now compact a conversation on demand on the Claude API, in beta with the compact-2026-09-04 beta header. Send the top-level compaction parameter, and the API returns a signed compaction block that summarizes the messages you sent. On later requests, send that block first, in place of those messages. You choose when to compact, the request can run in the background, and you can keep recent turns word for word after the summary."
+      },
+      "url": "https://platform.claude.com/docs/en/build-with-claude/compaction-on-demand",
+      "tags": [
+        "compact-2026-09-04",
+        "anthropic",
+        "release-notes"
+      ],
+      "source": "Anthropic Release Notes",
+      "sourceType": "release-notes"
+    },
     {
       "id": "2026-09-11-openai-scaling-storage-one-billion-users-part-one",
       "date": "2026-09-11",

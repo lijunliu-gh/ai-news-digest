@@ -1,7 +1,50 @@
 {
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-15",
   "windowMonths": 3,
   "items": [
+    {
+      "id": "2026-12-14-openai-preserving-human-understanding",
+      "date": "2026-12-14",
+      "category": "openai",
+      "title": {
+        "zh": "Preserving human understanding in the age of superintelligence",
+        "ja": "Preserving human understanding in the age of superintelligence",
+        "en": "Preserving human understanding in the age of superintelligence"
+      },
+      "summary": {
+        "zh": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+        "ja": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+        "en": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
+      },
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "tags": [
+        "company",
+        "openai"
+      ],
+      "source": "OpenAI News",
+      "sourceType": "news"
+    },
+    {
+      "id": "2026-12-14-openai-ollive-ai-decisions-api",
+      "date": "2026-12-14",
+      "category": "openai",
+      "title": {
+        "zh": "Ollive AI keeps agents in check with the Decisions API and Codex",
+        "ja": "Ollive AI keeps agents in check with the Decisions API and Codex",
+        "en": "Ollive AI keeps agents in check with the Decisions API and Codex"
+      },
+      "summary": {
+        "zh": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+        "ja": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+        "en": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
+      },
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "tags": [
+        "openai"
+      ],
+      "source": "OpenAI News",
+      "sourceType": "news"
+    },
     {
       "id": "2026-12-14-openai-norad-tracks-santa-2026",
       "date": "2026-12-14",
@@ -17,6 +60,27 @@
         "en": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
       },
       "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "tags": [
+        "openai"
+      ],
+      "source": "OpenAI News",
+      "sourceType": "news"
+    },
+    {
+      "id": "2026-12-14-openai-mixi-codex",
+      "date": "2026-12-14",
+      "category": "openai",
+      "title": {
+        "zh": "How teams across MIXI build software with Codex",
+        "ja": "How teams across MIXI build software with Codex",
+        "en": "How teams across MIXI build software with Codex"
+      },
+      "summary": {
+        "zh": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+        "ja": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+        "en": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
+      },
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
       "tags": [
         "openai"
       ],
@@ -696,6 +760,29 @@
       ],
       "source": "Anthropic News",
       "sourceType": "news"
+    },
+    {
+      "id": "2026-12-10-anthropic-projects-and-project-tags",
+      "date": "2026-12-10",
+      "category": "anthropic",
+      "title": {
+        "zh": "Report usage and cost by project and project tag",
+        "ja": "Report usage and cost by project and project tag",
+        "en": "Report usage and cost by project and project tag"
+      },
+      "summary": {
+        "zh": "You can now break down usage and cost by claude.ai project and project tag in the Usage and Cost Analytics API. This is in beta for Claude Enterprise organizations with access to project tags. See Report usage and cost by project and project tag.",
+        "ja": "You can now break down usage and cost by claude.ai project and project tag in the Usage and Cost Analytics API. This is in beta for Claude Enterprise organizations with access to project tags. See Report usage and cost by project and project tag.",
+        "en": "You can now break down usage and cost by claude.ai project and project tag in the Usage and Cost Analytics API. This is in beta for Claude Enterprise organizations with access to project tags. See Report usage and cost by project and project tag."
+      },
+      "url": "https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api/projects-and-project-tags",
+      "tags": [
+        "report-usage-and-cost-by-project-and-project-tag",
+        "anthropic",
+        "release-notes"
+      ],
+      "source": "Anthropic Release Notes",
+      "sourceType": "release-notes"
     },
     {
       "id": "2026-12-10-anthropic-project-tags",
@@ -6966,133 +7053,6 @@
       "sourceType": "changelog"
     },
     {
-      "id": "2026-10-28-github-2026-10-28-push-protection-beyond-predefined-secret-patterns",
-      "date": "2026-10-28",
-      "category": "github",
-      "title": {
-        "zh": "Push protection beyond predefined secret patterns",
-        "ja": "Push protection beyond predefined secret patterns",
-        "en": "Push protection beyond predefined secret patterns"
-      },
-      "summary": {
-        "zh": "GitHub push protection is expanding beyond secrets with predefined formats. Developed in collaboration with Microsoft Applied Sciences, our new purpose-built classifier evaluates how potential secrets are used in surrounding code, allowing GitHub to block secrets even without a known and recognizable format.",
-        "ja": "GitHub push protection is expanding beyond secrets with predefined formats. Developed in collaboration with Microsoft Applied Sciences, our new purpose-built classifier evaluates how potential secrets are used in surrounding code, allowing GitHub to block secrets even without a known and recognizable format.",
-        "en": "GitHub push protection is expanding beyond secrets with predefined formats. Developed in collaboration with Microsoft Applied Sciences, our new purpose-built classifier evaluates how potential secrets are used in surrounding code, allowing GitHub to block secrets even without a known and recognizable format."
-      },
-      "url": "https://blog.github.com/changelog/2026-10-28-push-protection-beyond-predefined-secret-patterns",
-      "tags": [
-        "release",
-        "application-security",
-        "universe-26",
-        "github",
-        "changelog"
-      ],
-      "source": "GitHub Changelog",
-      "sourceType": "changelog"
-    },
-    {
-      "id": "2026-10-28-github-2026-10-28-prioritize-dependabot-alerts-with-reachability-analysis",
-      "date": "2026-10-28",
-      "category": "github",
-      "title": {
-        "zh": "Prioritize Dependabot alerts with reachability analysis",
-        "ja": "Prioritize Dependabot alerts with reachability analysis",
-        "en": "Prioritize Dependabot alerts with reachability analysis"
-      },
-      "summary": {
-        "zh": "Dependabot alerts can add up faster than a team can work through them. A vulnerable package in your dependency tree doesn’t always mean your code uses the vulnerable part of it, so knowing whether it does gives you more context when deciding where to start.",
-        "ja": "Dependabot alerts can add up faster than a team can work through them. A vulnerable package in your dependency tree doesn’t always mean your code uses the vulnerable part of it, so knowing whether it does gives you more context when deciding where to start.",
-        "en": "Dependabot alerts can add up faster than a team can work through them. A vulnerable package in your dependency tree doesn’t always mean your code uses the vulnerable part of it, so knowing whether it does gives you more context when deciding where to start."
-      },
-      "url": "https://blog.github.com/changelog/2026-10-28-prioritize-dependabot-alerts-with-reachability-analysis",
-      "tags": [
-        "release",
-        "supply-chain-security",
-        "universe-26",
-        "github",
-        "changelog"
-      ],
-      "source": "GitHub Changelog",
-      "sourceType": "changelog"
-    },
-    {
-      "id": "2026-10-28-github-2026-10-28-new-tools-triggers-and-cost-controls-for-copilot-automations",
-      "date": "2026-10-28",
-      "category": "github",
-      "title": {
-        "zh": "New tools, triggers, and cost controls for Copilot Automations",
-        "ja": "New tools, triggers, and cost controls for Copilot Automations",
-        "en": "New tools, triggers, and cost controls for Copilot Automations"
-      },
-      "summary": {
-        "zh": "With Copilot Automations, you can combine prompts, triggers, and tools to design workflows around the way your team works. Triggers define when your automation runs (e.g., “every day at 9am” or “when a pull request is opened”).",
-        "ja": "With Copilot Automations, you can combine prompts, triggers, and tools to design workflows around the way your team works. Triggers define when your automation runs (e.g., “every day at 9am” or “when a pull request is opened”).",
-        "en": "With Copilot Automations, you can combine prompts, triggers, and tools to design workflows around the way your team works. Triggers define when your automation runs (e.g., “every day at 9am” or “when a pull request is opened”)."
-      },
-      "url": "https://blog.github.com/changelog/2026-10-28-new-tools-triggers-and-cost-controls-for-copilot-automations",
-      "tags": [
-        "improvement",
-        "copilot",
-        "universe-26",
-        "github",
-        "changelog"
-      ],
-      "source": "GitHub Changelog",
-      "sourceType": "changelog"
-    },
-    {
-      "id": "2026-10-28-github-2026-10-28-issue-artifacts-are-now-in-public-preview",
-      "date": "2026-10-28",
-      "category": "github",
-      "title": {
-        "zh": "Issue artifacts are now in public preview",
-        "ja": "Issue artifacts are now in public preview",
-        "en": "Issue artifacts are now in public preview"
-      },
-      "summary": {
-        "zh": "Issue artifacts attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizations alongside the work, they give coding agents richer context and teams a durable record as the work evolves.",
-        "ja": "Issue artifacts attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizations alongside the work, they give coding agents richer context and teams a durable record as the work evolves.",
-        "en": "Issue artifacts attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizations alongside the work, they give coding agents richer context and teams a durable record as the work evolves."
-      },
-      "url": "https://blog.github.com/changelog/2026-10-28-issue-artifacts-are-now-in-public-preview",
-      "tags": [
-        "release",
-        "copilot",
-        "projects-and-issues",
-        "universe-26",
-        "github",
-        "changelog"
-      ],
-      "source": "GitHub Changelog",
-      "sourceType": "changelog"
-    },
-    {
-      "id": "2026-10-28-github-2026-10-28-introducing-replica-an-open-source-ai-prototyping-tool",
-      "date": "2026-10-28",
-      "category": "github",
-      "title": {
-        "zh": "Introducing Replica, an open-source AI prototyping tool",
-        "ja": "Introducing Replica, an open-source AI prototyping tool",
-        "en": "Introducing Replica, an open-source AI prototyping tool"
-      },
-      "summary": {
-        "zh": "We’re open sourcing Replica, an AI-powered prototyping tool created by GitHub Design that helps anyone on your product team turn ideas into interactive prototypes using your own design system. Music: “Electrodoodle” by Kevin MacLeod ( incompetech.com ), licensed under CC BY 4.0.",
-        "ja": "We’re open sourcing Replica, an AI-powered prototyping tool created by GitHub Design that helps anyone on your product team turn ideas into interactive prototypes using your own design system. Music: “Electrodoodle” by Kevin MacLeod ( incompetech.com ), licensed under CC BY 4.0.",
-        "en": "We’re open sourcing Replica, an AI-powered prototyping tool created by GitHub Design that helps anyone on your product team turn ideas into interactive prototypes using your own design system. Music: “Electrodoodle” by Kevin MacLeod ( incompetech.com ), licensed under CC BY 4.0."
-      },
-      "url": "https://blog.github.com/changelog/2026-10-28-introducing-replica-an-open-source-ai-prototyping-tool",
-      "tags": [
-        "release",
-        "collaboration-tools",
-        "community-engagement",
-        "universe-26",
-        "github",
-        "changelog"
-      ],
-      "source": "GitHub Changelog",
-      "sourceType": "changelog"
-    },
-    {
       "id": "2026-10-28-github-2026-10-28-github-intelligence-puts-your-code-context-and-history-to-work",
       "date": "2026-10-28",
       "category": "github",
@@ -7143,31 +7103,6 @@
       "sourceType": "changelog"
     },
     {
-      "id": "2026-10-28-github-2026-10-28-github-copilot-sdk-is-becoming-microsoft-copilot-sdk",
-      "date": "2026-10-28",
-      "category": "github",
-      "title": {
-        "zh": "GitHub Copilot SDK is becoming Microsoft Copilot SDK",
-        "ja": "GitHub Copilot SDK is becoming Microsoft Copilot SDK",
-        "en": "GitHub Copilot SDK is becoming Microsoft Copilot SDK"
-      },
-      "summary": {
-        "zh": "We’re transitioning GitHub Copilot SDK to Microsoft Copilot SDK. What began as the SDK for the GitHub Copilot harness is becoming the programmable interface for the Microsoft Copilot harness, the shared agent foundation used across Microsoft and GitHub products.",
-        "ja": "We’re transitioning GitHub Copilot SDK to Microsoft Copilot SDK. What began as the SDK for the GitHub Copilot harness is becoming the programmable interface for the Microsoft Copilot harness, the shared agent foundation used across Microsoft and GitHub products.",
-        "en": "We’re transitioning GitHub Copilot SDK to Microsoft Copilot SDK. What began as the SDK for the GitHub Copilot harness is becoming the programmable interface for the Microsoft Copilot harness, the shared agent foundation used across Microsoft and GitHub products."
-      },
-      "url": "https://blog.github.com/changelog/2026-10-28-github-copilot-sdk-is-becoming-microsoft-copilot-sdk",
-      "tags": [
-        "improvement",
-        "copilot",
-        "universe-26",
-        "github",
-        "changelog"
-      ],
-      "source": "GitHub Changelog",
-      "sourceType": "changelog"
-    },
-    {
       "id": "2026-10-28-github-2026-10-28-github-copilot-in-vs-code-universe-releases",
       "date": "2026-10-28",
       "category": "github",
@@ -7187,31 +7122,6 @@
         "copilot",
         "universe-26",
         "vs-code",
-        "github",
-        "changelog"
-      ],
-      "source": "GitHub Changelog",
-      "sourceType": "changelog"
-    },
-    {
-      "id": "2026-10-28-github-2026-10-28-github-copilot-in-jetbrains-universe-releases",
-      "date": "2026-10-28",
-      "category": "github",
-      "title": {
-        "zh": "GitHub Copilot in JetBrains Universe releases",
-        "ja": "GitHub Copilot in JetBrains Universe releases",
-        "en": "GitHub Copilot in JetBrains Universe releases"
-      },
-      "summary": {
-        "zh": "Today, we’re making GitHub Copilot in JetBrains more capable, secure, and seamless. From GitHub Copilot Fusion’s smarter model orchestration to local sandboxes and next edit suggestions (NES), this update brings powerful improvements to how you build, review, and manage work.",
-        "ja": "Today, we’re making GitHub Copilot in JetBrains more capable, secure, and seamless. From GitHub Copilot Fusion’s smarter model orchestration to local sandboxes and next edit suggestions (NES), this update brings powerful improvements to how you build, review, and manage work.",
-        "en": "Today, we’re making GitHub Copilot in JetBrains more capable, secure, and seamless. From GitHub Copilot Fusion’s smarter model orchestration to local sandboxes and next edit suggestions (NES), this update brings powerful improvements to how you build, review, and manage work."
-      },
-      "url": "https://blog.github.com/changelog/2026-10-28-github-copilot-in-jetbrains-universe-releases",
-      "tags": [
-        "release",
-        "copilot",
-        "universe-26",
         "github",
         "changelog"
       ],
@@ -12691,97 +12601,6 @@
       ],
       "source": "GitHub Changelog",
       "sourceType": "changelog"
-    },
-    {
-      "id": "2026-09-14-openai-perplexity-improving-accuracy-with-astra",
-      "date": "2026-09-14",
-      "category": "openai",
-      "title": {
-        "zh": "Perplexity 信任 GPT-6 Astra 的端到端系统",
-        "ja": "Perplexity trusts GPT-6 Astra with end-to-end systems",
-        "en": "Perplexity trusts GPT-6 Astra with end-to-end systems"
-      },
-      "summary": {
-        "zh": "Perplexity 使用 Astra 来编写通信、更改软件和监控生产系统，并且与早期模型相比，检查频率要低得多。",
-        "ja": "Perplexity は Astra を使用して通信を作成し、ソフトウェアを変更し、実稼働システムを監視し、以前のモデルよりもチェックインの頻度を大幅に減らします。",
-        "en": "Perplexity uses Astra to write communications, change software, and monitor production systems, and checks in much less frequently than with earlier models."
-      },
-      "url": "https://openai.com/index/perplexity-improving-accuracy-with-astra",
-      "tags": [
-        "openai"
-      ],
-      "source": "OpenAI News",
-      "sourceType": "news"
-    },
-    {
-      "id": "2026-09-14-github-2026-09-14-configure-cost-and-quality-in-copilot-auto-model-selection",
-      "date": "2026-09-14",
-      "category": "github",
-      "title": {
-        "zh": "Configure cost and quality in Copilot auto model selection",
-        "ja": "Configure cost and quality in Copilot auto model selection",
-        "en": "Configure cost and quality in Copilot auto model selection"
-      },
-      "summary": {
-        "zh": "GitHub Copilot auto model selection now offers three tiers: efficiency, balance, and intelligence. Choose the tier that reflects how you want auto to weigh cost, quality, and response time for each prompt.",
-        "ja": "GitHub Copilot auto model selection now offers three tiers: efficiency, balance, and intelligence. Choose the tier that reflects how you want auto to weigh cost, quality, and response time for each prompt.",
-        "en": "GitHub Copilot auto model selection now offers three tiers: efficiency, balance, and intelligence. Choose the tier that reflects how you want auto to weigh cost, quality, and response time for each prompt."
-      },
-      "url": "https://blog.github.com/changelog/2026-09-14-configure-cost-and-quality-in-copilot-auto-model-selection",
-      "tags": [
-        "release",
-        "copilot",
-        "github",
-        "changelog"
-      ],
-      "source": "GitHub Changelog",
-      "sourceType": "changelog"
-    },
-    {
-      "id": "2026-09-14-anthropic-prefix-checks",
-      "date": "2026-09-14",
-      "category": "anthropic",
-      "title": {
-        "zh": "thinking-binding-controls-2026-08-01",
-        "ja": "thinking-binding-controls-2026-08-01",
-        "en": "thinking-binding-controls-2026-08-01"
-      },
-      "summary": {
-        "zh": "With the thinking-binding-controls-2026-08-01 beta header, input_transformations gains a second entry type, thinking_mismatch_allowed. It names a thinking block that failed the prefix check but reached the model unchanged, because the API didn’t enforce the check on that request. Log these entries to find edits to system, tools, or earlier messages before you enforce the check with prefix_mismatch_behavior. See Watch production traffic.",
-        "ja": "With the thinking-binding-controls-2026-08-01 beta header, input_transformations gains a second entry type, thinking_mismatch_allowed. It names a thinking block that failed the prefix check but reached the model unchanged, because the API didn’t enforce the check on that request. Log these entries to find edits to system, tools, or earlier messages before you enforce the check with prefix_mismatch_behavior. See Watch production traffic.",
-        "en": "With the thinking-binding-controls-2026-08-01 beta header, input_transformations gains a second entry type, thinking_mismatch_allowed. It names a thinking block that failed the prefix check but reached the model unchanged, because the API didn’t enforce the check on that request. Log these entries to find edits to system, tools, or earlier messages before you enforce the check with prefix_mismatch_behavior. See Watch production traffic."
-      },
-      "url": "https://platform.claude.com/docs/en/build-with-claude/preserved-thinking/prefix-checks#prefix-check",
-      "tags": [
-        "thinking-binding-controls-2026-08-01",
-        "anthropic",
-        "release-notes"
-      ],
-      "source": "Anthropic Release Notes",
-      "sourceType": "release-notes"
-    },
-    {
-      "id": "2026-09-14-anthropic-compaction-on-demand",
-      "date": "2026-09-14",
-      "category": "anthropic",
-      "title": {
-        "zh": "compact-2026-09-04",
-        "ja": "compact-2026-09-04",
-        "en": "compact-2026-09-04"
-      },
-      "summary": {
-        "zh": "The Messages API can now compact a conversation on demand on the Claude API, in beta with the compact-2026-09-04 beta header. Send the top-level compaction parameter, and the API returns a signed compaction block that summarizes the messages you sent. On later requests, send that block first, in place of those messages. You choose when to compact, the request can run in the background, and you can keep recent turns word for word after the summary.",
-        "ja": "The Messages API can now compact a conversation on demand on the Claude API, in beta with the compact-2026-09-04 beta header. Send the top-level compaction parameter, and the API returns a signed compaction block that summarizes the messages you sent. On later requests, send that block first, in place of those messages. You choose when to compact, the request can run in the background, and you can keep recent turns word for word after the summary.",
-        "en": "The Messages API can now compact a conversation on demand on the Claude API, in beta with the compact-2026-09-04 beta header. Send the top-level compaction parameter, and the API returns a signed compaction block that summarizes the messages you sent. On later requests, send that block first, in place of those messages. You choose when to compact, the request can run in the background, and you can keep recent turns word for word after the summary."
-      },
-      "url": "https://platform.claude.com/docs/en/build-with-claude/compaction-on-demand",
-      "tags": [
-        "compact-2026-09-04",
-        "anthropic",
-        "release-notes"
-      ],
-      "source": "Anthropic Release Notes",
-      "sourceType": "release-notes"
     }
   ]
 }

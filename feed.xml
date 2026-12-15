@@ -4,8 +4,26 @@
     <title>AI News Digest</title>
     <link>https://lijunliu-gh.github.io/ai-news-digest</link>
     <description>Official AI product updates from Anthropic, OpenAI, Google, and GitHub</description>
-    <lastBuildDate>2026-12-14</lastBuildDate>
+    <lastBuildDate>2026-12-15</lastBuildDate>
     <atom:link href="https://lijunliu-gh.github.io/ai-news-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Preserving human understanding in the age of superintelligence</title>
+      <link>https://openai.com/index/preserving-human-understanding</link>
+      <description>OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.</description>
+      <pubDate>2026-12-14</pubDate>
+      <category>openai</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">OpenAI News</source>
+      <guid isPermaLink="true">https://openai.com/index/preserving-human-understanding</guid>
+    </item>
+    <item>
+      <title>Ollive AI keeps agents in check with the Decisions API and Codex</title>
+      <link>https://openai.com/business/customer-stories/ollive-ai-decisions-api</link>
+      <description>Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.</description>
+      <pubDate>2026-12-14</pubDate>
+      <category>openai</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">OpenAI News</source>
+      <guid isPermaLink="true">https://openai.com/business/customer-stories/ollive-ai-decisions-api</guid>
+    </item>
     <item>
       <title>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
       <link>https://openai.com/index/norad-tracks-santa-2026</link>
@@ -14,6 +32,15 @@
       <category>openai</category>
       <source url="https://lijunliu-gh.github.io/ai-news-digest">OpenAI News</source>
       <guid isPermaLink="true">https://openai.com/index/norad-tracks-santa-2026</guid>
+    </item>
+    <item>
+      <title>How teams across MIXI build software with Codex</title>
+      <link>https://openai.com/business/customer-stories/mixi-codex</link>
+      <description>MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.</description>
+      <pubDate>2026-12-14</pubDate>
+      <category>openai</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">OpenAI News</source>
+      <guid isPermaLink="true">https://openai.com/business/customer-stories/mixi-codex</guid>
     </item>
     <item>
       <title>Meet Skydive</title>
@@ -277,6 +304,15 @@
       <guid isPermaLink="true">https://www.anthropic.com/news/risk-report-updates</guid>
     </item>
     <item>
+      <title>Report usage and cost by project and project tag</title>
+      <link>https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api/projects-and-project-tags</link>
+      <description>You can now break down usage and cost by claude.ai project and project tag in the Usage and Cost Analytics API. This is in beta for Claude Enterprise organizations with access to project tags. See Report usage and cost by project and project tag.</description>
+      <pubDate>2026-12-10</pubDate>
+      <category>anthropic</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic Release Notes</source>
+      <guid isPermaLink="true">https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api/projects-and-project-tags</guid>
+    </item>
+    <item>
       <title>Classify Claude Enterprise usage and cost with project tags</title>
       <link>https://platform.claude.com/docs/en/manage-claude/project-tags</link>
       <description>You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost. List your tag keys, add values to a tag key’s list, and set the tags on claude.ai projects from your own systems. The Admin API for project tags is in beta. See Classify Claude Enterprise usage and cost with project tags.</description>
@@ -419,42 +455,6 @@
       <category>anthropic</category>
       <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic Release Notes</source>
       <guid isPermaLink="true">https://platform.claude.com/docs/en/managed-agents/async-tools</guid>
-    </item>
-    <item>
-      <title>ant</title>
-      <link>https://platform.claude.com/docs/en/manage-claude/opentelemetry/api#admin-api-and-cli</link>
-      <description>API keys from the Claude Console, including Admin API keys, can now only view and test telemetry destinations. To add, change, disable, or delete one, use the Console, sign in to the ant CLI as an admin, or use a service account’s org:admin token. With a sign-in or a token, leave ANTHROPIC_API_KEY unset. See Admin API and CLI.</description>
-      <pubDate>2026-12-09</pubDate>
-      <category>anthropic</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic Release Notes</source>
-      <guid isPermaLink="true">https://platform.claude.com/docs/en/manage-claude/opentelemetry/api#admin-api-and-cli</guid>
-    </item>
-    <item>
-      <title>Scaling a coordinated response to critical vulnerabilities</title>
-      <link>https://openai.com/index/vulnerability-response-with-ai</link>
-      <description>Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.</description>
-      <pubDate>2026-12-08</pubDate>
-      <category>openai</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">OpenAI News</source>
-      <guid isPermaLink="true">https://openai.com/index/vulnerability-response-with-ai</guid>
-    </item>
-    <item>
-      <title>Millennium expands access to OpenAI models and expertise</title>
-      <link>https://openai.com/index/millennium-expands-openai-access</link>
-      <description>Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.</description>
-      <pubDate>2026-12-08</pubDate>
-      <category>openai</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">OpenAI News</source>
-      <guid isPermaLink="true">https://openai.com/index/millennium-expands-openai-access</guid>
-    </item>
-    <item>
-      <title>Nano Banana 3 brings precise creative control to your images</title>
-      <link>https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images</link>
-      <description>Nano Banana 3 brings precise creative control to your images</description>
-      <pubDate>2026-12-08</pubDate>
-      <category>google</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">Google DeepMind News</source>
-      <guid isPermaLink="true">https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images</guid>
     </item>
   </channel>
 </rss>
