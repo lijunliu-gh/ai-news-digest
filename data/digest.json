@@ -1,7 +1,30 @@
 {
-  "lastUpdated": "2026-12-15",
+  "lastUpdated": "2026-12-16",
   "windowMonths": 3,
   "items": [
+    {
+      "id": "2026-12-16-anthropic-api",
+      "date": "2026-12-16",
+      "category": "anthropic",
+      "title": {
+        "zh": "anthropic.model_request",
+        "ja": "anthropic.model_request",
+        "en": "anthropic.model_request"
+      },
+      "summary": {
+        "zh": "API tracing now covers the advisor tool ’s calls to its model. Each call has an anthropic.model_request span with the advisor’s model and token usage.",
+        "ja": "API tracing now covers the advisor tool ’s calls to its model. Each call has an anthropic.model_request span with the advisor’s model and token usage.",
+        "en": "API tracing now covers the advisor tool ’s calls to its model. Each call has an anthropic.model_request span with the advisor’s model and token usage."
+      },
+      "url": "https://platform.claude.com/docs/en/manage-claude/opentelemetry/api",
+      "tags": [
+        "anthropic-model-request",
+        "anthropic",
+        "release-notes"
+      ],
+      "source": "Anthropic Release Notes",
+      "sourceType": "release-notes"
+    },
     {
       "id": "2026-12-15-openai-meesho-code-review-codex",
       "date": "2026-12-15",
@@ -66,6 +89,29 @@
       ],
       "source": "OpenAI News",
       "sourceType": "news"
+    },
+    {
+      "id": "2026-12-15-google-release-notes",
+      "date": "2026-12-15",
+      "category": "google",
+      "title": {
+        "zh": "Decisions API and Gemini Decision 2 (Preview)",
+        "ja": "Decisions API and Gemini Decision 2 (Preview)",
+        "en": "Decisions API and Gemini Decision 2 (Preview)"
+      },
+      "summary": {
+        "zh": "Feature Decisions API and Gemini Decision 2 (Preview) The Decisions API and Gemini Decision 2 ( gemini-decision-2 ) are available in Preview on the Gemini platform. The Decisions API provides a single-pass interface for high-throughput classification, routing, gating, and rubric-scoring workloads: Typed question batching with zero output tokens: Evaluates 1 to 1,000 named yes-or-no ( noul ), multiple-choice ( choice ), and rubric-scored ( score ) questions against shared text, image, audio...",
+        "ja": "Feature Decisions API and Gemini Decision 2 (Preview) The Decisions API and Gemini Decision 2 ( gemini-decision-2 ) are available in Preview on the Gemini platform. The Decisions API provides a single-pass interface for high-throughput classification, routing, gating, and rubric-scoring workloads: Typed question batching with zero output tokens: Evaluates 1 to 1,000 named yes-or-no ( noul ), multiple-choice ( choice ), and rubric-scored ( score ) questions against shared text, image, audio...",
+        "en": "Feature Decisions API and Gemini Decision 2 (Preview) The Decisions API and Gemini Decision 2 ( gemini-decision-2 ) are available in Preview on the Gemini platform. The Decisions API provides a single-pass interface for high-throughput classification, routing, gating, and rubric-scoring workloads: Typed question batching with zero output tokens: Evaluates 1 to 1,000 named yes-or-no ( noul ), multiple-choice ( choice ), and rubric-scored ( score ) questions against shared text, image, audio..."
+      },
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_15_2026-decisions-api-and-gemini-decision-2-preview",
+      "tags": [
+        "feature",
+        "google",
+        "release-notes"
+      ],
+      "source": "Google Cloud Release Notes",
+      "sourceType": "release-notes"
     },
     {
       "id": "2026-12-15-google-lyria-4-evolving-music-generation-into-co-production",
@@ -133,6 +179,28 @@
         "google"
       ],
       "source": "Google Blog",
+      "sourceType": "news"
+    },
+    {
+      "id": "2026-12-15-google-gemini-decision-2-a-frontier-decision-model",
+      "date": "2026-12-15",
+      "category": "google",
+      "title": {
+        "zh": "Gemini Decision 2: A frontier decision model",
+        "ja": "Gemini Decision 2: A frontier decision model",
+        "en": "Gemini Decision 2: A frontier decision model"
+      },
+      "summary": {
+        "zh": "Gemini Decision 2: A frontier decision model",
+        "ja": "Gemini Decision 2: A frontier decision model",
+        "en": "Gemini Decision 2: A frontier decision model"
+      },
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+      "tags": [
+        "google-deepmind",
+        "google"
+      ],
+      "source": "Google DeepMind News",
       "sourceType": "news"
     },
     {
@@ -233,6 +301,30 @@
       "sourceType": "changelog"
     },
     {
+      "id": "2026-12-15-github-2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+      "date": "2026-12-15",
+      "category": "github",
+      "title": {
+        "zh": "Kimi K3.1 Pro is now available in GitHub Copilot",
+        "ja": "Kimi K3.1 Pro is now available in GitHub Copilot",
+        "en": "Kimi K3.1 Pro is now available in GitHub Copilot"
+      },
+      "summary": {
+        "zh": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot. GitHub hosts Kimi K3.1 Pro on Fireworks AI.",
+        "ja": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot. GitHub hosts Kimi K3.1 Pro on Fireworks AI.",
+        "en": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot. GitHub hosts Kimi K3.1 Pro on Fireworks AI."
+      },
+      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+      "tags": [
+        "improvement",
+        "copilot",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
       "id": "2026-12-15-github-2026-12-15-github-noodles-in-technical-preview",
       "date": "2026-12-15",
       "category": "github",
@@ -250,6 +342,78 @@
       "tags": [
         "release",
         "collaboration-tools",
+        "copilot",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
+      "id": "2026-12-15-github-2026-12-15-github-enterprise-server-3-23-ga",
+      "date": "2026-12-15",
+      "category": "github",
+      "title": {
+        "zh": "GitHub Enterprise Server 3.23 is now generally available",
+        "ja": "GitHub Enterprise Server 3.23 is now generally available",
+        "en": "GitHub Enterprise Server 3.23 is now generally available"
+      },
+      "summary": {
+        "zh": "GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release: When working in GitHub Projects, you can create more precise project views by combining filters with logical OR, explicit AND, and parentheses for grouping.",
+        "ja": "GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release: When working in GitHub Projects, you can create more precise project views by combining filters with logical OR, explicit AND, and parentheses for grouping.",
+        "en": "GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release: When working in GitHub Projects, you can create more precise project views by combining filters with logical OR, explicit AND, and parentheses for grouping."
+      },
+      "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga",
+      "tags": [
+        "release",
+        "enterprise-management-tools",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
+      "id": "2026-12-15-github-2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+      "date": "2026-12-15",
+      "category": "github",
+      "title": {
+        "zh": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+        "ja": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+        "en": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available"
+      },
+      "summary": {
+        "zh": "GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository data are stored. GitHub Enterprise Cloud is a multi-tenant, enterprise SaaS deployment option of GitHub Enterprise, powered by Microsoft Azure.",
+        "ja": "GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository data are stored. GitHub Enterprise Cloud is a multi-tenant, enterprise SaaS deployment option of GitHub Enterprise, powered by Microsoft Azure.",
+        "en": "GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository data are stored. GitHub Enterprise Cloud is a multi-tenant, enterprise SaaS deployment option of GitHub Enterprise, powered by Microsoft Azure."
+      },
+      "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+      "tags": [
+        "release",
+        "enterprise-management-tools",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
+      "id": "2026-12-15-github-2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
+      "date": "2026-12-15",
+      "category": "github",
+      "title": {
+        "zh": "GitHub Copilot models deprecated on December 14, 2026",
+        "ja": "GitHub Copilot models deprecated on December 14, 2026",
+        "en": "GitHub Copilot models deprecated on December 14, 2026"
+      },
+      "summary": {
+        "zh": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku 4.5 remains available to individual GitHub Copilot subscribers on annual plans.",
+        "ja": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku 4.5 remains available to individual GitHub Copilot subscribers on annual plans.",
+        "en": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku 4.5 remains available to individual GitHub Copilot subscribers on annual plans."
+      },
+      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
+      "tags": [
+        "retired",
         "copilot",
         "github",
         "changelog"
@@ -393,6 +557,48 @@
         "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
       },
       "url": "https://www.anthropic.com/news/security",
+      "tags": [
+        "anthropic"
+      ],
+      "source": "Anthropic News",
+      "sourceType": "news"
+    },
+    {
+      "id": "2026-12-15-anthropic-policy-principles-embedded-evaluators",
+      "date": "2026-12-15",
+      "category": "anthropic",
+      "title": {
+        "zh": "Policy principles for embedding independent evaluators in frontier AI companies",
+        "ja": "Policy principles for embedding independent evaluators in frontier AI companies",
+        "en": "Policy principles for embedding independent evaluators in frontier AI companies"
+      },
+      "summary": {
+        "zh": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+        "ja": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+        "en": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action."
+      },
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "tags": [
+        "anthropic"
+      ],
+      "source": "Anthropic News",
+      "sourceType": "news"
+    },
+    {
+      "id": "2026-12-15-anthropic-policy",
+      "date": "2026-12-15",
+      "category": "anthropic",
+      "title": {
+        "zh": "Policy",
+        "ja": "Policy",
+        "en": "Policy"
+      },
+      "summary": {
+        "zh": "Anthropic 是一家人工智能安全和研究公司，致力于构建可靠、可解释和可操纵的人工智能系统。",
+        "ja": "Anthropic は、信頼性が高く、解釈可能で、操作可能な AI システムの構築に取り組んでいる AI の安全性と研究を行う会社です。",
+        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+      },
+      "url": "https://www.anthropic.com/news/policy",
       "tags": [
         "anthropic"
       ],
@@ -9639,27 +9845,6 @@
       "sourceType": "changelog"
     },
     {
-      "id": "2026-10-15-anthropic-policy",
-      "date": "2026-10-15",
-      "category": "anthropic",
-      "title": {
-        "zh": "Policy",
-        "ja": "Policy",
-        "en": "Policy"
-      },
-      "summary": {
-        "zh": "Anthropic 是一家人工智能安全和研究公司，致力于构建可靠、可解释和可操纵的人工智能系统。",
-        "ja": "Anthropic は、信頼性が高く、解釈可能で、操作可能な AI システムの構築に取り組んでいる AI の安全性と研究を行う会社です。",
-        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
-      },
-      "url": "https://www.anthropic.com/news/policy",
-      "tags": [
-        "anthropic"
-      ],
-      "source": "Anthropic News",
-      "sourceType": "news"
-    },
-    {
       "id": "2026-10-15-anthropic-list",
       "date": "2026-10-15",
       "category": "anthropic",
@@ -9991,82 +10176,6 @@
       "sourceType": "changelog"
     },
     {
-      "id": "2026-10-13-github-2026-10-13-enterprise-managed-settings-enforcement-updates",
-      "date": "2026-10-13",
-      "category": "github",
-      "title": {
-        "zh": "Enterprise managed settings enforcement updates",
-        "ja": "Enterprise managed settings enforcement updates",
-        "en": "Enterprise managed settings enforcement updates"
-      },
-      "summary": {
-        "zh": "Enterprise administrators can now require supported GitHub Copilot clients to retrieve current server-managed settings at startup instead of relying on a cached policy. We are also adding minimum client version requirements to governance-focused managed settings keys over time, starting with the sandbox key.",
-        "ja": "Enterprise administrators can now require supported GitHub Copilot clients to retrieve current server-managed settings at startup instead of relying on a cached policy. We are also adding minimum client version requirements to governance-focused managed settings keys over time, starting with the sandbox key.",
-        "en": "Enterprise administrators can now require supported GitHub Copilot clients to retrieve current server-managed settings at startup instead of relying on a cached policy. We are also adding minimum client version requirements to governance-focused managed settings keys over time, starting with the sandbox key."
-      },
-      "url": "https://blog.github.com/changelog/2026-10-13-enterprise-managed-settings-enforcement-updates",
-      "tags": [
-        "improvement",
-        "client-apps",
-        "copilot",
-        "enterprise-management-tools",
-        "github",
-        "changelog"
-      ],
-      "source": "GitHub Changelog",
-      "sourceType": "changelog"
-    },
-    {
-      "id": "2026-10-13-github-2026-10-13-code-scanning-ai-scan-metrics-in-security-overview",
-      "date": "2026-10-13",
-      "category": "github",
-      "title": {
-        "zh": "Code scanning AI Scan metrics in security overview",
-        "ja": "Code scanning AI Scan metrics in security overview",
-        "en": "Code scanning AI Scan metrics in security overview"
-      },
-      "summary": {
-        "zh": "Organization and enterprise administrators can now observe the impact of AI Scan for pull requests in security overview. New metrics show how many AI Scan findings were generated, resolved, the remediation rate, which repositories generated findings, trends over the selected reporting period, and how often developers applied autofix suggestions.",
-        "ja": "Organization and enterprise administrators can now observe the impact of AI Scan for pull requests in security overview. New metrics show how many AI Scan findings were generated, resolved, the remediation rate, which repositories generated findings, trends over the selected reporting period, and how often developers applied autofix suggestions.",
-        "en": "Organization and enterprise administrators can now observe the impact of AI Scan for pull requests in security overview. New metrics show how many AI Scan findings were generated, resolved, the remediation rate, which repositories generated findings, trends over the selected reporting period, and how often developers applied autofix suggestions."
-      },
-      "url": "https://blog.github.com/changelog/2026-10-13-code-scanning-ai-scan-metrics-in-security-overview",
-      "tags": [
-        "improvement",
-        "application-security",
-        "github",
-        "changelog"
-      ],
-      "source": "GitHub Changelog",
-      "sourceType": "changelog"
-    },
-    {
-      "id": "2026-10-12-github-2026-10-12-client-telemetry-user-attribution-and-configurable-capture",
-      "date": "2026-10-12",
-      "category": "github",
-      "title": {
-        "zh": "Client telemetry user attribution and configurable capture",
-        "ja": "Client telemetry user attribution and configurable capture",
-        "en": "Client telemetry user attribution and configurable capture"
-      },
-      "summary": {
-        "zh": "Enterprise administrators can now use telemetry in managed settings to attribute GitHub Copilot activity to a user without collecting their prompts, responses, or tool content. The telemetry.capture.identity setting adds three attributes to OpenTelemetry (OTel) data: user.name: The authenticated Copilot account name, currently the GitHub login.",
-        "ja": "Enterprise administrators can now use telemetry in managed settings to attribute GitHub Copilot activity to a user without collecting their prompts, responses, or tool content. The telemetry.capture.identity setting adds three attributes to OpenTelemetry (OTel) data: user.name: The authenticated Copilot account name, currently the GitHub login.",
-        "en": "Enterprise administrators can now use telemetry in managed settings to attribute GitHub Copilot activity to a user without collecting their prompts, responses, or tool content. The telemetry.capture.identity setting adds three attributes to OpenTelemetry (OTel) data: user.name: The authenticated Copilot account name, currently the GitHub login."
-      },
-      "url": "https://blog.github.com/changelog/2026-10-12-client-telemetry-user-attribution-and-configurable-capture",
-      "tags": [
-        "improvement",
-        "client-apps",
-        "copilot",
-        "enterprise-management-tools",
-        "github",
-        "changelog"
-      ],
-      "source": "GitHub Changelog",
-      "sourceType": "changelog"
-    },
-    {
       "id": "2026-10-12-anthropic-distillation-defenses",
       "date": "2026-10-12",
       "category": "anthropic",
@@ -10086,31 +10195,6 @@
       ],
       "source": "Anthropic News",
       "sourceType": "news"
-    },
-    {
-      "id": "2026-10-10-github-2026-10-10-new-controls-and-chat-improvements-in-copilot-for-jetbrains",
-      "date": "2026-10-10",
-      "category": "github",
-      "title": {
-        "zh": "New controls and chat improvements in Copilot for JetBrains",
-        "ja": "New controls and chat improvements in Copilot for JetBrains",
-        "en": "New controls and chat improvements in Copilot for JetBrains"
-      },
-      "summary": {
-        "zh": "This update brings more control over default models and MCP server in GitHub Copilot for JetBrains. It also makes diagnostics easier to address, improves chat navigation and account controls, and strengthens reliability across agent sessions, customizations, and worktrees.",
-        "ja": "This update brings more control over default models and MCP server in GitHub Copilot for JetBrains. It also makes diagnostics easier to address, improves chat navigation and account controls, and strengthens reliability across agent sessions, customizations, and worktrees.",
-        "en": "This update brings more control over default models and MCP server in GitHub Copilot for JetBrains. It also makes diagnostics easier to address, improves chat navigation and account controls, and strengthens reliability across agent sessions, customizations, and worktrees."
-      },
-      "url": "https://blog.github.com/changelog/2026-10-10-new-controls-and-chat-improvements-in-copilot-for-jetbrains",
-      "tags": [
-        "release",
-        "copilot",
-        "enterprise-management-tools",
-        "github",
-        "changelog"
-      ],
-      "source": "GitHub Changelog",
-      "sourceType": "changelog"
     },
     {
       "id": "2026-10-09-openai-sophos",
@@ -13027,53 +13111,6 @@
       "tags": [
         "improvement",
         "application-security",
-        "github",
-        "changelog"
-      ],
-      "source": "GitHub Changelog",
-      "sourceType": "changelog"
-    },
-    {
-      "id": "2026-09-15-google-introducing-gemini-3-8-live-and-3-8-live-extended-thinking",
-      "date": "2026-09-15",
-      "category": "google",
-      "title": {
-        "zh": "Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking",
-        "ja": "Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking",
-        "en": "Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking"
-      },
-      "summary": {
-        "zh": "Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking",
-        "ja": "Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking",
-        "en": "Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking"
-      },
-      "url": "https://deepmind.google/blog/introducing-gemini-3-8-live-and-3-8-live-extended-thinking",
-      "tags": [
-        "google-deepmind",
-        "google"
-      ],
-      "source": "Google DeepMind News",
-      "sourceType": "news"
-    },
-    {
-      "id": "2026-09-15-github-2026-09-15-github-copilot-suggests-custom-properties-definitions",
-      "date": "2026-09-15",
-      "category": "github",
-      "title": {
-        "zh": "GitHub Copilot suggests custom properties definitions",
-        "ja": "GitHub Copilot suggests custom properties definitions",
-        "en": "GitHub Copilot suggests custom properties definitions"
-      },
-      "summary": {
-        "zh": "GitHub Copilot can now suggest allowed values when you create a custom property for repositories in your organization. This feature is in public preview for GitHub Copilot Business and Copilot Enterprise plans.",
-        "ja": "GitHub Copilot can now suggest allowed values when you create a custom property for repositories in your organization. This feature is in public preview for GitHub Copilot Business and Copilot Enterprise plans.",
-        "en": "GitHub Copilot can now suggest allowed values when you create a custom property for repositories in your organization. This feature is in public preview for GitHub Copilot Business and Copilot Enterprise plans."
-      },
-      "url": "https://blog.github.com/changelog/2026-09-15-github-copilot-suggests-custom-properties-definitions",
-      "tags": [
-        "release",
-        "copilot",
-        "platform-governance",
         "github",
         "changelog"
       ],
