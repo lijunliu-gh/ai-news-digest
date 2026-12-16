@@ -3,6 +3,31 @@
   "windowMonths": 3,
   "items": [
     {
+      "id": "2026-12-16-github-2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
+      "date": "2026-12-16",
+      "category": "github",
+      "title": {
+        "zh": "On-demand secret scanning expands to VS Code Chat",
+        "ja": "On-demand secret scanning expands to VS Code Chat",
+        "en": "On-demand secret scanning expands to VS Code Chat"
+      },
+      "summary": {
+        "zh": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in until January 29, 2027, when it will run by default during on-demand security reviews across these surfaces.",
+        "ja": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in until January 29, 2027, when it will run by default during on-demand security reviews across these surfaces.",
+        "en": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in until January 29, 2027, when it will run by default during on-demand security reviews across these surfaces."
+      },
+      "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
+      "tags": [
+        "release",
+        "copilot",
+        "application-security",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
       "id": "2026-12-16-anthropic-api",
       "date": "2026-12-16",
       "category": "anthropic",
@@ -10176,6 +10201,82 @@
       "sourceType": "changelog"
     },
     {
+      "id": "2026-10-13-github-2026-10-13-enterprise-managed-settings-enforcement-updates",
+      "date": "2026-10-13",
+      "category": "github",
+      "title": {
+        "zh": "Enterprise managed settings enforcement updates",
+        "ja": "Enterprise managed settings enforcement updates",
+        "en": "Enterprise managed settings enforcement updates"
+      },
+      "summary": {
+        "zh": "Enterprise administrators can now require supported GitHub Copilot clients to retrieve current server-managed settings at startup instead of relying on a cached policy. We are also adding minimum client version requirements to governance-focused managed settings keys over time, starting with the sandbox key.",
+        "ja": "Enterprise administrators can now require supported GitHub Copilot clients to retrieve current server-managed settings at startup instead of relying on a cached policy. We are also adding minimum client version requirements to governance-focused managed settings keys over time, starting with the sandbox key.",
+        "en": "Enterprise administrators can now require supported GitHub Copilot clients to retrieve current server-managed settings at startup instead of relying on a cached policy. We are also adding minimum client version requirements to governance-focused managed settings keys over time, starting with the sandbox key."
+      },
+      "url": "https://blog.github.com/changelog/2026-10-13-enterprise-managed-settings-enforcement-updates",
+      "tags": [
+        "improvement",
+        "client-apps",
+        "copilot",
+        "enterprise-management-tools",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
+      "id": "2026-10-13-github-2026-10-13-code-scanning-ai-scan-metrics-in-security-overview",
+      "date": "2026-10-13",
+      "category": "github",
+      "title": {
+        "zh": "Code scanning AI Scan metrics in security overview",
+        "ja": "Code scanning AI Scan metrics in security overview",
+        "en": "Code scanning AI Scan metrics in security overview"
+      },
+      "summary": {
+        "zh": "Organization and enterprise administrators can now observe the impact of AI Scan for pull requests in security overview. New metrics show how many AI Scan findings were generated, resolved, the remediation rate, which repositories generated findings, trends over the selected reporting period, and how often developers applied autofix suggestions.",
+        "ja": "Organization and enterprise administrators can now observe the impact of AI Scan for pull requests in security overview. New metrics show how many AI Scan findings were generated, resolved, the remediation rate, which repositories generated findings, trends over the selected reporting period, and how often developers applied autofix suggestions.",
+        "en": "Organization and enterprise administrators can now observe the impact of AI Scan for pull requests in security overview. New metrics show how many AI Scan findings were generated, resolved, the remediation rate, which repositories generated findings, trends over the selected reporting period, and how often developers applied autofix suggestions."
+      },
+      "url": "https://blog.github.com/changelog/2026-10-13-code-scanning-ai-scan-metrics-in-security-overview",
+      "tags": [
+        "improvement",
+        "application-security",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
+      "id": "2026-10-12-github-2026-10-12-client-telemetry-user-attribution-and-configurable-capture",
+      "date": "2026-10-12",
+      "category": "github",
+      "title": {
+        "zh": "Client telemetry user attribution and configurable capture",
+        "ja": "Client telemetry user attribution and configurable capture",
+        "en": "Client telemetry user attribution and configurable capture"
+      },
+      "summary": {
+        "zh": "Enterprise administrators can now use telemetry in managed settings to attribute GitHub Copilot activity to a user without collecting their prompts, responses, or tool content. The telemetry.capture.identity setting adds three attributes to OpenTelemetry (OTel) data: user.name: The authenticated Copilot account name, currently the GitHub login.",
+        "ja": "Enterprise administrators can now use telemetry in managed settings to attribute GitHub Copilot activity to a user without collecting their prompts, responses, or tool content. The telemetry.capture.identity setting adds three attributes to OpenTelemetry (OTel) data: user.name: The authenticated Copilot account name, currently the GitHub login.",
+        "en": "Enterprise administrators can now use telemetry in managed settings to attribute GitHub Copilot activity to a user without collecting their prompts, responses, or tool content. The telemetry.capture.identity setting adds three attributes to OpenTelemetry (OTel) data: user.name: The authenticated Copilot account name, currently the GitHub login."
+      },
+      "url": "https://blog.github.com/changelog/2026-10-12-client-telemetry-user-attribution-and-configurable-capture",
+      "tags": [
+        "improvement",
+        "client-apps",
+        "copilot",
+        "enterprise-management-tools",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
       "id": "2026-10-12-anthropic-distillation-defenses",
       "date": "2026-10-12",
       "category": "anthropic",
@@ -10195,6 +10296,31 @@
       ],
       "source": "Anthropic News",
       "sourceType": "news"
+    },
+    {
+      "id": "2026-10-10-github-2026-10-10-new-controls-and-chat-improvements-in-copilot-for-jetbrains",
+      "date": "2026-10-10",
+      "category": "github",
+      "title": {
+        "zh": "New controls and chat improvements in Copilot for JetBrains",
+        "ja": "New controls and chat improvements in Copilot for JetBrains",
+        "en": "New controls and chat improvements in Copilot for JetBrains"
+      },
+      "summary": {
+        "zh": "This update brings more control over default models and MCP server in GitHub Copilot for JetBrains. It also makes diagnostics easier to address, improves chat navigation and account controls, and strengthens reliability across agent sessions, customizations, and worktrees.",
+        "ja": "This update brings more control over default models and MCP server in GitHub Copilot for JetBrains. It also makes diagnostics easier to address, improves chat navigation and account controls, and strengthens reliability across agent sessions, customizations, and worktrees.",
+        "en": "This update brings more control over default models and MCP server in GitHub Copilot for JetBrains. It also makes diagnostics easier to address, improves chat navigation and account controls, and strengthens reliability across agent sessions, customizations, and worktrees."
+      },
+      "url": "https://blog.github.com/changelog/2026-10-10-new-controls-and-chat-improvements-in-copilot-for-jetbrains",
+      "tags": [
+        "release",
+        "copilot",
+        "enterprise-management-tools",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
     },
     {
       "id": "2026-10-09-openai-sophos",
