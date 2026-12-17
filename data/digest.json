@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-17",
   "windowMonths": 3,
   "items": [
     {
@@ -364,6 +364,29 @@
       "url": "https://platform.claude.com/docs/en/manage-claude/compliance-activity-feed",
       "tags": [
         "platform-telemetry-destination-created",
+        "anthropic",
+        "release-notes"
+      ],
+      "source": "Anthropic Release Notes",
+      "sourceType": "release-notes"
+    },
+    {
+      "id": "2026-12-16-anthropic-chat-and-session-tags",
+      "date": "2026-12-16",
+      "category": "anthropic",
+      "title": {
+        "zh": "Include chat and session tags in a report",
+        "ja": "Include chat and session tags in a report",
+        "en": "Include chat and session tags in a report"
+      },
+      "summary": {
+        "zh": "The Usage and Cost Analytics API can now break down usage and cost by tag, such as a cost code, across projects and the chats and sessions outside them. This is in beta for eligible Claude Enterprise organizations. See Include chat and session tags in a report.",
+        "ja": "The Usage and Cost Analytics API can now break down usage and cost by tag, such as a cost code, across projects and the chats and sessions outside them. This is in beta for eligible Claude Enterprise organizations. See Include chat and session tags in a report.",
+        "en": "The Usage and Cost Analytics API can now break down usage and cost by tag, such as a cost code, across projects and the chats and sessions outside them. This is in beta for eligible Claude Enterprise organizations. See Include chat and session tags in a report."
+      },
+      "url": "https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api/projects-and-project-tags/chat-and-session-tags",
+      "tags": [
+        "include-chat-and-session-tags-in-a-report",
         "anthropic",
         "release-notes"
       ],
@@ -2939,6 +2962,29 @@
       "url": "https://platform.claude.com/docs/en/manage-claude/compliance-sessions#retrieve-remote-sessions",
       "tags": [
         "order-by-updated-at",
+        "anthropic",
+        "release-notes"
+      ],
+      "source": "Anthropic Release Notes",
+      "sourceType": "release-notes"
+    },
+    {
+      "id": "2026-12-03-anthropic-claude-tag-api",
+      "date": "2026-12-03",
+      "category": "anthropic",
+      "title": {
+        "zh": "experimental-claude-tag-2026-10-21",
+        "ja": "experimental-claude-tag-2026-10-21",
+        "en": "experimental-claude-tag-2026-10-21"
+      },
+      "summary": {
+        "zh": "The Claude Tag API can now read and replace the GitHub repositories and the plugins in an Access bundle. The endpoints are in beta for Claude Enterprise organizations, with the experimental-claude-tag-2026-10-21 beta header. See Manage a Claude Tag Bundle’s repositories and Manage a Claude Tag Bundle’s plugins.",
+        "ja": "The Claude Tag API can now read and replace the GitHub repositories and the plugins in an Access bundle. The endpoints are in beta for Claude Enterprise organizations, with the experimental-claude-tag-2026-10-21 beta header. See Manage a Claude Tag Bundle’s repositories and Manage a Claude Tag Bundle’s plugins.",
+        "en": "The Claude Tag API can now read and replace the GitHub repositories and the plugins in an Access bundle. The endpoints are in beta for Claude Enterprise organizations, with the experimental-claude-tag-2026-10-21 beta header. See Manage a Claude Tag Bundle’s repositories and Manage a Claude Tag Bundle’s plugins."
+      },
+      "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api",
+      "tags": [
+        "experimental-claude-tag-2026-10-21",
         "anthropic",
         "release-notes"
       ],
@@ -9040,29 +9086,6 @@
       "sourceType": "changelog"
     },
     {
-      "id": "2026-10-23-anthropic-claude-tag-api",
-      "date": "2026-10-23",
-      "category": "anthropic",
-      "title": {
-        "zh": "experimental-claude-tag-2026-10-21",
-        "ja": "experimental-claude-tag-2026-10-21",
-        "en": "experimental-claude-tag-2026-10-21"
-      },
-      "summary": {
-        "zh": "The Claude Tag API is available in beta for Claude Enterprise organizations with the experimental-claude-tag-2026-10-21 beta header. Its /v1/organizations/claude_tag/ endpoints read and change Claude Tag settings on Slack channels and Slack workspaces, show which settings apply in a channel and where each comes from, and attach Access bundles. Call it with an Admin API key that your primary owner creates in claude.ai with the read:claude_tag or write:claude_tag scope.",
-        "ja": "The Claude Tag API is available in beta for Claude Enterprise organizations with the experimental-claude-tag-2026-10-21 beta header. Its /v1/organizations/claude_tag/ endpoints read and change Claude Tag settings on Slack channels and Slack workspaces, show which settings apply in a channel and where each comes from, and attach Access bundles. Call it with an Admin API key that your primary owner creates in claude.ai with the read:claude_tag or write:claude_tag scope.",
-        "en": "The Claude Tag API is available in beta for Claude Enterprise organizations with the experimental-claude-tag-2026-10-21 beta header. Its /v1/organizations/claude_tag/ endpoints read and change Claude Tag settings on Slack channels and Slack workspaces, show which settings apply in a channel and where each comes from, and attach Access bundles. Call it with an Admin API key that your primary owner creates in claude.ai with the read:claude_tag or write:claude_tag scope."
-      },
-      "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api",
-      "tags": [
-        "experimental-claude-tag-2026-10-21",
-        "anthropic",
-        "release-notes"
-      ],
-      "source": "Anthropic Release Notes",
-      "sourceType": "release-notes"
-    },
-    {
       "id": "2026-10-22-openai-uber-chatgpt-work-rollout",
       "date": "2026-10-22",
       "category": "openai",
@@ -13376,140 +13399,6 @@
       ],
       "source": "Anthropic News",
       "sourceType": "news"
-    },
-    {
-      "id": "2026-09-16-openai-unlocking-new-ways-of-working",
-      "date": "2026-09-16",
-      "category": "openai",
-      "title": {
-        "zh": "How workers are unlocking new ways of working",
-        "ja": "How workers are unlocking new ways of working",
-        "en": "How workers are unlocking new ways of working"
-      },
-      "summary": {
-        "zh": "New OpenAI Economic Research shows how workers use AI beyond traditional roles and which new activities become recurring parts of their work.",
-        "ja": "New OpenAI Economic Research shows how workers use AI beyond traditional roles and which new activities become recurring parts of their work.",
-        "en": "New OpenAI Economic Research shows how workers use AI beyond traditional roles and which new activities become recurring parts of their work."
-      },
-      "url": "https://openai.com/index/unlocking-new-ways-of-working",
-      "tags": [
-        "global-affairs",
-        "openai"
-      ],
-      "source": "OpenAI News",
-      "sourceType": "news"
-    },
-    {
-      "id": "2026-09-16-openai-reimagining-advertising-with-ai",
-      "date": "2026-09-16",
-      "category": "openai",
-      "title": {
-        "zh": "Reimagining advertising with AI",
-        "ja": "Reimagining advertising with AI",
-        "en": "Reimagining advertising with AI"
-      },
-      "summary": {
-        "zh": "Explore new AI-powered advertising experiences from OpenAI, including Sponsored Agents, tools for marketers, and integrations with HubSpot and Shopify.",
-        "ja": "Explore new AI-powered advertising experiences from OpenAI, including Sponsored Agents, tools for marketers, and integrations with HubSpot and Shopify.",
-        "en": "Explore new AI-powered advertising experiences from OpenAI, including Sponsored Agents, tools for marketers, and integrations with HubSpot and Shopify."
-      },
-      "url": "https://openai.com/index/reimagining-advertising-with-ai",
-      "tags": [
-        "product",
-        "openai"
-      ],
-      "source": "OpenAI News",
-      "sourceType": "news"
-    },
-    {
-      "id": "2026-09-16-openai-model-misalignment-reporting-framework",
-      "date": "2026-09-16",
-      "category": "openai",
-      "title": {
-        "zh": "Our framework for reporting model misalignment",
-        "ja": "Our framework for reporting model misalignment",
-        "en": "Our framework for reporting model misalignment"
-      },
-      "summary": {
-        "zh": "OpenAI shares a framework for tracking, investigating, and disclosing model misalignment, alongside six reports of unexpected or concerning model behavior.",
-        "ja": "OpenAI shares a framework for tracking, investigating, and disclosing model misalignment, alongside six reports of unexpected or concerning model behavior.",
-        "en": "OpenAI shares a framework for tracking, investigating, and disclosing model misalignment, alongside six reports of unexpected or concerning model behavior."
-      },
-      "url": "https://openai.com/index/model-misalignment-reporting-framework",
-      "tags": [
-        "research",
-        "openai"
-      ],
-      "source": "OpenAI News",
-      "sourceType": "news"
-    },
-    {
-      "id": "2026-09-16-openai-how-to-connect-ai-usage-to-business-value",
-      "date": "2026-09-16",
-      "category": "openai",
-      "title": {
-        "zh": "How to connect AI usage to business value",
-        "ja": "How to connect AI usage to business value",
-        "en": "How to connect AI usage to business value"
-      },
-      "summary": {
-        "zh": "Learn how ChatGPT Work and Codex analytics help teams understand AI usage and spend, identify training needs, and connect adoption to business outcomes.",
-        "ja": "Learn how ChatGPT Work and Codex analytics help teams understand AI usage and spend, identify training needs, and connect adoption to business outcomes.",
-        "en": "Learn how ChatGPT Work and Codex analytics help teams understand AI usage and spend, identify training needs, and connect adoption to business outcomes."
-      },
-      "url": "https://openai.com/index/how-to-connect-ai-usage-to-business-value",
-      "tags": [
-        "product",
-        "openai"
-      ],
-      "source": "OpenAI News",
-      "sourceType": "news"
-    },
-    {
-      "id": "2026-09-16-openai-helping-older-adults-use-ai-in-everyday-life",
-      "date": "2026-09-16",
-      "category": "openai",
-      "title": {
-        "zh": "Helping older adults use AI in everyday life",
-        "ja": "Helping older adults use AI in everyday life",
-        "en": "Helping older adults use AI in everyday life"
-      },
-      "summary": {
-        "zh": "OpenAI and AARP are bringing free, hands-on ChatGPT workshops to 1,000 older adults across 10 U.S. cities to build practical AI skills safely.",
-        "ja": "OpenAI and AARP are bringing free, hands-on ChatGPT workshops to 1,000 older adults across 10 U.S. cities to build practical AI skills safely.",
-        "en": "OpenAI and AARP are bringing free, hands-on ChatGPT workshops to 1,000 older adults across 10 U.S. cities to build practical AI skills safely."
-      },
-      "url": "https://openai.com/index/helping-older-adults-use-ai-in-everyday-life",
-      "tags": [
-        "global-affairs",
-        "openai"
-      ],
-      "source": "OpenAI News",
-      "sourceType": "news"
-    },
-    {
-      "id": "2026-09-16-github-2026-09-16-copilot-budget-increase-requests-are-generally-available",
-      "date": "2026-09-16",
-      "category": "github",
-      "title": {
-        "zh": "Copilot budget increase requests are generally available",
-        "ja": "Copilot budget increase requests are generally available",
-        "en": "Copilot budget increase requests are generally available"
-      },
-      "summary": {
-        "zh": "Previously, when a member used all the Copilot AI credits available to them, they were blocked from Copilot features that consume credits. This release adds a flow for them to request more budget the moment they hit the limit.",
-        "ja": "Previously, when a member used all the Copilot AI credits available to them, they were blocked from Copilot features that consume credits. This release adds a flow for them to request more budget the moment they hit the limit.",
-        "en": "Previously, when a member used all the Copilot AI credits available to them, they were blocked from Copilot features that consume credits. This release adds a flow for them to request more budget the moment they hit the limit."
-      },
-      "url": "https://blog.github.com/changelog/2026-09-16-copilot-budget-increase-requests-are-generally-available",
-      "tags": [
-        "release",
-        "copilot",
-        "github",
-        "changelog"
-      ],
-      "source": "GitHub Changelog",
-      "sourceType": "changelog"
     }
   ]
 }
