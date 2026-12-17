@@ -46,6 +46,29 @@
       "sourceType": "news"
     },
     {
+      "id": "2026-12-17-google-release-notes",
+      "date": "2026-12-17",
+      "category": "google",
+      "title": {
+        "zh": "Data residency support for the Security page in the US jurisdictional console (GA)",
+        "ja": "Data residency support for the Security page in the US jurisdictional console (GA)",
+        "en": "Data residency support for the Security page in the US jurisdictional console (GA)"
+      },
+      "summary": {
+        "zh": "Feature Data residency support for the Security page in the US jurisdictional console (GA) The Security page in Gemini platform is generally available in the United States (US) jurisdictional console. Organizations that require data residency can view Security Command Center findings, review AI risk posture, and monitor threats for deployed agents in the US jurisdictional console.",
+        "ja": "Feature Data residency support for the Security page in the US jurisdictional console (GA) The Security page in Gemini platform is generally available in the United States (US) jurisdictional console. Organizations that require data residency can view Security Command Center findings, review AI risk posture, and monitor threats for deployed agents in the US jurisdictional console.",
+        "en": "Feature Data residency support for the Security page in the US jurisdictional console (GA) The Security page in Gemini platform is generally available in the United States (US) jurisdictional console. Organizations that require data residency can view Security Command Center findings, review AI risk posture, and monitor threats for deployed agents in the US jurisdictional console."
+      },
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_17_2026-data-residency-support-for-the-security-page-in-the-us-jurisdictional-console-ga",
+      "tags": [
+        "feature",
+        "google",
+        "release-notes"
+      ],
+      "source": "Google Cloud Release Notes",
+      "sourceType": "release-notes"
+    },
+    {
       "id": "2026-12-17-google-embeddinggemma-biomed",
       "date": "2026-12-17",
       "category": "google",
@@ -113,6 +136,54 @@
       "tags": [
         "release",
         "copilot",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
+      "id": "2026-12-17-github-2026-12-17-pull-request-overview-page-improvements-public-preview",
+      "date": "2026-12-17",
+      "category": "github",
+      "title": {
+        "zh": "Rerun checks and manage reviews from pull request Overview",
+        "ja": "Rerun checks and manage reviews from pull request Overview",
+        "en": "Rerun checks and manage reviews from pull request Overview"
+      },
+      "summary": {
+        "zh": "You can now rerun failed checks and manage reviews more easily from the new pull request Overview page. 🔄 Rerun failed checks from the overview You can now retry a failed GitHub Actions check without opening its details page.",
+        "ja": "You can now rerun failed checks and manage reviews more easily from the new pull request Overview page. 🔄 Rerun failed checks from the overview You can now retry a failed GitHub Actions check without opening its details page.",
+        "en": "You can now rerun failed checks and manage reviews more easily from the new pull request Overview page. 🔄 Rerun failed checks from the overview You can now retry a failed GitHub Actions check without opening its details page."
+      },
+      "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+      "tags": [
+        "improvement",
+        "collaboration-tools",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
+      "id": "2026-12-17-github-2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+      "date": "2026-12-17",
+      "category": "github",
+      "title": {
+        "zh": "List GitHub Code Quality findings with the GitHub MCP server",
+        "ja": "List GitHub Code Quality findings with the GitHub MCP server",
+        "en": "List GitHub Code Quality findings with the GitHub MCP server"
+      },
+      "summary": {
+        "zh": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first. With the new tool, agents can: List a repository's open or dismissed code quality findings.",
+        "ja": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first. With the new tool, agents can: List a repository's open or dismissed code quality findings.",
+        "en": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first. With the new tool, agents can: List a repository's open or dismissed code quality findings."
+      },
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+      "tags": [
+        "improvement",
+        "application-security",
         "github",
         "changelog"
       ],
@@ -340,6 +411,30 @@
       "tags": [
         "improvement",
         "enterprise-management-tools",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
+      "id": "2026-12-16-github-2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
+      "date": "2026-12-16",
+      "category": "github",
+      "title": {
+        "zh": "Weekly scheduled AI scans for repositories",
+        "ja": "Weekly scheduled AI scans for repositories",
+        "en": "Weekly scheduled AI scans for repositories"
+      },
+      "summary": {
+        "zh": "You can now schedule AI Scan for repositories to run weekly on the default branch, so you can keep scans running without manually starting each one. Weekly scans can be enabled in repository settings or through the REST API.",
+        "ja": "You can now schedule AI Scan for repositories to run weekly on the default branch, so you can keep scans running without manually starting each one. Weekly scans can be enabled in repository settings or through the REST API.",
+        "en": "You can now schedule AI Scan for repositories to run weekly on the default branch, so you can keep scans running without manually starting each one. Weekly scans can be enabled in repository settings or through the REST API."
+      },
+      "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
+      "tags": [
+        "release",
+        "application-security",
         "github",
         "changelog"
       ],
@@ -1458,9 +1553,9 @@
         "en": "Decision models in GitHub Copilot"
       },
       "summary": {
-        "zh": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. Agents and automation workflows often need fast classification or routing calls (e.g., checking whether an issue needs escalation, picking a tool or workflow, scoring an output) without spending a full chat turn.",
-        "ja": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. Agents and automation workflows often need fast classification or routing calls (e.g., checking whether an issue needs escalation, picking a tool or workflow, scoring an output) without spending a full chat turn.",
-        "en": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. Agents and automation workflows often need fast classification or routing calls (e.g., checking whether an issue needs escalation, picking a tool or workflow, scoring an output) without spending a full chat turn."
+        "zh": "You can now programmatically use decision models in public preview in the Copilot SDK and noninteractive GitHub Copilot CLI. Agents and automation workflows often need fast classification or routing calls (e.g., checking whether an issue needs escalation, picking a tool or workflow, scoring an output) without spending a full chat turn.",
+        "ja": "You can now programmatically use decision models in public preview in the Copilot SDK and noninteractive GitHub Copilot CLI. Agents and automation workflows often need fast classification or routing calls (e.g., checking whether an issue needs escalation, picking a tool or workflow, scoring an output) without spending a full chat turn.",
+        "en": "You can now programmatically use decision models in public preview in the Copilot SDK and noninteractive GitHub Copilot CLI. Agents and automation workflows often need fast classification or routing calls (e.g., checking whether an issue needs escalation, picking a tool or workflow, scoring an output) without spending a full chat turn."
       },
       "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
       "tags": [
@@ -13433,32 +13528,6 @@
         "en": "The Copilot impact dashboard now shows how many active users regularly use key Copilot features. Enterprise administrators can quickly see which experiences are widely adopted and which may need more enablement."
       },
       "url": "https://blog.github.com/changelog/2026-09-17-copilot-impact-dashboard-now-shows-feature-engagement",
-      "tags": [
-        "improvement",
-        "account-management",
-        "copilot",
-        "enterprise-management-tools",
-        "github",
-        "changelog"
-      ],
-      "source": "GitHub Changelog",
-      "sourceType": "changelog"
-    },
-    {
-      "id": "2026-09-17-github-2026-09-17-agentic-cli-customizations-now-in-the-usage-metrics-api",
-      "date": "2026-09-17",
-      "category": "github",
-      "title": {
-        "zh": "Agentic CLI customizations now in the usage metrics API",
-        "ja": "Agentic CLI customizations now in the usage metrics API",
-        "en": "Agentic CLI customizations now in the usage metrics API"
-      },
-      "summary": {
-        "zh": "GitHub Copilot expands existing CLI report coverage with agentic activity metrics for skills, custom agents, Model Context Protocol (MCP) servers, slash commands, and plugins. What’s new The fields appear in enterprise and organization per-user and aggregate 1-day reports, per-user 28-day reports, and the day_totals entries in aggregate 28-day reports.",
-        "ja": "GitHub Copilot expands existing CLI report coverage with agentic activity metrics for skills, custom agents, Model Context Protocol (MCP) servers, slash commands, and plugins. What’s new The fields appear in enterprise and organization per-user and aggregate 1-day reports, per-user 28-day reports, and the day_totals entries in aggregate 28-day reports.",
-        "en": "GitHub Copilot expands existing CLI report coverage with agentic activity metrics for skills, custom agents, Model Context Protocol (MCP) servers, slash commands, and plugins. What’s new The fields appear in enterprise and organization per-user and aggregate 1-day reports, per-user 28-day reports, and the day_totals entries in aggregate 28-day reports."
-      },
-      "url": "https://blog.github.com/changelog/2026-09-17-agentic-cli-customizations-now-in-the-usage-metrics-api",
       "tags": [
         "improvement",
         "account-management",

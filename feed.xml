@@ -25,6 +25,15 @@
       <guid isPermaLink="true">https://openai.com/index/global-post-election-report</guid>
     </item>
     <item>
+      <title>Data residency support for the Security page in the US jurisdictional console (GA)</title>
+      <link>https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_17_2026-data-residency-support-for-the-security-page-in-the-us-jurisdictional-console-ga</link>
+      <description>Feature Data residency support for the Security page in the US jurisdictional console (GA) The Security page in Gemini platform is generally available in the United States (US) jurisdictional console. Organizations that require data residency can view Security Command Center findings, review AI risk posture, and monitor threats for deployed agents in the US jurisdictional console.</description>
+      <pubDate>2026-12-17</pubDate>
+      <category>google</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">Google Cloud Release Notes</source>
+      <guid isPermaLink="true">https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_17_2026-data-residency-support-for-the-security-page-in-the-us-jurisdictional-console-ga</guid>
+    </item>
+    <item>
       <title>Introducing EmbeddingGemma for Biomedicine</title>
       <link>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed</link>
       <description>Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.</description>
@@ -50,6 +59,24 @@
       <category>github</category>
       <source url="https://lijunliu-gh.github.io/ai-news-digest">GitHub Changelog</source>
       <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles</guid>
+    </item>
+    <item>
+      <title>Rerun checks and manage reviews from pull request Overview</title>
+      <link>https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview</link>
+      <description>You can now rerun failed checks and manage reviews more easily from the new pull request Overview page. 🔄 Rerun failed checks from the overview You can now retry a failed GitHub Actions check without opening its details page.</description>
+      <pubDate>2026-12-17</pubDate>
+      <category>github</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">GitHub Changelog</source>
+      <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview</guid>
+    </item>
+    <item>
+      <title>List GitHub Code Quality findings with the GitHub MCP server</title>
+      <link>https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server</link>
+      <description>The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first. With the new tool, agents can: List a repository's open or dismissed code quality findings.</description>
+      <pubDate>2026-12-17</pubDate>
+      <category>github</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">GitHub Changelog</source>
+      <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server</guid>
     </item>
     <item>
       <title>GitHub Copilot is now generally available in Xcode</title>
@@ -140,6 +167,15 @@
       <category>github</category>
       <source url="https://lijunliu-gh.github.io/ai-news-digest">GitHub Changelog</source>
       <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members</guid>
+    </item>
+    <item>
+      <title>Weekly scheduled AI scans for repositories</title>
+      <link>https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview</link>
+      <description>You can now schedule AI Scan for repositories to run weekly on the default branch, so you can keep scans running without manually starting each one. Weekly scans can be enabled in repository settings or through the REST API.</description>
+      <pubDate>2026-12-16</pubDate>
+      <category>github</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">GitHub Changelog</source>
+      <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview</guid>
     </item>
     <item>
       <title>Assign code scanning alerts to agentic autofix via REST API</title>
@@ -419,42 +455,6 @@
       <category>github</category>
       <source url="https://lijunliu-gh.github.io/ai-news-digest">GitHub Changelog</source>
       <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount</guid>
-    </item>
-    <item>
-      <title>Copilot Automations: easier sharing and new tools</title>
-      <link>https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools</link>
-      <description>You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches.</description>
-      <pubDate>2026-12-15</pubDate>
-      <category>github</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">GitHub Changelog</source>
-      <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools</guid>
-    </item>
-    <item>
-      <title>Agent Merge in the cloud adds review fixes and easier rollout</title>
-      <link>https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale</link>
-      <description>With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and locally in the GitHub Copilot App and Visual Studio Code.</description>
-      <pubDate>2026-12-15</pubDate>
-      <category>github</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">GitHub Changelog</source>
-      <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale</guid>
-    </item>
-    <item>
-      <title>terraform plan</title>
-      <link>https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform</link>
-      <description>The latest Terraform provider release includes breaking changes: some arguments and attributes are now objects. Setting one as a string stops terraform plan. Comparing one with a string gives no error and can make Terraform change, destroy, or create resources. See the provider’s changelog for the full list and the steps.</description>
-      <pubDate>2026-12-15</pubDate>
-      <category>anthropic</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic Release Notes</source>
-      <guid isPermaLink="true">https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform</guid>
-    </item>
-    <item>
-      <title>Security</title>
-      <link>https://www.anthropic.com/news/security</link>
-      <description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
-      <pubDate>2026-12-15</pubDate>
-      <category>anthropic</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic News</source>
-      <guid isPermaLink="true">https://www.anthropic.com/news/security</guid>
     </item>
   </channel>
 </rss>
