@@ -3,6 +3,55 @@
   "windowMonths": 3,
   "items": [
     {
+      "id": "2026-12-18-github-2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
+      "date": "2026-12-18",
+      "category": "github",
+      "title": {
+        "zh": "Separate policy for Copilot in GitHub Mobile",
+        "ja": "Separate policy for Copilot in GitHub Mobile",
+        "en": "Separate policy for Copilot in GitHub Mobile"
+      },
+      "summary": {
+        "zh": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available.",
+        "ja": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available.",
+        "en": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available."
+      },
+      "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
+      "tags": [
+        "improvement",
+        "copilot",
+        "platform-governance",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
+      "id": "2026-12-18-github-2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
+      "date": "2026-12-18",
+      "category": "github",
+      "title": {
+        "zh": "AI Scan adds alerts for weak and classical cryptography",
+        "ja": "AI Scan adds alerts for weak and classical cryptography",
+        "en": "AI Scan adds alerts for weak and classical cryptography"
+      },
+      "summary": {
+        "zh": "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC). When reviewing cryptography across repositories, searching for algorithm names shows where they appear, but not whether they are used to secure a connection, verify a signature, or run a test.",
+        "ja": "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC). When reviewing cryptography across repositories, searching for algorithm names shows where they appear, but not whether they are used to secure a connection, verify a signature, or run a test.",
+        "en": "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC). When reviewing cryptography across repositories, searching for algorithm names shows where they appear, but not whether they are used to secure a connection, verify a signature, or run a test."
+      },
+      "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
+      "tags": [
+        "improvement",
+        "application-security",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
       "id": "2026-12-18-github-2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
       "date": "2026-12-18",
       "category": "github",
@@ -13431,54 +13480,6 @@
       ],
       "source": "OpenAI News",
       "sourceType": "news"
-    },
-    {
-      "id": "2026-09-18-github-2026-09-18-upcoming-deprecation-of-selected-github-copilot-models-in-mid-october",
-      "date": "2026-09-18",
-      "category": "github",
-      "title": {
-        "zh": "Upcoming deprecation of selected GitHub Copilot models in mid-October",
-        "ja": "Upcoming deprecation of selected GitHub Copilot models in mid-October",
-        "en": "Upcoming deprecation of selected GitHub Copilot models in mid-October"
-      },
-      "summary": {
-        "zh": "We will deprecate the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions) on October 19th, 2026: Model Deprecation date Suggested alternative Gemini 3.7 Flash 2026-10-19 Gemini 3.8 Flash GPT-5.5 2026-10-19 GPT-5.6 Sol GPT-5.4 2026-10-19 GPT-5.6 Sol GPT-5.4 mini 2026-10-19 GPT-5.6 Luna GPT-5 mini 2026-10-19 GPT-5.6 Luna Grok 4.5 2026-10-19 Grok 4.6 Please update your workflows and integrations to use the...",
-        "ja": "We will deprecate the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions) on October 19th, 2026: Model Deprecation date Suggested alternative Gemini 3.7 Flash 2026-10-19 Gemini 3.8 Flash GPT-5.5 2026-10-19 GPT-5.6 Sol GPT-5.4 2026-10-19 GPT-5.6 Sol GPT-5.4 mini 2026-10-19 GPT-5.6 Luna GPT-5 mini 2026-10-19 GPT-5.6 Luna Grok 4.5 2026-10-19 Grok 4.6 Please update your workflows and integrations to use the...",
-        "en": "We will deprecate the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions) on October 19th, 2026: Model Deprecation date Suggested alternative Gemini 3.7 Flash 2026-10-19 Gemini 3.8 Flash GPT-5.5 2026-10-19 GPT-5.6 Sol GPT-5.4 2026-10-19 GPT-5.6 Sol GPT-5.4 mini 2026-10-19 GPT-5.6 Luna GPT-5 mini 2026-10-19 GPT-5.6 Luna Grok 4.5 2026-10-19 Grok 4.6 Please update your workflows and integrations to use the..."
-      },
-      "url": "https://blog.github.com/changelog/2026-09-18-upcoming-deprecation-of-selected-github-copilot-models-in-mid-october",
-      "tags": [
-        "retired",
-        "copilot",
-        "github",
-        "changelog"
-      ],
-      "source": "GitHub Changelog",
-      "sourceType": "changelog"
-    },
-    {
-      "id": "2026-09-18-github-2026-09-18-github-copilot-weekly-releases-september-14",
-      "date": "2026-09-18",
-      "category": "github",
-      "title": {
-        "zh": "GitHub Copilot weekly releases — September 14",
-        "ja": "GitHub Copilot weekly releases — September 14",
-        "en": "GitHub Copilot weekly releases — September 14"
-      },
-      "summary": {
-        "zh": "This week, GitHub Copilot adds new model selection options, code review updates, and Sentry integration in the Copilot app. There are also updates for admins, plus new agent features in VS Code.",
-        "ja": "This week, GitHub Copilot adds new model selection options, code review updates, and Sentry integration in the Copilot app. There are also updates for admins, plus new agent features in VS Code.",
-        "en": "This week, GitHub Copilot adds new model selection options, code review updates, and Sentry integration in the Copilot app. There are also updates for admins, plus new agent features in VS Code."
-      },
-      "url": "https://blog.github.com/changelog/2026-09-18-github-copilot-weekly-releases-september-14",
-      "tags": [
-        "release",
-        "copilot",
-        "github",
-        "changelog"
-      ],
-      "source": "GitHub Changelog",
-      "sourceType": "changelog"
     },
     {
       "id": "2026-09-18-github-2026-09-18-copilot-code-review-an-improved-review-experience",
