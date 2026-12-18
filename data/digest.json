@@ -1,7 +1,59 @@
 {
-  "lastUpdated": "2026-12-17",
+  "lastUpdated": "2026-12-18",
   "windowMonths": 3,
   "items": [
+    {
+      "id": "2026-12-18-github-2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+      "date": "2026-12-18",
+      "category": "github",
+      "title": {
+        "zh": "Corrected VS Code agent counts in Copilot usage metrics",
+        "ja": "Corrected VS Code agent counts in Copilot usage metrics",
+        "en": "Corrected VS Code agent counts in Copilot usage metrics"
+      },
+      "summary": {
+        "zh": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed.",
+        "ja": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed.",
+        "en": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed."
+      },
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+      "tags": [
+        "improvement",
+        "copilot",
+        "enterprise-management-tools",
+        "account-management",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
+      "id": "2026-12-18-github-2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+      "date": "2026-12-18",
+      "category": "github",
+      "title": {
+        "zh": "GitHub Copilot app versions now available in the usage metrics API",
+        "ja": "GitHub Copilot app versions now available in the usage metrics API",
+        "en": "GitHub Copilot app versions now available in the usage metrics API"
+      },
+      "summary": {
+        "zh": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. What's new totals_by_copilot_app.last_known_app_version: The most recent Copilot app version seen for the user that day, with app_version and a sampled_at UTC timestamp.",
+        "ja": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. What's new totals_by_copilot_app.last_known_app_version: The most recent Copilot app version seen for the user that day, with app_version and a sampled_at UTC timestamp.",
+        "en": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. What's new totals_by_copilot_app.last_known_app_version: The most recent Copilot app version seen for the user that day, with app_version and a sampled_at UTC timestamp."
+      },
+      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+      "tags": [
+        "improvement",
+        "copilot",
+        "enterprise-management-tools",
+        "account-management",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
     {
       "id": "2026-12-17-openai-perfectted",
       "date": "2026-12-17",
@@ -116,6 +168,33 @@
         "google"
       ],
       "source": "Google Blog",
+      "sourceType": "news"
+    },
+    {
+      "id": "2026-12-17-github-how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+      "date": "2026-12-17",
+      "category": "github",
+      "title": {
+        "zh": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+        "ja": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+        "en": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day"
+      },
+      "summary": {
+        "zh": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.",
+        "ja": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.",
+        "en": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable."
+      },
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+      "tags": [
+        "ai-ml",
+        "github-copilot",
+        "ai",
+        "ai-models",
+        "code-review",
+        "automation",
+        "github"
+      ],
+      "source": "GitHub Product News",
       "sourceType": "news"
     },
     {
@@ -3631,30 +3710,6 @@
         "openai"
       ],
       "source": "OpenAI News",
-      "sourceType": "news"
-    },
-    {
-      "id": "2026-11-30-github-more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-      "date": "2026-11-30",
-      "category": "github",
-      "title": {
-        "zh": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-        "ja": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-        "en": "More agents, fewer blind spots: Inside GitHub Copilot code review"
-      },
-      "summary": {
-        "zh": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.",
-        "ja": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.",
-        "en": "How Copilot code review combines independent AI reviewers to find more bugs with less noise."
-      },
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-      "tags": [
-        "ai-ml",
-        "github-copilot",
-        "github-copilot-code-review",
-        "github"
-      ],
-      "source": "GitHub Product News",
       "sourceType": "news"
     },
     {
@@ -13464,96 +13519,6 @@
         "en": "We’re partnering with Accenture on independent evaluation of frontier AI—part of our recent commitment to embed evaluators at Anthropic. Both we and Accenture expect to invest at least $1 billion to build capacity in this area over the next five years."
       },
       "url": "https://www.anthropic.com/news/accenture-embedded-evaluation",
-      "tags": [
-        "anthropic"
-      ],
-      "source": "Anthropic News",
-      "sourceType": "news"
-    },
-    {
-      "id": "2026-09-17-openai-cooley-gopublic",
-      "date": "2026-09-17",
-      "category": "openai",
-      "title": {
-        "zh": "How Cooley is accelerating IPO work with ChatGPT",
-        "ja": "How Cooley is accelerating IPO work with ChatGPT",
-        "en": "How Cooley is accelerating IPO work with ChatGPT"
-      },
-      "summary": {
-        "zh": "Cooley built GO Public with ChatGPT Work to bring intelligence to the IPO process, helping lawyers surface issues earlier and focus judgment where it matters most.",
-        "ja": "Cooley built GO Public with ChatGPT Work to bring intelligence to the IPO process, helping lawyers surface issues earlier and focus judgment where it matters most.",
-        "en": "Cooley built GO Public with ChatGPT Work to bring intelligence to the IPO process, helping lawyers surface issues earlier and focus judgment where it matters most."
-      },
-      "url": "https://openai.com/index/cooley-gopublic",
-      "tags": [
-        "openai"
-      ],
-      "source": "OpenAI News",
-      "sourceType": "news"
-    },
-    {
-      "id": "2026-09-17-openai-astra-for-law",
-      "date": "2026-09-17",
-      "category": "openai",
-      "title": {
-        "zh": "Introducing Astra for Law",
-        "ja": "Introducing Astra for Law",
-        "en": "Introducing Astra for Law"
-      },
-      "summary": {
-        "zh": "OpenAI for Law brings frontier intelligence for law, custom firm workflows, connected legal data sources, and legal-grade controls for confidential client work.",
-        "ja": "OpenAI for Law brings frontier intelligence for law, custom firm workflows, connected legal data sources, and legal-grade controls for confidential client work.",
-        "en": "OpenAI for Law brings frontier intelligence for law, custom firm workflows, connected legal data sources, and legal-grade controls for confidential client work."
-      },
-      "url": "https://openai.com/index/astra-for-law",
-      "tags": [
-        "company",
-        "openai"
-      ],
-      "source": "OpenAI News",
-      "sourceType": "news"
-    },
-    {
-      "id": "2026-09-17-github-2026-09-17-copilot-impact-dashboard-now-shows-feature-engagement",
-      "date": "2026-09-17",
-      "category": "github",
-      "title": {
-        "zh": "Copilot impact dashboard now shows feature engagement",
-        "ja": "Copilot impact dashboard now shows feature engagement",
-        "en": "Copilot impact dashboard now shows feature engagement"
-      },
-      "summary": {
-        "zh": "The Copilot impact dashboard now shows how many active users regularly use key Copilot features. Enterprise administrators can quickly see which experiences are widely adopted and which may need more enablement.",
-        "ja": "The Copilot impact dashboard now shows how many active users regularly use key Copilot features. Enterprise administrators can quickly see which experiences are widely adopted and which may need more enablement.",
-        "en": "The Copilot impact dashboard now shows how many active users regularly use key Copilot features. Enterprise administrators can quickly see which experiences are widely adopted and which may need more enablement."
-      },
-      "url": "https://blog.github.com/changelog/2026-09-17-copilot-impact-dashboard-now-shows-feature-engagement",
-      "tags": [
-        "improvement",
-        "account-management",
-        "copilot",
-        "enterprise-management-tools",
-        "github",
-        "changelog"
-      ],
-      "source": "GitHub Changelog",
-      "sourceType": "changelog"
-    },
-    {
-      "id": "2026-09-17-anthropic-life-sciences-verification-program",
-      "date": "2026-09-17",
-      "category": "anthropic",
-      "title": {
-        "zh": "Introducing the Life Sciences Verification Program",
-        "ja": "Introducing the Life Sciences Verification Program",
-        "en": "Introducing the Life Sciences Verification Program"
-      },
-      "summary": {
-        "zh": "Anthropic 是一家人工智能安全和研究公司，致力于构建可靠、可解释和可操纵的人工智能系统。",
-        "ja": "Anthropic は、信頼性が高く、解釈可能で、操作可能な AI システムの構築に取り組んでいる AI の安全性と研究を行う会社です。",
-        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
-      },
-      "url": "https://www.anthropic.com/news/life-sciences-verification-program",
       "tags": [
         "anthropic"
       ],
