@@ -25,6 +25,15 @@
       <guid isPermaLink="true">https://openai.com/index/introducing-gpt-live-1-2</guid>
     </item>
     <item>
+      <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
+      <link>https://openai.com/index/human-oversight-of-ai-research</link>
+      <description>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</description>
+      <pubDate>2026-12-18</pubDate>
+      <category>openai</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">OpenAI News</source>
+      <guid isPermaLink="true">https://openai.com/index/human-oversight-of-ai-research</guid>
+    </item>
+    <item>
       <title>How we built Intelligent UI in ChatGPT</title>
       <link>https://openai.com/index/how-we-built-intelligent-ui</link>
       <description>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</description>
@@ -32,6 +41,15 @@
       <category>openai</category>
       <source url="https://lijunliu-gh.github.io/ai-news-digest">OpenAI News</source>
       <guid isPermaLink="true">https://openai.com/index/how-we-built-intelligent-ui</guid>
+    </item>
+    <item>
+      <title>From better models to faster inference with Etched</title>
+      <link>https://openai.com/index/faster-inference-with-etched</link>
+      <description>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</description>
+      <pubDate>2026-12-18</pubDate>
+      <category>openai</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">OpenAI News</source>
+      <guid isPermaLink="true">https://openai.com/index/faster-inference-with-etched</guid>
     </item>
     <item>
       <title>GPT-Live-1.2, include video in your WebRTC offer</title>
@@ -43,13 +61,13 @@
       <guid isPermaLink="true">https://developers.openai.com/api/docs/changelog#2026-12-18-feature-gpt-live-1-2-include-video-in-your-webrtc-offer</guid>
     </item>
     <item>
-      <title>Gemini Helium (GA)</title>
-      <link>https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_18_2026-gemini-helium-ga</link>
-      <description>Feature Gemini Helium (GA) Gemini Helium ( gemini-helium ) is generally available (GA) on the Gemini platform to verified enterprise customers in select regions. Alongside Gemini Hydrogen, Gemini Helium is a Google Frontier Model subject to Section 34 of the Service Specific Terms (see Abuse monitoring ) designed for high-volume coding, document analysis, mixed-length video processing, and parallel subagent workflows.</description>
+      <title>CEL policies for semantic governance (Preview)</title>
+      <link>https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_18_2026-cel-policies-for-semantic-governance-preview</link>
+      <description>Feature CEL policies for semantic governance (Preview) CEL policies for semantic governance are available in Preview. You can write a business policy (a semantic governance policy) whose rule is a Common Expression Language (CEL) expression instead of a natural-language constraint. A CEL policy checks the arguments of each call to one MCP tool and is deterministic: it returns the same allow or deny verdict for the same arguments and prompt.</description>
       <pubDate>2026-12-18</pubDate>
       <category>google</category>
       <source url="https://lijunliu-gh.github.io/ai-news-digest">Google Cloud Release Notes</source>
-      <guid isPermaLink="true">https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_18_2026-gemini-helium-ga</guid>
+      <guid isPermaLink="true">https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_18_2026-cel-policies-for-semantic-governance-preview</guid>
     </item>
     <item>
       <title>Adding custom CodeQL queries to Code Scanning</title>
@@ -68,6 +86,15 @@
       <category>github</category>
       <source url="https://lijunliu-gh.github.io/ai-news-digest">GitHub Changelog</source>
       <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga</guid>
+    </item>
+    <item>
+      <title>GitHub Copilot models deprecated on December 18, 2026</title>
+      <link>https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026</link>
+      <description>As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). These deprecations were announced on November 13, 2026 and November 17, 2026, and Kimi K3's date was later moved to December 18.</description>
+      <pubDate>2026-12-18</pubDate>
+      <category>github</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">GitHub Changelog</source>
+      <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026</guid>
     </item>
     <item>
       <title>Gemini Helium in GitHub Copilot</title>
@@ -104,6 +131,24 @@
       <category>github</category>
       <source url="https://lijunliu-gh.github.io/ai-news-digest">GitHub Changelog</source>
       <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga</guid>
+    </item>
+    <item>
+      <title>Plugins API</title>
+      <link>https://platform.claude.com/docs/en/manage-claude/plugins-api</link>
+      <description>Git-synced updates to organization-owned plugins can now wait for their content scan while members keep the version they have. The change reaches organizations gradually. Update any Plugins API code that treats the newest version as served. See Versions and the served version.</description>
+      <pubDate>2026-12-18</pubDate>
+      <category>anthropic</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic Release Notes</source>
+      <guid isPermaLink="true">https://platform.claude.com/docs/en/manage-claude/plugins-api</guid>
+    </item>
+    <item>
+      <title>mcp-client-2026-11-21</title>
+      <link>https://platform.claude.com/docs/en/agents-and-tools/mcp-connector#mcp-tool-images</link>
+      <description>We’ve launched images from MCP tools in beta for the MCP connector. With the mcp-client-2026-11-21 beta header, Claude receives the images that a tool returns, and the response includes them in the mcp_tool_result block. See Get images from MCP tools.</description>
+      <pubDate>2026-12-18</pubDate>
+      <category>anthropic</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic Release Notes</source>
+      <guid isPermaLink="true">https://platform.claude.com/docs/en/agents-and-tools/mcp-connector#mcp-tool-images</guid>
     </item>
     <item>
       <title>TLS handshake errors</title>
@@ -410,51 +455,6 @@
       <category>openai</category>
       <source url="https://lijunliu-gh.github.io/ai-news-digest">OpenAI News</source>
       <guid isPermaLink="true">https://openai.com/index/dynamic-weird-machine-programming</guid>
-    </item>
-    <item>
-      <title>list the webhook event types available to your organization, create an endpoint</title>
-      <link>https://developers.openai.com/api/docs/changelog#2026-12-15-feature-list-the-webhook-event-types-available-to-your-organization-create-an-endpoint</link>
-      <description>Use an Admin API key to list the webhook event types available to your organization, create an endpoint, and send a test event. Check status_code to see how your server responded.</description>
-      <pubDate>2026-12-15</pubDate>
-      <category>openai</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">OpenAI API Changelog</source>
-      <guid isPermaLink="true">https://developers.openai.com/api/docs/changelog#2026-12-15-feature-list-the-webhook-event-types-available-to-your-organization-create-an-endpoint</guid>
-    </item>
-    <item>
-      <title>self-serve fine-tuning API</title>
-      <link>https://developers.openai.com/api/docs/changelog#2026-12-15-update-self-serve-fine-tuning-api</link>
-      <description>The self-serve fine-tuning API shut down. You can no longer create jobs or retrieve job history.</description>
-      <pubDate>2026-12-15</pubDate>
-      <category>openai</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">OpenAI API Changelog</source>
-      <guid isPermaLink="true">https://developers.openai.com/api/docs/changelog#2026-12-15-update-self-serve-fine-tuning-api</guid>
-    </item>
-    <item>
-      <title>Decisions API and Gemini Decision 2 (Preview)</title>
-      <link>https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_15_2026-decisions-api-and-gemini-decision-2-preview</link>
-      <description>Feature Decisions API and Gemini Decision 2 (Preview) The Decisions API and Gemini Decision 2 ( gemini-decision-2 ) are available in Preview on the Gemini platform. The Decisions API provides a single-pass interface for high-throughput classification, routing, gating, and rubric-scoring workloads: Typed question batching with zero output tokens: Evaluates 1 to 1,000 named yes-or-no ( noul ), multiple-choice ( choice ), and rubric-scored ( score ) questions against shared text, image, audio...</description>
-      <pubDate>2026-12-15</pubDate>
-      <category>google</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">Google Cloud Release Notes</source>
-      <guid isPermaLink="true">https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_15_2026-decisions-api-and-gemini-decision-2-preview</guid>
-    </item>
-    <item>
-      <title>Lyria 4: Evolving music generation into co-production</title>
-      <link>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production</link>
-      <description>Lyria 4: Evolving music generation into co-production</description>
-      <pubDate>2026-12-15</pubDate>
-      <category>google</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">Google DeepMind News</source>
-      <guid isPermaLink="true">https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production</guid>
-    </item>
-    <item>
-      <title>How Gemini 4 is helping scientists accelerate their research</title>
-      <link>https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research</link>
-      <description>How Gemini 4 is helping scientists accelerate their research</description>
-      <pubDate>2026-12-15</pubDate>
-      <category>google</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">Google DeepMind News</source>
-      <guid isPermaLink="true">https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research</guid>
     </item>
   </channel>
 </rss>
