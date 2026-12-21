@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20",
+  "lastUpdated": "2026-12-21",
   "windowMonths": 3,
   "items": [
     {
@@ -4100,29 +4100,6 @@
       "sourceType": "changelog"
     },
     {
-      "id": "2026-11-30-anthropic-refusals-and-fallback",
-      "date": "2026-11-30",
-      "category": "anthropic",
-      "title": {
-        "zh": "速度",
-        "ja": "スピード",
-        "en": "speed"
-      },
-      "summary": {
-        "zh": "If your fast mode requests can fall back to Claude Opus 4.8, check that model’s fallback entry. Fallback for fast mode requests says what to set for speed with server-side fallback and with the SDK middleware.",
-        "ja": "If your fast mode requests can fall back to Claude Opus 4.8, check that model’s fallback entry. Fallback for fast mode requests says what to set for speed with server-side fallback and with the SDK middleware.",
-        "en": "If your fast mode requests can fall back to Claude Opus 4.8, check that model’s fallback entry. Fallback for fast mode requests says what to set for speed with server-side fallback and with the SDK middleware."
-      },
-      "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback#falling-back-from-fast-mode",
-      "tags": [
-        "speed",
-        "anthropic",
-        "release-notes"
-      ],
-      "source": "Anthropic Release Notes",
-      "sourceType": "release-notes"
-    },
-    {
       "id": "2026-11-30-anthropic-migration-guide",
       "date": "2026-11-30",
       "category": "anthropic",
@@ -4146,7 +4123,7 @@
       "sourceType": "release-notes"
     },
     {
-      "id": "2026-11-30-anthropic-fast-mode",
+      "id": "2026-11-30-anthropic-fast-mode-2",
       "date": "2026-11-30",
       "category": "anthropic",
       "title": {
@@ -4162,6 +4139,29 @@
       "url": "https://platform.claude.com/docs/en/build-with-claude/fast-mode",
       "tags": [
         "claude-opus-4-8",
+        "anthropic",
+        "release-notes"
+      ],
+      "source": "Anthropic Release Notes",
+      "sourceType": "release-notes"
+    },
+    {
+      "id": "2026-11-30-anthropic-fast-mode",
+      "date": "2026-11-30",
+      "category": "anthropic",
+      "title": {
+        "zh": "速度",
+        "ja": "スピード",
+        "en": "speed"
+      },
+      "summary": {
+        "zh": "If your fast mode requests can fall back to Claude Opus 4.8, check that model’s fallback entry. Fallback with fast mode says what to set for speed with server-side fallback and with the SDK middleware.",
+        "ja": "If your fast mode requests can fall back to Claude Opus 4.8, check that model’s fallback entry. Fallback with fast mode says what to set for speed with server-side fallback and with the SDK middleware.",
+        "en": "If your fast mode requests can fall back to Claude Opus 4.8, check that model’s fallback entry. Fallback with fast mode says what to set for speed with server-side fallback and with the SDK middleware."
+      },
+      "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/fast-mode",
+      "tags": [
+        "speed",
         "anthropic",
         "release-notes"
       ],
@@ -13097,7 +13097,7 @@
       "sourceType": "changelog"
     },
     {
-      "id": "2026-09-24-anthropic-refusals-and-fallback",
+      "id": "2026-09-24-anthropic-pricing",
       "date": "2026-09-24",
       "category": "anthropic",
       "title": {
@@ -13110,7 +13110,7 @@
         "ja": "We’re resuming billing for refusals that arrive before any output when stop_details.category is \"bio\", \"frontier_llm\", or \"reasoning_extraction\", the categories where we measure low volumes of false positives. Mid-stream refusals were already billed. Refusals billed under this change are charged like any other request, at the rates of the model that ran it. Refusals before any output in other categories are still not billed, and fallback credit is unchanged.",
         "en": "We’re resuming billing for refusals that arrive before any output when stop_details.category is \"bio\", \"frontier_llm\", or \"reasoning_extraction\", the categories where we measure low volumes of false positives. Mid-stream refusals were already billed. Refusals billed under this change are charged like any other request, at the rates of the model that ran it. Refusals before any output in other categories are still not billed, and fallback credit is unchanged."
       },
-      "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback#how-refusals-are-billed",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/pricing",
       "tags": [
         "stop-details-category",
         "anthropic",
