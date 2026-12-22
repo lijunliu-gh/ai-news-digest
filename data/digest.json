@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-22",
   "windowMonths": 3,
   "items": [
     {
@@ -295,6 +295,27 @@
         "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
       },
       "url": "https://www.anthropic.com/news/policy",
+      "tags": [
+        "anthropic"
+      ],
+      "source": "Anthropic News",
+      "sourceType": "news"
+    },
+    {
+      "id": "2026-12-21-anthropic-piloting-a-speed-limit",
+      "date": "2026-12-21",
+      "category": "anthropic",
+      "title": {
+        "zh": "Piloting a speed limit on AI self-improvement",
+        "ja": "Piloting a speed limit on AI self-improvement",
+        "en": "Piloting a speed limit on AI self-improvement"
+      },
+      "summary": {
+        "zh": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+        "ja": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+        "en": "What we learned from holding a new frontier model back from capabilities research for 14 days."
+      },
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
       "tags": [
         "anthropic"
       ],
@@ -797,6 +818,32 @@
         "en": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed."
       },
       "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+      "tags": [
+        "improvement",
+        "copilot",
+        "enterprise-management-tools",
+        "account-management",
+        "github",
+        "changelog"
+      ],
+      "source": "GitHub Changelog",
+      "sourceType": "changelog"
+    },
+    {
+      "id": "2026-12-18-github-2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+      "date": "2026-12-18",
+      "category": "github",
+      "title": {
+        "zh": "GitHub Copilot app versions now available in the usage metrics API",
+        "ja": "GitHub Copilot app versions now available in the usage metrics API",
+        "en": "GitHub Copilot app versions now available in the usage metrics API"
+      },
+      "summary": {
+        "zh": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. What's new totals_by_copilot_app.last_known_app_version: The most recent Copilot app version seen for the user that day, with app_version and a sampled_at UTC timestamp.",
+        "ja": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. What's new totals_by_copilot_app.last_known_app_version: The most recent Copilot app version seen for the user that day, with app_version and a sampled_at UTC timestamp.",
+        "en": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. What's new totals_by_copilot_app.last_known_app_version: The most recent Copilot app version seen for the user that day, with app_version and a sampled_at UTC timestamp."
+      },
+      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
       "tags": [
         "improvement",
         "copilot",
@@ -4441,7 +4488,7 @@
       "sourceType": "changelog"
     },
     {
-      "id": "2026-11-30-anthropic-migration-guide",
+      "id": "2026-11-30-anthropic-model-deprecations",
       "date": "2026-11-30",
       "category": "anthropic",
       "title": {
@@ -4450,11 +4497,11 @@
         "en": "claude-sonnet-4-5-20250929"
       },
       "summary": {
-        "zh": "We’ve retired the Claude Sonnet 4.5 model ( claude-sonnet-4-5-20250929 and claude-sonnet-4-5 ) on the Claude API. All requests to this model on the Claude API will now return an error. We recommend upgrading to Claude Sonnet 5.5. See Migrating from Claude Sonnet 4.5 or earlier. To check which dates apply on other platforms, see Model deprecations.",
-        "ja": "We’ve retired the Claude Sonnet 4.5 model ( claude-sonnet-4-5-20250929 and claude-sonnet-4-5 ) on the Claude API. All requests to this model on the Claude API will now return an error. We recommend upgrading to Claude Sonnet 5.5. See Migrating from Claude Sonnet 4.5 or earlier. To check which dates apply on other platforms, see Model deprecations.",
-        "en": "We’ve retired the Claude Sonnet 4.5 model ( claude-sonnet-4-5-20250929 and claude-sonnet-4-5 ) on the Claude API. All requests to this model on the Claude API will now return an error. We recommend upgrading to Claude Sonnet 5.5. See Migrating from Claude Sonnet 4.5 or earlier. To check which dates apply on other platforms, see Model deprecations."
+        "zh": "We’ve retired the Claude Sonnet 4.5 model ( claude-sonnet-4-5-20250929 and claude-sonnet-4-5 ) on the Claude API. All requests to this model on the Claude API will now return an error. We recommend upgrading to Claude Sonnet 5.5. To check which dates apply on other platforms, see Model deprecations.",
+        "ja": "We’ve retired the Claude Sonnet 4.5 model ( claude-sonnet-4-5-20250929 and claude-sonnet-4-5 ) on the Claude API. All requests to this model on the Claude API will now return an error. We recommend upgrading to Claude Sonnet 5.5. To check which dates apply on other platforms, see Model deprecations.",
+        "en": "We’ve retired the Claude Sonnet 4.5 model ( claude-sonnet-4-5-20250929 and claude-sonnet-4-5 ) on the Claude API. All requests to this model on the Claude API will now return an error. We recommend upgrading to Claude Sonnet 5.5. To check which dates apply on other platforms, see Model deprecations."
       },
-      "url": "https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide#migrating-from-sonnet-45",
+      "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
       "tags": [
         "claude-sonnet-4-5-20250929",
         "anthropic",
@@ -4850,29 +4897,6 @@
       "url": "https://platform.claude.com/docs/en/manage-claude/organization-webhooks#customer-owned-storage-events",
       "tags": [
         "external-storage-failed",
-        "anthropic",
-        "release-notes"
-      ],
-      "source": "Anthropic Release Notes",
-      "sourceType": "release-notes"
-    },
-    {
-      "id": "2026-11-23-anthropic-migration-guide",
-      "date": "2026-11-23",
-      "category": "anthropic",
-      "title": {
-        "zh": "claude-opus-4-5-20251101",
-        "ja": "claude-opus-4-5-20251101",
-        "en": "claude-opus-4-5-20251101"
-      },
-      "summary": {
-        "zh": "We announced the deprecation of the Claude Opus 4.5 model ( claude-opus-4-5-20251101 and claude-opus-4-5 ), with retirement on the Claude API scheduled for January 22, 2027. We recommend migrating to Claude Opus 5.5. See Migrating from Claude Opus 4.5 or earlier. To check which dates apply on other platforms, see Model deprecations.",
-        "ja": "We announced the deprecation of the Claude Opus 4.5 model ( claude-opus-4-5-20251101 and claude-opus-4-5 ), with retirement on the Claude API scheduled for January 22, 2027. We recommend migrating to Claude Opus 5.5. See Migrating from Claude Opus 4.5 or earlier. To check which dates apply on other platforms, see Model deprecations.",
-        "en": "We announced the deprecation of the Claude Opus 4.5 model ( claude-opus-4-5-20251101 and claude-opus-4-5 ), with retirement on the Claude API scheduled for January 22, 2027. We recommend migrating to Claude Opus 5.5. See Migrating from Claude Opus 4.5 or earlier. To check which dates apply on other platforms, see Model deprecations."
-      },
-      "url": "https://platform.claude.com/docs/en/models/opus-5-5/migration-guide#migrating-from-claude-opus-45",
-      "tags": [
-        "claude-opus-4-5-20251101",
         "anthropic",
         "release-notes"
       ],
@@ -12792,6 +12816,29 @@
       "sourceType": "changelog"
     },
     {
+      "id": "2026-09-30-anthropic-overview",
+      "date": "2026-09-30",
+      "category": "anthropic",
+      "title": {
+        "zh": "claude-sonnet-4-5-20250929",
+        "ja": "claude-sonnet-4-5-20250929",
+        "en": "claude-sonnet-4-5-20250929"
+      },
+      "summary": {
+        "zh": "We announced the deprecation of the Claude Sonnet 4.5 model ( claude-sonnet-4-5-20250929 ), with retirement on the Claude API scheduled for November 30, 2026. We recommend migrating to Claude Sonnet 5.5. Read more in Model deprecations.",
+        "ja": "We announced the deprecation of the Claude Sonnet 4.5 model ( claude-sonnet-4-5-20250929 ), with retirement on the Claude API scheduled for November 30, 2026. We recommend migrating to Claude Sonnet 5.5. Read more in Model deprecations.",
+        "en": "We announced the deprecation of the Claude Sonnet 4.5 model ( claude-sonnet-4-5-20250929 ), with retirement on the Claude API scheduled for November 30, 2026. We recommend migrating to Claude Sonnet 5.5. Read more in Model deprecations."
+      },
+      "url": "https://platform.claude.com/docs/en/models/sonnet-5-5/overview",
+      "tags": [
+        "claude-sonnet-4-5-20250929",
+        "anthropic",
+        "release-notes"
+      ],
+      "source": "Anthropic Release Notes",
+      "sourceType": "release-notes"
+    },
+    {
       "id": "2026-09-30-anthropic-admin-api",
       "date": "2026-09-30",
       "category": "anthropic",
@@ -13083,29 +13130,6 @@
       ],
       "source": "GitHub Changelog",
       "sourceType": "changelog"
-    },
-    {
-      "id": "2026-09-28-anthropic-whats-new-sonnet-5-5",
-      "date": "2026-09-28",
-      "category": "anthropic",
-      "title": {
-        "zh": "thinking: {\"type\": \"between_tools\"}",
-        "ja": "thinking: {\"type\": \"between_tools\"}",
-        "en": "thinking: {\"type\": \"between_tools\"}"
-      },
-      "summary": {
-        "zh": "Code written for Claude Sonnet 5 can break on Claude Sonnet 5.5 in five ways. To turn off up-front thinking, send thinking: {\"type\": \"between_tools\"} instead of \"disabled\", at high effort or below. Forced tool use ( tool_choice types any and tool ) returns a 400 error. Thinking blocks are tied to the model and the conversation. On the Claude API and Google Cloud, the earlier computer_20251124 computer use tool isn’t accepted.",
-        "ja": "Code written for Claude Sonnet 5 can break on Claude Sonnet 5.5 in five ways. To turn off up-front thinking, send thinking: {\"type\": \"between_tools\"} instead of \"disabled\", at high effort or below. Forced tool use ( tool_choice types any and tool ) returns a 400 error. Thinking blocks are tied to the model and the conversation. On the Claude API and Google Cloud, the earlier computer_20251124 computer use tool isn’t accepted.",
-        "en": "Code written for Claude Sonnet 5 can break on Claude Sonnet 5.5 in five ways. To turn off up-front thinking, send thinking: {\"type\": \"between_tools\"} instead of \"disabled\", at high effort or below. Forced tool use ( tool_choice types any and tool ) returns a 400 error. Thinking blocks are tied to the model and the conversation. On the Claude API and Google Cloud, the earlier computer_20251124 computer use tool isn’t accepted."
-      },
-      "url": "https://platform.claude.com/docs/en/models/sonnet-5-5/whats-new-sonnet-5-5",
-      "tags": [
-        "thinking-type-between-tools",
-        "anthropic",
-        "release-notes"
-      ],
-      "source": "Anthropic Release Notes",
-      "sourceType": "release-notes"
     },
     {
       "id": "2026-09-28-anthropic-claude-in-amazon-bedrock",
@@ -13795,30 +13819,6 @@
       "sourceType": "news"
     },
     {
-      "id": "2026-09-22-github-2026-09-22-openais-gpt-6-sol-and-gpt-6-luna-now-available",
-      "date": "2026-09-22",
-      "category": "github",
-      "title": {
-        "zh": "OpenAI’s GPT-6 Sol and GPT-6 Luna now available",
-        "ja": "OpenAI’s GPT-6 Sol and GPT-6 Luna now available",
-        "en": "OpenAI’s GPT-6 Sol and GPT-6 Luna now available"
-      },
-      "summary": {
-        "zh": "OpenAI’s GPT-6 family is expanding in GitHub Copilot with two additional models: GPT-6 Sol, and GPT-6 Luna. Joining the previously released GPT-6 Astra, these new options let you select the model that best fits your task, whether that’s everyday agentic coding or fast, cost-efficient assistance.",
-        "ja": "OpenAI’s GPT-6 family is expanding in GitHub Copilot with two additional models: GPT-6 Sol, and GPT-6 Luna. Joining the previously released GPT-6 Astra, these new options let you select the model that best fits your task, whether that’s everyday agentic coding or fast, cost-efficient assistance.",
-        "en": "OpenAI’s GPT-6 family is expanding in GitHub Copilot with two additional models: GPT-6 Sol, and GPT-6 Luna. Joining the previously released GPT-6 Astra, these new options let you select the model that best fits your task, whether that’s everyday agentic coding or fast, cost-efficient assistance."
-      },
-      "url": "https://blog.github.com/changelog/2026-09-22-openais-gpt-6-sol-and-gpt-6-luna-now-available",
-      "tags": [
-        "release",
-        "copilot",
-        "github",
-        "changelog"
-      ],
-      "source": "GitHub Changelog",
-      "sourceType": "changelog"
-    },
-    {
       "id": "2026-09-22-github-2026-09-22-faster-c-code-intelligence-with-whole-codebase-indexing",
       "date": "2026-09-22",
       "category": "github",
@@ -13888,93 +13888,6 @@
       ],
       "source": "Anthropic Release Notes",
       "sourceType": "release-notes"
-    },
-    {
-      "id": "2026-09-21-openai-expanding-openai-academy-with-new-learning-paths",
-      "date": "2026-09-21",
-      "category": "openai",
-      "title": {
-        "zh": "Expanding OpenAI Academy with new learning paths",
-        "ja": "Expanding OpenAI Academy with new learning paths",
-        "en": "Expanding OpenAI Academy with new learning paths"
-      },
-      "summary": {
-        "zh": "Explore new OpenAI Academy learning paths for employees, developers, leaders, educators, and students to build and demonstrate practical AI skills.",
-        "ja": "Explore new OpenAI Academy learning paths for employees, developers, leaders, educators, and students to build and demonstrate practical AI skills.",
-        "en": "Explore new OpenAI Academy learning paths for employees, developers, leaders, educators, and students to build and demonstrate practical AI skills."
-      },
-      "url": "https://openai.com/index/expanding-openai-academy-with-new-learning-paths",
-      "tags": [
-        "company",
-        "openai"
-      ],
-      "source": "OpenAI News",
-      "sourceType": "news"
-    },
-    {
-      "id": "2026-09-21-openai-building-standards-next-phase-ai",
-      "date": "2026-09-21",
-      "category": "openai",
-      "title": {
-        "zh": "Building standards for the next phase of AI",
-        "ja": "Building standards for the next phase of AI",
-        "en": "Building standards for the next phase of AI"
-      },
-      "summary": {
-        "zh": "OpenAI outlines a path to shared global AI standards, calling for coordinated evaluation, reporting, and governance to improve safety.",
-        "ja": "OpenAI outlines a path to shared global AI standards, calling for coordinated evaluation, reporting, and governance to improve safety.",
-        "en": "OpenAI outlines a path to shared global AI standards, calling for coordinated evaluation, reporting, and governance to improve safety."
-      },
-      "url": "https://openai.com/index/building-standards-next-phase-ai",
-      "tags": [
-        "global-affairs",
-        "openai"
-      ],
-      "source": "OpenAI News",
-      "sourceType": "news"
-    },
-    {
-      "id": "2026-09-21-openai-advisory-group-on-mathematics-and-ai",
-      "date": "2026-09-21",
-      "category": "openai",
-      "title": {
-        "zh": "Advisory Group on Mathematics and Artificial Intelligence",
-        "ja": "Advisory Group on Mathematics and Artificial Intelligence",
-        "en": "Advisory Group on Mathematics and Artificial Intelligence"
-      },
-      "summary": {
-        "zh": "OpenAI is working with an independent Advisory Group on Mathematics and Artificial Intelligence to guide the review and communication of emerging AI results.",
-        "ja": "OpenAI is working with an independent Advisory Group on Mathematics and Artificial Intelligence to guide the review and communication of emerging AI results.",
-        "en": "OpenAI is working with an independent Advisory Group on Mathematics and Artificial Intelligence to guide the review and communication of emerging AI results."
-      },
-      "url": "https://openai.com/index/advisory-group-on-mathematics-and-ai",
-      "tags": [
-        "company",
-        "openai"
-      ],
-      "source": "OpenAI News",
-      "sourceType": "news"
-    },
-    {
-      "id": "2026-09-21-anthropic-features",
-      "date": "2026-09-21",
-      "category": "anthropic",
-      "title": {
-        "zh": "Features",
-        "ja": "Features",
-        "en": "Features"
-      },
-      "summary": {
-        "zh": "Anthropic 是一家人工智能安全和研究公司，致力于构建可靠、可解释和可操纵的人工智能系统。",
-        "ja": "Anthropic は、信頼性が高く、解釈可能で、操作可能な AI システムの構築に取り組んでいる AI の安全性と研究を行う会社です。",
-        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
-      },
-      "url": "https://www.anthropic.com/news/features",
-      "tags": [
-        "anthropic"
-      ],
-      "source": "Anthropic News",
-      "sourceType": "news"
     }
   ]
 }
