@@ -4,7 +4,7 @@
     <title>AI News Digest</title>
     <link>https://lijunliu-gh.github.io/ai-news-digest</link>
     <description>Official AI product updates from Anthropic, OpenAI, Google, and GitHub</description>
-    <lastBuildDate>2026-12-22</lastBuildDate>
+    <lastBuildDate>2026-12-23</lastBuildDate>
     <atom:link href="https://lijunliu-gh.github.io/ai-news-digest/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Opening an OpenAI Office in Canada</title>
@@ -171,7 +171,7 @@
     <item>
       <title>schema_enforcement_failed</title>
       <link>https://platform.claude.com/docs/en/build-with-claude/structured-outputs</link>
-      <description>On models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed. It means that the output never matched your schema. Before you switch models, handle this stop reason in your code, update your SDK, and see Structured outputs on later models.</description>
+      <description>In rare cases on models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed. It means that the output didn’t match your schema. Before you switch models, handle this stop reason in your code, update your SDK, and see Troubleshooting structured outputs and Nonstandard keywords.</description>
       <pubDate>2026-12-21</pubDate>
       <category>anthropic</category>
       <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic Release Notes</source>
