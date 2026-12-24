@@ -846,7 +846,7 @@ def parse_openai_changelog_entries(cutoff: date) -> list[FeedEntry]:
     )
     entry_pattern = re.compile(
         r'<div class="mt-5"><div class="grid[^>]*>.*?<div class="_Badge[^"]*"[^>]*data-variant="outline">(?P<day_label>[A-Za-z]{3} \d{1,2})</div>.*?'
-        r'<div class="flex flex-wrap gap-2 mb-2">(?P<badges>.*?)</div><div class="_MarkdownContent[^"]*">(?P<body>.*?)</div></div></div></div>',
+        r'<div class="flex flex-wrap gap-2 mb-2[^"]*">(?P<badges>.*?)</div><div class="_MarkdownContent[^"]*">(?P<body>.*?)</div></div></div></div>',
         re.S,
     )
 

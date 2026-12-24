@@ -8,6 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ### Fixed
 - Feed fetches now decompress gzip/deflate responses; the Google DeepMind RSS CDN intermittently served a gzip body without it being requested, which failed XML parsing and caused scheduled refreshes to fail validation
+- Updated the OpenAI API Changelog parser to tolerate extra utility classes on the badge container; a markup change caused 0 entries to be parsed and scheduled refreshes to fail validation
 
 ## [1.4.1] - 2026-08-19
 
