@@ -7,6 +7,15 @@
     <lastBuildDate>2026-12-27</lastBuildDate>
     <atom:link href="https://lijunliu-gh.github.io/ai-news-digest/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Dedicated cryptanalysis safeguards for Gemini</title>
+      <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini</link>
+      <description>Dedicated cryptanalysis safeguards for Gemini</description>
+      <pubDate>2026-12-27</pubDate>
+      <category>google</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">Google DeepMind News</source>
+      <guid isPermaLink="true">https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini</guid>
+    </item>
+    <item>
       <title>Feature The x-goog-request-id HTTP response header is generally available in Gemini Enterprise</title>
       <link>https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_26_2026-feature-the-x-goog-request-id-http-response-header-is-generally-available-in-gemini-enterprise</link>
       <description>Feature The x-goog-request-id HTTP response header is generally available in Gemini Enterprise Agent Platform for Gemini API generateContent backend responses and streamGenerateContent backend errors before the first chunk. This header returns the same opaque identifier as responseId for troubleshooting with Cloud Customer Care. On streamGenerateContent, successful responses and mid-stream errors omit the header, and streamed response chunks received before any error include responseId instead.</description>
@@ -446,15 +455,6 @@
       <category>anthropic</category>
       <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic News</source>
       <guid isPermaLink="true">https://www.anthropic.com/news/safeguards</guid>
-    </item>
-    <item>
-      <title>Plugins API</title>
-      <link>https://platform.claude.com/docs/en/manage-claude/plugins-api</link>
-      <description>Git-synced updates to organization-owned plugins can now wait for their content scan while members keep the version they have. The change reaches organizations gradually. Update any Plugins API code that treats the newest version as served. See Versions and the served version.</description>
-      <pubDate>2026-12-18</pubDate>
-      <category>anthropic</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic Release Notes</source>
-      <guid isPermaLink="true">https://platform.claude.com/docs/en/manage-claude/plugins-api</guid>
     </item>
   </channel>
 </rss>
