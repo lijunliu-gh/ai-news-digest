@@ -3,6 +3,29 @@
   "windowMonths": 3,
   "items": [
     {
+      "id": "2026-12-26-google-release-notes",
+      "date": "2026-12-26",
+      "category": "google",
+      "title": {
+        "zh": "Feature The x-goog-request-id HTTP response header is generally available in Gemini Enterprise",
+        "ja": "Feature The x-goog-request-id HTTP response header is generally available in Gemini Enterprise",
+        "en": "Feature The x-goog-request-id HTTP response header is generally available in Gemini Enterprise"
+      },
+      "summary": {
+        "zh": "Feature The x-goog-request-id HTTP response header is generally available in Gemini Enterprise Agent Platform for Gemini API generateContent backend responses and streamGenerateContent backend errors before the first chunk. This header returns the same opaque identifier as responseId for troubleshooting with Cloud Customer Care. On streamGenerateContent, successful responses and mid-stream errors omit the header, and streamed response chunks received before any error include responseId instead.",
+        "ja": "Feature The x-goog-request-id HTTP response header is generally available in Gemini Enterprise Agent Platform for Gemini API generateContent backend responses and streamGenerateContent backend errors before the first chunk. This header returns the same opaque identifier as responseId for troubleshooting with Cloud Customer Care. On streamGenerateContent, successful responses and mid-stream errors omit the header, and streamed response chunks received before any error include responseId instead.",
+        "en": "Feature The x-goog-request-id HTTP response header is generally available in Gemini Enterprise Agent Platform for Gemini API generateContent backend responses and streamGenerateContent backend errors before the first chunk. This header returns the same opaque identifier as responseId for troubleshooting with Cloud Customer Care. On streamGenerateContent, successful responses and mid-stream errors omit the header, and streamed response chunks received before any error include responseId instead."
+      },
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_26_2026-feature-the-x-goog-request-id-http-response-header-is-generally-available-in-gemini-enterprise",
+      "tags": [
+        "feature",
+        "google",
+        "release-notes"
+      ],
+      "source": "Google Cloud Release Notes",
+      "sourceType": "release-notes"
+    },
+    {
       "id": "2026-12-24-github-2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
       "date": "2026-12-24",
       "category": "github",

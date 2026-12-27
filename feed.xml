@@ -7,6 +7,15 @@
     <lastBuildDate>2026-12-27</lastBuildDate>
     <atom:link href="https://lijunliu-gh.github.io/ai-news-digest/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Feature The x-goog-request-id HTTP response header is generally available in Gemini Enterprise</title>
+      <link>https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_26_2026-feature-the-x-goog-request-id-http-response-header-is-generally-available-in-gemini-enterprise</link>
+      <description>Feature The x-goog-request-id HTTP response header is generally available in Gemini Enterprise Agent Platform for Gemini API generateContent backend responses and streamGenerateContent backend errors before the first chunk. This header returns the same opaque identifier as responseId for troubleshooting with Cloud Customer Care. On streamGenerateContent, successful responses and mid-stream errors omit the header, and streamed response chunks received before any error include responseId instead.</description>
+      <pubDate>2026-12-26</pubDate>
+      <category>google</category>
+      <source url="https://lijunliu-gh.github.io/ai-news-digest">Google Cloud Release Notes</source>
+      <guid isPermaLink="true">https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_26_2026-feature-the-x-goog-request-id-http-response-header-is-generally-available-in-gemini-enterprise</guid>
+    </item>
+    <item>
       <title>Automations cron trigger and more in Copilot for JetBrains</title>
       <link>https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains</link>
       <description>This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets you exclude internal hosts from the custom HTTP proxy.</description>
@@ -446,15 +455,6 @@
       <category>anthropic</category>
       <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic Release Notes</source>
       <guid isPermaLink="true">https://platform.claude.com/docs/en/manage-claude/plugins-api</guid>
-    </item>
-    <item>
-      <title>mcp-client-2026-11-21</title>
-      <link>https://platform.claude.com/docs/en/agents-and-tools/mcp-connector#mcp-tool-images</link>
-      <description>We’ve launched images from MCP tools in beta for the MCP connector. With the mcp-client-2026-11-21 beta header, Claude receives the images that a tool returns, and the response includes them in the mcp_tool_result block. See Get images from MCP tools.</description>
-      <pubDate>2026-12-18</pubDate>
-      <category>anthropic</category>
-      <source url="https://lijunliu-gh.github.io/ai-news-digest">Anthropic Release Notes</source>
-      <guid isPermaLink="true">https://platform.claude.com/docs/en/agents-and-tools/mcp-connector#mcp-tool-images</guid>
     </item>
   </channel>
 </rss>
